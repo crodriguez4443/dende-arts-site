@@ -1,17 +1,54 @@
 ---
-title: "Capoeira Fashion: What to wear to a Capoeira Class"
-date: "2019-07-01"
+title: "What to Wear to Your First Capoeira Class (and What to Skip)"
+date: "2026-12-02"
 categories: 
   - "capoeira101"
   - "equipment-reviews"
   - "gear"
+tags:
+  - "capoeira-clothes"
+  - "capoeira-uniform"
+  - "abadas"
+  - "beginners-capoeira"
 coverImage: "./images/Chris-43.jpg"
 layout: "blog-post-layout.njk"
+author: "Chris Rodriguez"
+description: "Not sure what to wear to capoeira class? Here's what to put on for your first class, what to skip, and what to look for when you buy abadas and a uniform."
+excerpt: "What to wear to your first capoeira class, what to avoid, and how to choose abadas and a uniform once you're hooked."
+keywords:
+  - "what to wear to capoeira class"
+  - "what to wear to first capoeira class"
+  - "capoeira clothes"
+  - "capoeira clothing"
+  - "capoeira uniform"
+  - "capoeira pants"
 ---
 
-After training Capoeira for over 10 years I think I’ve seen it all. I’ve seen people come to class with boots, socks, jeans, and the baggiest modern dance clothing you’ve ever seen. If you’ve never trained capoeira before, then you might be wondering before your first class what to wear.  
+After training capoeira for over 10 years, I think I've seen it all. People have shown up to class in boots, jeans, and the baggiest dance clothing you've ever seen. If you've never trained before, you're probably wondering what to wear to your first class.
 
-**The best thing to wear to Capoeira is a Capoeira uniform, which consists of a pair of Abadás and a group T-shirt**. Abadás are usually made of polyester and stretch very well. They will have the logo of the group you train with and will hold your belt/chord in place in its belt loops. Capoeira academies will also have matching white t-shirts that include the logo of the group. This combination is called the “_uniforme_” or uniform.
+**The short answer: wear stretchy pants that cover your knees, a top that stays put when you're upside down, and no shoes. You do not need to buy a uniform before your first class.**
+
+## What to wear to your first capoeira class
+
+Capoeira is a lot of movement: kicks, rolls, cartwheels, handstands, and time on the floor. Anything that lets you move freely and stays where you put it will work. If you'd wear it to a gym or a yoga class, it's probably fine.
+
+![](images/Screen-Shot-2019-06-30-at-10.10.19-PM.png)
+
+**Pants.** Choose long, stretchy pants: yoga pants, soccer pants, joggers, or loose-fitting athletic pants. Long pants protect your knees on the floor, and capoeiristas have traditionally worn them. Skip jeans, khakis, and short shorts. Basketball shorts are fine for your very first class, but you'll notice that people stop wearing shorts after a couple of weeks.
+
+**Shirt.** A t-shirt or tank top works. Anything you'd wear to the gym is fine. A very loose shirt will fall over your face the first time you go upside down, and crop tops can make handstands tricky. Avoid button-up shirts and anything see-through.
+
+**Feet.** Barefoot is the best option, and it's how most groups train. If your school allows shoes, wear flat cross-training shoes or clean sneakers. Socks are slippery and a bad idea. I wrote more about [why martial artists train barefoot](/blog/why-martial-arts-trained-barefoot/) and what to wear if you have to wear shoes, in [the best shoes for capoeira](/blog/the-best-shoes-for-capoeira/).
+
+**Take off:** watches, rings, bracelets, dangling earrings, and anything else that can snag or scratch a training partner. Tie back long hair, and bring a bandana if you like. Caps and hats usually aren't allowed in the roda.
+
+**Bring:** a water bottle, and a towel if you sweat a lot. Don't leave your phone and keys in a loose pocket during class, because they will fall out when you flip.
+
+If you're still nervous about the whole thing, read my [first capoeira class diary](/blog/its-my-first-capoeira-class-pt1/) or [what to expect from a capoeira class](/blog/what-to-expect-from-a-capoeira-class-beginner-to-advanced/).
+
+## The capoeira uniform (uniforme)
+
+Once you've been training for a while, you'll want the real thing. **The capoeira uniform, called the _uniforme_, is a pair of abadás and a group t-shirt.**
 
 <figure>
 
@@ -25,42 +62,85 @@ Capoeira Uniforme (Abadas and school shirt)
 
 </figure>
 
-In most scenarios you will need to wear your school’s uniform to every class. Some schools are less strict about their uniform requirements, and might allow you to wear non-white Abadas. These pants are called calças and come in various colors and styles. If it’s your first time going to Capoeira and you don’t have a full uniform, or any Capoeira clothes, there are several alternatives.  
+Abadás are the stretchy pants capoeiristas wear. They usually have the logo of your group and belt loops that hold your cord (cordão) in place. Academies also have matching white t-shirts with the group logo.
 
-## What to wear to Capoeira class if you don’t have a uniform
+In most schools you wear the uniform to class. Some are relaxed and let you wear other colors of pants (called _calças_). Other groups only require the uniform on certain days, such as the last class of the month, or when you visit another group or go to an event. If you visit another group, wearing your uniform is good manners. Showing up to someone else's event without one is a bit like wearing a tank top to a friend's wedding.
 
-Imagine if it’s your first class and you of course don’t have a pair of Abadas or a group uniform. Here is a list that you can use to Here is a list of things you can wear, and some things you’re advised not to wear.
+## What to look for in a pair of abadás
 
-![](images/Screen-Shot-2019-06-30-at-10.10.19-PM.png)
+If you've only trained in traditional abadás, you may think the problems are just part of capoeira. They aren't. Reading the reviews for our [Abada Joggers](/abada-joggers), the same frustrations with traditional abadás come up again and again:
 
-I'm not sure why, but some people have come to class wearing jeans and a button up shirt, this is highly discouraged. Capoeira requires a lot of movement, and wearing something like jeans and a button up shirt can really hinder your movement. On the other end of the spectrum, dancers have come in wearing loose crop tops and baggy harem pants. This might be silly in a martial arts context, but is perfectly acceptable, as long as you can move freely. Basketball shorts are one of those things that people start to get on the fence about once someone has been training for a couple weeks. Capoeiristas traditionally wore long pants, so wearing shorts is generally frowned upon after the first couple classes.  
+- **Transparency.** Traditional abadás are notorious for being see-through, especially in a squat. Look for an opaque fabric and do the squat test in front of a mirror.
+- **Stretch.** You need pants that move with a ginga, a negativa, and a high kick, not pants that fight you.
+- **The ankle.** Wide, flared bottoms flap around and slide under your heels. A tapered leg with an elastic cuff stays put, and also works better with shoes.
+- **The waist and hips.** Many abadás are cut from a men's template and are tight on the hips and loose in the waist. A stretchy waistband helps.
+- **Belt loops.** They should be strong enough to hold your cord without tearing.
+- **Pockets.** Optional, but once you have them you won't go back.
 
-Some schools are very strict about their students wearing a uniform. They require their students to wear a uniform to class every single time. This includes the full uniform with Abadas and a group t-shirt. Other groups may be more lenient and allow students to wear some of the options in the list above. However, it is very common for these groups to have certain days when they are required to wear their uniform. Some schools may do this the last class of the month or a certain day in the week. Either way, having a uniform is not something you can duck away from.  
+Here is what some of our customers said about it:
 
-Not having at least one full uniform can hinder your development as a Capoeira practitioner. Any sort of event you go to will require a uniform except in some rare occasions. If you visit another group, it’s considered good manners to wear your uniform. Students who don’t wear a uniform when visiting another group are usually seen as very new and don’t “know any better”. However if you’re a student who’s been training for a few months and doesn’t wear a uniform to someone else’s class, it would be like wearing a tank top to your friend’s wedding.  
+> "No more running to the tailor with abadás that flap in the wind around the ankles while being uncomfortably tight around the hips. These fit great, both with and without corda. The fabric is comfy. POCKETS!!! Also, due to the jogger-like feel they are also easy to 'dress up' for a batizado, or 'dress down' for a casual training session or street roda."
+>
+> **Ondinha**, verified buyer
 
-## Where to buy Capoeira uniforms
+> "My frustration with capoeira pants have always been the length. These have elastic at the ankles so they stay put and don't find themselves under my heels."
+>
+> **Farra**, verified buyer
 
-Let’s say you’ve been training for a couple weeks and you think you really want to keep training Capoeira. First off, congrats, you’re a person with amazing taste in hobbies and physical pursuits. Second, getting a uniform is pretty simple. To buy a uniform, you will have to go to your teacher. In all likelihood, your teacher purchased the uniforms for the Capoeira academy in Brazil and brought them over in a suitcase. This might make getting multiple uniforms tricky as there will likely be a limited supply. Some teachers do have suppliers though, so if this is the case for you, you probably won't have this problem.  
+> "These are precisely what I was looking for. Really comfortable, great fit, and no transparency at the back — which has always been my biggest frustration with traditional abadá pants."
+>
+> **Francesca**, verified buyer
 
-What about Amazon and other online purchaser? You can purchase blank abadas from online stores. They do exist. From my experience, the quality is all over the place. Some are good and work well, while others have very low quality standards, fit oddly and are generally a purchase filled with regret. The one rule with purchasing Abadas online is that your teacher will likely not recognize them as the official uniform. Even if you purchase a patch of some kind to Macgyver a uniform with the logo, a teacher will likely tell you that it is not acceptable. Some people have used this method to transition from one group to another. They place a patch of the logo of the new school over the logo of the old school, but this is more a temporary solution until you get a uniform. In general, abadás not purchased from your teacher or group are not considered a _uniforme_.  
+> "Cuffed jogger style pants like these work way better with shoes than typical flared bottom abadas."
+>
+> **Ross**, verified buyer
 
-## Cost of a Capoeira Uniform
+If you want to understand the fabric, [what capoeira uniforms are made of](/blog/what-are-capoeira-uniforms-made-of/) covers it, and [what are abadas in capoeira](/blog/what-are-abadas-in-capoeira/) covers the basics.
 
-A Capoeira uniform will cost you somewhere around $85-$110 depending on the teacher, location, etc. This includes the group shirt with the logo and a pair of Abadas with the group logo. A pair of Abadás alone will cost about $50-$85. A chord may come with the uniform, but there are groups that choose not to have any chords for their beginner students. In these cases, a student’s first chord is earned at their first batizado (a graduation ceremony/event).  
+## What to wear if you don't have a uniform yet
 
-The cost of the T-shirt is more or less what you might expect. About $20-$30. Group T-shirts are not usually manufactured in Brazil and vary in quality depending on how much the cost is to produce a shirt. Some teachers decide to buy higher quality shirts, while others may not see if as a big issue and will choose the cheaper option.  
+You don't need a full uniform to start. Wear the pants and shirt from the list above for your first few weeks. If your school has a uniform, ask your teacher, and expect to need one for your batizado or first big event.
 
-Abadás, as I mentioned, are manufactured in Brazil and brought over by the teacher in many cases. These pants are generally good quality, although there are plenty of poor manufacturers in Brazil. You can see about the quality by asking the teacher to see a pair of Abadás. These pants are generally cheaper, not because their quality is worse, but because the manufacturing and labor costs are much cheaper in Brazil. In addition, the US dollar (sorry if you live somewhere else) is very strong right now, and the Brazilian Real is weak.  Some teacher do have suppliers here in the US. These pants are generally more expensive, but the quality is consistently good. As mentioned before, the chord usually does not cost money. If you will receive your first chord at your first batizado, then the cost of your first batizado.  
+If you've been training for a few months and still don't have one, the uniform can start to hold you back. Many events require it, and visiting another group without one will make you look very new.
+
+## What should kids wear to capoeira class?
+
+The idea is the same as for adults: comfortable clothes they can move in. Stretchy long pants, a t-shirt that stays put, and bare feet are plenty for a first class. Over time, kids usually transition into the uniform, especially once they start attending events like their graduation ceremony (batizado). Ask your child's teacher when they'll need one.
+
+## Where to buy a capoeira uniform
+
+If your school has a uniform with its logo, you usually buy it from your teacher. In many cases your teacher ordered the uniforms in Brazil and brought them over in a suitcase, which means supply can be limited. Some teachers have a supplier in the US or elsewhere, which means more sizes and easier reorders.
+
+What about buying abadás online? You can. Quality is all over the place. Some are great. Others fit oddly and are a purchase filled with regret.
+
+One rule: **abadás that don't come from your teacher or your group aren't considered the official _uniforme_.** Even a patch of your group's logo sewn on will probably not pass. So use abadás from other places for training between uniform days, for open classes and rodas, for groups that don't have a uniform, and as spares, and ask your teacher before wearing them to class or to an event. If you run a school or group and want your own logo, see our [bulk orders](/bulk-orders).
+
+## How much does a capoeira uniform cost?
+
+Expect to pay roughly **$85–$110** for a full uniform (group shirt and abadás) depending on your teacher and location. Abadás alone are about **$50–$85**, and group t-shirts about **$20–$30**. Shirt quality varies depending on what your teacher paid to make them.
+
+Abadás made in Brazil are usually cheaper because labor and manufacturing costs there are lower. They're generally good, but there are plenty of poor manufacturers, so ask your teacher if you can look at a pair. Pants sold by US suppliers cost more, but the quality is more consistent.
+
+Your first cord (cordão) might come with the uniform, or you might earn it at your first batizado. It depends on the group. See [the capoeira belt system](/blog/the-capoeira-belt-system-explained-by-a-capoeira-teacher/) for how that works.
 
 ## Uniform for Capoeira Angola
 
-- ![](images/Chris-124-1024x276.jpg)
+![](images/Chris-124-1024x276.jpg)
 
-Lets throw away everything I just said to talk about Capoeira Angola. Up until now, we’ve been discussing the uniform for Regional and Contemporânea groups. These are by far the biggest styles in terms of the number of students. Angola is another style of Capoeira that is considered much more traditional and has a completely different style of dress.  
+Capoeira Angola has a completely different style of dress. Everything above applies to Regional and Contemporânea groups, which are the biggest styles by number of students. Angola is considered much more traditional.
 
-In Capoeira Angola, Capoeiristas wear white or khaki colored pants with a white t-shirt. The white t-shirt may include the logo of the group, however the pants do not have any logo. The pants can be any old pair of khakis that you can find at Target, Walmart, etc. Additionally, Angoleros are required to wear a belt and shoes. The style of shoe may vary and you can ask the teacher if they have any preference, but a casual shoe will be just fine for your first class. The last thing to mention is that while practicing, a Capoeirista must tuck in their shirt. If you have your shirt unticked, the teacher may ask you to tuck it back in before you continue.  
+In Capoeira Angola, capoeiristas wear white or khaki pants with a white t-shirt. The shirt may have the group's logo, but the pants usually don't. Any pair of khakis from Target or Walmart will do. Angoleiros are also expected to wear a belt and shoes. The style of shoe varies, so ask your teacher, but a casual shoe is fine for your first class. While you train, your shirt should be tucked in. If it isn't, your teacher may ask you to tuck it in before you continue.
 
-There are some variations on what Angola schools allow. For example, in some Capoeira Angola schools, the color of the practitioners pants must black while the shirt must be yellow. Head pieces are allowed some times as well, but this depends on the teacher.  
+There are variations. Some Angola schools require black pants and a yellow shirt, and some allow head pieces. It depends on the teacher.
 
-At the end of the day, the person who makes the ultimate decision on what a person can wear in their class is the teacher. It’s always a good idea to reach out to them and ask what acceptable, but if this post should give you a general understanding on what is acceptable and unacceptable. Good luck on your first Capoeira class!
+## Quick answers
+
+**Can I wear shorts to capoeira?** For your first class, yes, if that's all you have. After that, most groups expect long pants.
+
+**Do I need a uniform for my first class?** No. Wear comfortable athletic clothes and ask your teacher about the uniform.
+
+**Should I wear shoes?** Barefoot is the norm. Ask your teacher before wearing shoes, especially in Angola groups.
+
+**Can I wear regular abadás from a store to class?** Ask your teacher. They're usually fine for training, but not for events or uniform days.
+
+At the end of the day, the person who decides what you wear in class is your teacher. It's always a good idea to message them before your first class and ask what's acceptable. Good luck, and have fun!
