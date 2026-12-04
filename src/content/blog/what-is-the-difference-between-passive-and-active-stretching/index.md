@@ -40,7 +40,7 @@ The difference between mobility and flexibility is the same as the difference be
 
 <figure>
 
-[![](images/passive-flexible.png)](https://dendearts.com/wp-content/uploads/2021/04/passive-flexible.png)
+![Woman lying on her back pulling her straight leg toward her chest with both hands](images/assisted-split.jpg)
 
 <figcaption>
 
