@@ -395,7 +395,9 @@ const breadcrumbSchema = {
     font-family: 'DM Sans', sans-serif;
   }
 
-  :global(.blog-post-content iframe) {
+  /* YouTube only: a bare `iframe` rule also hit AdSense's absolutely-positioned
+     ad iframes, whose margin pushed them out of their <ins> onto the text. */
+  :global(.blog-post-content iframe[src*="youtube"]) {
     width: 100%;
     aspect-ratio: 16 / 9;
     height: auto;
