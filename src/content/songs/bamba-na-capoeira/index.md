@@ -85,4 +85,3 @@ Capoeira banda</td>
 <figcaption>
 Author: Mestre Boneco
 </figcaption>
-```

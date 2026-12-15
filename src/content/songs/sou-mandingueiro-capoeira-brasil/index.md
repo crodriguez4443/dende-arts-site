@@ -107,4 +107,3 @@ Author: Mestre Kim
 
 <p>*Mandingueiro - Manginga is magic. Someone who is a mangingueiro is someone who can move and play Capoeira with so much ability that it looks almost magical.</p>
 <p>*Patua - A protective amulet worn around the upper arm.</p>
-```

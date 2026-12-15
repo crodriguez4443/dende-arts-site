@@ -47,4 +47,3 @@ type: "song-post"
     Author: Unknown (Do you know who wrote this song? Tell us in the comments!)<br>
     Note: Improvisation is common. For example, naming different mestres or players.
 </figcaption>
-```

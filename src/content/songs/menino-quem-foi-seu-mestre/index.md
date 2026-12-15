@@ -59,4 +59,3 @@ long live my mestre my friend</td>
 <figcaption>
 Author: unknown
 </figcaption>
-```

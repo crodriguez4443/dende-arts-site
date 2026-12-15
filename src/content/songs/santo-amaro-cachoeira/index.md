@@ -47,4 +47,3 @@ type: "song-post"
 Author: Macaco Preto<br>
 Note: Some of the untranslated words in the song refer to specific locations in Bahia, such as municipalities or neighborhoods.
 </figcaption>
-```

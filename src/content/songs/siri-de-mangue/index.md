@@ -70,4 +70,3 @@ Author: Unknown \*Do you know the author? please let us know!
 </figcaption>
 
 <p>\*Guaiamum is a blue land crab common in some parts of Brazil</p>
-```

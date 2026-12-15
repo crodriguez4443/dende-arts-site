@@ -13,7 +13,7 @@ author: "Chris Calado Rodriguez"
 keywords: "capoeira song lyrics, ê capoeira ê capoeirá meaning, capoeira songs for roda, intermediate capoeira songbook, traditional capoeira music, capoeira training songs, capoeira song pronunciation, capoeira song tutorial"
 
 # Social Sharing:
-socialImage: #Use coverImage value (not provided in the prompt)
+socialImage:
 
 # Content Details:
 headline: "Ê Capoeira, Ê Capoeirá: Learn the Song and its Meaning"
@@ -64,4 +64,3 @@ Author: Unknown (Do you know who wrote this song? Tell us in the comments!)<br>
 Note: No particular order for this song. The verses can be improvised on the spot, as well.
 
 </figcaption>
-```

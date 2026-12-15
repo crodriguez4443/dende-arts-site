@@ -75,4 +75,3 @@ Helanca, however is not a great material. It can be rough, absorbs moisture, and
 ## High quality Abadás
 
 Since I started Capoeira, I wished for an affordable and high quality Abada. Something like Lululemon for Capoeira. It took years, but in 2023 I finally finished [my first model and they are in our website store.](https://dendearts.com/product/abada-joggers/) So if you're interested in grabbing a pair, I would love it if you tried them.
-```

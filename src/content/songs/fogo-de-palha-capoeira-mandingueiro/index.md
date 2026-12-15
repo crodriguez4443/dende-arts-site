@@ -36,4 +36,3 @@ type: "song-post"
 <figcaption>
 Author: Unknown (Do you know who wrote this song? Tell us in the comments!)
 </figcaption>
-```

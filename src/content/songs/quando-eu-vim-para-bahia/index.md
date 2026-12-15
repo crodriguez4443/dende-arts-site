@@ -52,4 +52,3 @@ Note: 'Dançar' does indeed translate to dance. However, informally, it is also 
 </figcaption>
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/sKr-ZlDZAvg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-```

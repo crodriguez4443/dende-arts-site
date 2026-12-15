@@ -192,4 +192,3 @@ Note: I left "Preta Bá" untranslated in the lyrics, but just to clarify. The wo
 </figcaption>
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/VpKnaNl4HoE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-```

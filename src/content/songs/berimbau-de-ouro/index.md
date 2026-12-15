@@ -65,4 +65,3 @@ Iê capoeira, comrade</td>
 <figcaption>
 Author: Mestre Acordeon
 </figcaption>
-```

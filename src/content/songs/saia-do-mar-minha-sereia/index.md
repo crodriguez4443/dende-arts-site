@@ -52,4 +52,3 @@ Get out of the sea, my mermaid</td>
 <figcaption>
 Author: Unknown (Do you know who wrote this song? Tell us in the comments!)
 </figcaption>
-```

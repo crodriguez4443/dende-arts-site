@@ -87,4 +87,3 @@ It's a walker, capoeira, It's a walker</b></td>
 <figcaption>
 Author: Mestre Ramos
 </figcaption>
-```

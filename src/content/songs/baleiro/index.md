@@ -49,4 +49,3 @@ Author: Mestre Boa Voz  <br>
 T/L: A "baleiro" is a travelling salesman, in Brazil you can encounter them often on public transportation, beaches, public squares, and during all kinds of public events and street parties. They usually sell snacks, like candy, peanuts, popcorn, and chocolates.
 
 </figcaption>
-```

@@ -78,4 +78,3 @@ Hey, Aruandé Camara
 <figcaption>
 Author: Mestre Muito Tempo
 </figcaption>
-```
