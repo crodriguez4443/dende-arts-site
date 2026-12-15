@@ -17,7 +17,7 @@ The history of Capoeira Angola begins in the early 20th century. The rituals, ru
 
 Over the course of many decades, these mestres passed down their knowledge, ways of teaching, rituals for the roda, and etiquette for the game of Capoeira. Today Capoeira Angola is very conscious of the roots of Capoeira and tries the best it can to preserve the history from which it came.
 
-_**Interested in the origins of Capoeira? Check out a whole telling of the history from Africa to the slums of Rio de Janeiro, here!**_ 🌍. [](https://dendearts.com/what-is-the-origin-of-capoeira/)[https://dendearts.com/what-is-the-origin-of-capoeira/](https://dendearts.com/what-is-the-origin-of-capoeira/)
+_**Interested in the origins of Capoeira? Check out a whole telling of the history from Africa to the slums of Rio de Janeiro, here!**_ 🌍. [](/blog/what-is-the-origin-of-capoeira/)[https://dendearts.com/blog/what-is-the-origin-of-capoeira/](/blog/what-is-the-origin-of-capoeira/)
 
 ### Prior to Capoeira Angola - Capoeira Antiga
 
@@ -111,15 +111,15 @@ For an in-depth look at the differences between different Capoeira schools, you 
 
 _**The different styles of Capoeira \[A full explanation\]**_
 
-🤸🏽  [](https://dendearts.com/the-different-styles-of-capoeira-full-explaination/)[https://dendearts.com/the-different-styles-of-capoeira-full-explaination/](https://dendearts.com/the-different-styles-of-capoeira-full-explaination/)
+🤸🏽  [](/blog/the-different-styles-of-capoeira-full-explaination/)[https://dendearts.com/blog/the-different-styles-of-capoeira-full-explaination/](/blog/the-different-styles-of-capoeira-full-explaination/)
 
-https://dendearts.com/the-different-styles-of-capoeira-full-explaination/
+https://dendearts.com/blog/the-different-styles-of-capoeira-full-explaination/
 
 ## What to wear to your Angola class
 
 Within Angola schools, the rules differ. Mestre Nô, a very prolific Capoeira mestre uses a chord system and abadas popularized by Capoeira Regional schools. This style of dress is less common.
 
-[![](images/Mestre-No-1-1024x588.jpeg)](https://dendearts.com/wp-content/uploads/2022/02/Mestre-No-1.jpeg)
+![](images/Mestre-No-1-1024x588.jpeg)
 
 Mestre Nô - [credit](http://Mestre Nô - credit: https://www.ufba.br/ufba_em_pauta/t%C3%ADtulo-de-not%C3%B3rio-saber-ser%C3%A1-entregue-mestre-n%C3%B4-nesta-quinta)
 
@@ -139,9 +139,9 @@ Here is an example of Mestre João giving a workshop to a group of Capoeirsitas 
 
 For a more in depth look into the methods of Capoeira instruction in the early 1900’s check out the link below.
 
-👨🏿‍🏫  [How Capoeira classes has changed over the years - 1900 - today](https://dendearts.com/how-capoeira-classes-have-changed-1900-2020/)
+👨🏿‍🏫  [How Capoeira classes has changed over the years - 1900 - today](/blog/how-capoeira-classes-have-changed-1900-2020/)
 
-https://dendearts.com/how-capoeira-classes-have-changed-1900-2020/
+https://dendearts.com/blog/how-capoeira-classes-have-changed-1900-2020/
 
 ## The Angola graduation system
 
@@ -169,6 +169,6 @@ A Grão Mestre is an honerific. There is no graduation for this rank. There are 
 
 For more on the Capoeira graduation system, check out our summary on the Regional and Contemporanea graduation systems below.
 
-🥋  [The Capoeira belt system explained by a Capoeira teacher](https://dendearts.com/the-capoeira-belt-system-explained-by-a-capoeira-teacher/)
+🥋  [The Capoeira belt system explained by a Capoeira teacher](/blog/the-capoeira-belt-system-explained-by-a-capoeira-teacher/)
 
-https://dendearts.com/the-capoeira-belt-system-explained-by-a-capoeira-teacher/
+https://dendearts.com/blog/the-capoeira-belt-system-explained-by-a-capoeira-teacher/

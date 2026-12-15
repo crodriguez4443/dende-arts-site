@@ -25,14 +25,14 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Na Bahia tem<br>Vou mandar buscar<br>Um berimbau de ouro<br>E ferro de engomar<br><br><b>Na Bahia tem<br>Vou mandar buscar</b><br><br>Um berimbau de ouro<br>E ferro de engomar<br><br><b>Na Bahia tem<br>Vou mandar buscar</b><br><br>Na Bahia tem petróleo<br>Tem cacao e tem dendê<br>Mas tambem tem capoeira<br>Basta tu ir lá pra ver<br><br><b>Na Bahia tem<br>Vou mandar buscar</b><br><br>Um berimbau de ouro<br>E ferro de engomar<br><br><b>Na Bahia tem<br>Vou mandar buscar</b></td>
-        <td>In Bahia they've got it<br>I'll send for some<br>A gold berimbau<br>And iron<br><br>In Bahia they've got it<br>I'll send for some<br><br>A gold berimbau<br>And ironing<br><br>In Bahia they've got it<br>I'll send for some<br><br>There is oil in Bahia<br>There's cacao and dendê<br>But there is also capoeira<br>Just go there and see<br><br>In Bahia they've got it<br>I'll send for some<br><br>A gold berimbau<br>And iron<br><br>In Bahia they've got it<br>I'll send for some</td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Na Bahia tem<br>Vou mandar buscar<br>Um berimbau de ouro<br>E ferro de engomar<br><br><b>Na Bahia tem<br>Vou mandar buscar</b><br><br>Um berimbau de ouro<br>E ferro de engomar<br><br><b>Na Bahia tem<br>Vou mandar buscar</b><br><br>Na Bahia tem petróleo<br>Tem cacao e tem dendê<br>Mas tambem tem capoeira<br>Basta tu ir lá pra ver<br><br><b>Na Bahia tem<br>Vou mandar buscar</b><br><br>Um berimbau de ouro<br>E ferro de engomar<br><br><b>Na Bahia tem<br>Vou mandar buscar</b></td>
+<td>In Bahia they've got it<br>I'll send for some<br>A gold berimbau<br>And iron<br><br>In Bahia they've got it<br>I'll send for some<br><br>A gold berimbau<br>And ironing<br><br>In Bahia they've got it<br>I'll send for some<br><br>There is oil in Bahia<br>There's cacao and dendê<br>But there is also capoeira<br>Just go there and see<br><br>In Bahia they've got it<br>I'll send for some<br><br>A gold berimbau<br>And iron<br><br>In Bahia they've got it<br>I'll send for some</td>
+</tr>
 </table>
 
 <figcaption>

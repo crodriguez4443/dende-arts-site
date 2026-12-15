@@ -41,17 +41,17 @@ type: "blog-article"
 
 Many people tell the story of how slaves brought over to Brazil from Africa practiced Capoeira in secret as a way to resist their slave masters. There is partial truth to this story. **In colonial Brazil, Capoeira was created through combining _Engolo_ (a warrior dance) with several other arts brought from Africa to Brazil. The African slaves were largely allowed to practice their arts and rituals as a way to reduce overall unrest in the slave populations. In some cases this did backfire, the slaves would revolt, and then escape to hidden slave villages called _Quilombos_.** Capoeira went through a slow evolution as it incorporated new movements, music, and rituals. During Capoeira's near extinction by the Brazilian authorities in the early 1900's, the remaining Capoeiristas survived by camouflaging Capoeira as a harmless dance.
 
-[Check out my article - "what is Capoeira", where I give a broad overview of Capoeira.](https://dendearts.com/what-is-capoeira-the-best-damn-online-explanation/)
+[Check out my article - "what is Capoeira", where I give a broad overview of Capoeira.](/blog/what-is-capoeira-the-best-damn-online-explanation/)
 
 ## When was Capoeira created
 
-[![](images/old-capoeira-1024x709.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/old-capoeira.jpeg)
+![](images/old-capoeira-1024x709.jpeg)
 
 It is not known when Capoeira was created. The modern Capoeira that is practiced today was created in the early 1900's by Mestre Bimba, Mestre Pastinha, and other capoeiristas of that time. It is not known when the Capoeira practiced by the slaves in colonial Brazil was created. **We do know that Capoeira is at least 230 years old based on our first documented case of "Capoeira" by Brazilian authorities**.
 
 ### The first documented account of Capoeira
 
-[![](images/IMG_5873-1009x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/07/IMG_5873.jpg)
+![](images/IMG_5873-1009x1024.jpg)
 
 The first documented account of Capoeira in colonial Brazil dates to 1789...
 
@@ -65,7 +65,7 @@ Adão was arrested during an encounter between Capoeiristas where one of them wa
 
 ## what does traditional Capoeira look like
 
-[![](images/IMG_5876-1-1024x767.jpg)](https://dendearts.com/wp-content/uploads/2021/07/IMG_5876-1.jpg)
+![](images/IMG_5876-1-1024x767.jpg)
 
 Unfortunately the Capoeira played in the 1700's and earlier is lost to history. There are a few historical records that describe Capoeira from this period, and it is clear from these records that the Capoeira from that time was very different from what we practice now. Here is a passage from 1824, by a Frenchman in a book entitled, "Capuera ou danse de la guerre".
 
@@ -83,7 +83,7 @@ Capoeira was created by the African slaves (and the descendants of slaves) in Br
 
 ### Capoeira's main African ancestor is the N'golo (or Engolo)
 
-[![](images/IMG_5874-1024x767.jpg)](https://dendearts.com/wp-content/uploads/2021/07/IMG_5874.jpg)
+![](images/IMG_5874-1024x767.jpg)
 
 **Capoeira's strongest link to Africa comes from a ritual known as the Engolo. Engolo was used to prepare the bodies of young men and boys to fight with acrobatic kicks and sweeps and evasive movements.**
 
@@ -107,7 +107,7 @@ If there was no video, this description could easily be mistook for Capoeira.
 
 ### Capoeira was part of a wider African Martial Arts heritage
 
-[![](images/IMG_5877-1024x768.jpg)](https://dendearts.com/wp-content/uploads/2021/07/IMG_5877.jpg)
+![](images/IMG_5877-1024x768.jpg)
 
 Ladja and Capoeira are similar to each other in many ways including the music.
 
@@ -135,7 +135,7 @@ The arts that Capoeira drew from come from Africa. Those arts were then later we
 
 ## Why was Capoeira made illegal
 
-[![](images/capoeira-maltas.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/capoeira-maltas.jpeg)
+![](images/capoeira-maltas.jpeg)
 
 Capoeira was made illegal in 1890. By this time, Rio de Janeiro (the capital of the time) was flush with Capoeiristas and gangs called _maltas_. The maltas served as the muscle for the criminal underworld. Rival maltas would brawl in the streets with knives and razors. The violence was very great and as a way to eliminate the maltas, the Brazilian government made Capoeira illegal across the country. Despite their being no national law prior to this, Capoeira was made prosecutable by law as early as the 1790's. Capoeira was seen as violent, barbaric, and fomented a criminal underworld in many urban areas.
 
@@ -161,7 +161,7 @@ If police came to break up a suspected roda, the capoeiristas would flee, the be
 
 ## Knives and weapons used in Capoeira
 
-[![](images/stick-fighting.jpeg)](https://dendearts.com/wp-content/uploads/2021/07/stick-fighting.jpeg)
+![](images/stick-fighting.jpeg)
 
 The Capoeira present in Rio de Janeiro in the late 1800's is very closely related with the use of machetes, razors, and knives. These were common tools used by people of the time, including the machete which was commonly used by slaves working in the fields. Although the link is not clear, it is likely that the African martial art of Kandeka influenced the use of weapons in Capoeira during this time in Capoeira. Although the use of razors and other weapons is rare in Capoeira today, there are rare occasions where knives and razors are present - such as in Jogo de Navalha (the knife game).
 
@@ -173,4 +173,4 @@ Kandeka is an African martial art that trains the use of sticks. The use of Kand
 
 The modern styles of Capoeira break up into Angola, Regional, and Contemporanea. The first two are two styles that most modern Capoeira schools base their styles from. The rituals, customs, movements, and more take much inspiration from these two styles.
 
-[For a more in depth look at Capoeira styles, check out our article on the various Capoeira styles and what makes them unique.](https://dendearts.com/the-different-styles-of-capoeira-full-explaination/)
+[For a more in depth look at Capoeira styles, check out our article on the various Capoeira styles and what makes them unique.](/blog/the-different-styles-of-capoeira-full-explaination/)

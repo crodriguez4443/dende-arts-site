@@ -33,12 +33,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Cabra valente é bamba na capoeira<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Cabra valente é bamba na capoeira<br>
 É bamba na capoeira<br>
 É bamba na capoeira<br><br>
 <b>Cabra valente é bamba na capoeira<br>
@@ -60,7 +60,7 @@ A cabeçada ligeira<br>
 <b>Banda de capoeira</b><br><br>
 A regional mandingueira<br>
 <b>Banda de capoeira</b></td>
-        <td>Tough guy is bamba in capoeira<br>
+<td>Tough guy is bamba in capoeira<br>
 Bamba in capoeira<br>
 Bamba in capoeira<br><br>
 Tough guy is bamba in capoeira<br>
@@ -80,7 +80,7 @@ The quick headbutt<br>
 Capoeira banda<br><br>
 The mandigueira regional<br>
 Capoeira banda</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Mestre Boneco

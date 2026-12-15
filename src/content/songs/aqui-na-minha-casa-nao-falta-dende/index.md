@@ -12,32 +12,32 @@ excerpt: "Eee aruandê Eee aruandê Aqui na minha casa não falta dendê"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Eee aruandê Eee aruandê<br>
-            Aqui na minha casa não falta dendê<br><br>
-            <strong>Eee aruandê Eee aruandê<br>
-            Aqui na minha casa não falta dendê</strong><br><br>
-            Aqui na minha casa<br><br>
-            <strong>Não falta dendê</strong><br><br>
-            Aqui na minha casa<br><br>
-            <strong>Não falta dendê</strong>
-        </td>
-        <td>
-            Eee aruandê Eee aruandê<br>
-            Here in my house there is no lack of oil<br><br>
-            <strong>Eee aruandê Eee aruandê<br>
-            Here in my house there is no lack of oil</strong><br><br>
-            Here in my house<br><br>
-            <strong>There is no lack of oil</strong><br><br>
-            Here in my house<br><br>
-            <strong>There is no lack of oil</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Eee aruandê Eee aruandê<br>
+Aqui na minha casa não falta dendê<br><br>
+<strong>Eee aruandê Eee aruandê<br>
+Aqui na minha casa não falta dendê</strong><br><br>
+Aqui na minha casa<br><br>
+<strong>Não falta dendê</strong><br><br>
+Aqui na minha casa<br><br>
+<strong>Não falta dendê</strong>
+</td>
+<td>
+Eee aruandê Eee aruandê<br>
+Here in my house there is no lack of oil<br><br>
+<strong>Eee aruandê Eee aruandê<br>
+Here in my house there is no lack of oil</strong><br><br>
+Here in my house<br><br>
+<strong>There is no lack of oil</strong><br><br>
+Here in my house<br><br>
+<strong>There is no lack of oil</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

@@ -9,36 +9,36 @@ layout: "blog-post-layout.njk"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Que bom<br>
-            Estar com vocês<br>
-            Aqui nesta roda<br>
-            Com este conjunto<br>
-            <br>
-            <strong>Bahia axé, axé Bahia<br>
-            Bahia axé, axé Bahia</strong><br>
-            <br>
-            Io ioioioioo Ioioioo Ioioioo<br>
-            Io ioioioioo Ioioioo Ioioioo
-        </td>
-        <td>
-            How nice<br>
-            To be with you<br>
-            Here in this roda<br>
-            With all of us together<br>
-            <br>
-            <strong>Bahia Axé, Axé Bahia<br>
-            Bahia Axé, Axé Bahia</strong><br>
-            <br>
-            Io ioioioioo Ioioioo Ioioioo<br>
-            Io ioioioioo Ioioioo Ioioioo
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Que bom<br>
+Estar com vocês<br>
+Aqui nesta roda<br>
+Com este conjunto<br>
+<br>
+<strong>Bahia axé, axé Bahia<br>
+Bahia axé, axé Bahia</strong><br>
+<br>
+Io ioioioioo Ioioioo Ioioioo<br>
+Io ioioioioo Ioioioo Ioioioo
+</td>
+<td>
+How nice<br>
+To be with you<br>
+Here in this roda<br>
+With all of us together<br>
+<br>
+<strong>Bahia Axé, Axé Bahia<br>
+Bahia Axé, Axé Bahia</strong><br>
+<br>
+Io ioioioioo Ioioioo Ioioioo<br>
+Io ioioioioo Ioioioo Ioioioo
+</td>
+</tr>
 </table>
 
 <figcaption>

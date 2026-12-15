@@ -16,102 +16,102 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>No tempo do cativeiro<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>No tempo do cativeiro<br>
 Quando o senhor me batia<br>
 Eu rezava pra Nossa Senhora<br>
 Como a pancada doía</td>
-        <td>In the time of captivity<br>
+<td>In the time of captivity<br>
 When the lord would beat me<br>
 I prayed to Our Lady<br>
 How the blow hurt</td>
-    </tr>
-    <tr>
-        <td><strong>No tempo do cativeiro<br>
+</tr>
+<tr>
+<td><strong>No tempo do cativeiro<br>
 Quando o senhor me batia<br>
 Eu rezava pra Nossa Senhora, ai meu Deus<br>
 Como a pancada doía</strong></td>
-        <td><strong>In the time of captivity<br>
+<td><strong>In the time of captivity<br>
 When the lord would beat me<br>
 I prayed to Our Lady, oh my God<br>
 How the blow hurt</strong></td>
-    </tr>
-    <tr>
-        <td>No tempo do cativeiro<br>
+</tr>
+<tr>
+<td>No tempo do cativeiro<br>
 Eu não posso nem me lembrar<br>
 O negão só trabalhava<br>
 Apanhava pra nada ganhar</td>
-        <td>In the time of captivity<br>
+<td>In the time of captivity<br>
 I can't even remember<br>
 The black man only worked<br>
 He was beaten in exchange for nothing</td>
-    </tr>
-    <tr>
-        <td><strong>No tempo do cativeiro<br>
+</tr>
+<tr>
+<td><strong>No tempo do cativeiro<br>
 Quando o senhor me batia<br>
 Eu rezava pra Nossa Senhora, ai meu Deus<br>
 Como a pancada doía</strong></td>
-        <td><strong>In the time of captivity<br>
+<td><strong>In the time of captivity<br>
 When the lord would beat me<br>
 I prayed to Our Lady, oh my God<br>
 How the blow hurt</strong></td>
-    </tr>
-    <tr>
-        <td>Mamãe tá me chamando<br>
+</tr>
+<tr>
+<td>Mamãe tá me chamando<br>
 Vovô mandou me chamar<br>
 No tempo do cativeiro<br>
 Capoeira eu quero jogar</td>
-        <td>Mom is calling me<br>
+<td>Mom is calling me<br>
 Grandpa sent for me<br>
 In the time of captivity<br>
 Capoeira I want to play</td>
-    </tr>
-    <tr>
-        <td><strong>No tempo do cativeiro<br>
+</tr>
+<tr>
+<td><strong>No tempo do cativeiro<br>
 Quando o senhor me batia<br>
 Eu rezava pra Nossa Senhora, ai meu Deus<br>
 Como a pancada doía</strong></td>
-        <td><strong>In the time of captivity<br>
+<td><strong>In the time of captivity<br>
 When the lord would beat me<br>
 I prayed to Our Lady, oh my God<br>
 How the blow hurt</strong></td>
-    </tr>
-    <tr>
-        <td>A vovó tá me chamando<br>
+</tr>
+<tr>
+<td>A vovó tá me chamando<br>
 Vovó mandou me chamar<br>
 Essa roda sagrada o garoto<br>
 Capoeira eu quero jogar</td>
-        <td>Grandma is calling me<br>
+<td>Grandma is calling me<br>
 Grandma sent for me<br>
 This sacred roda the boy<br>
 Capoeira I want to play</td>
-    </tr>
-    <tr>
-        <td><strong>No tempo do cativeiro<br>
+</tr>
+<tr>
+<td><strong>No tempo do cativeiro<br>
 Quando o senhor me batia<br>
 Eu rezava pra Nossa Senhora, ai meu Deus<br>
 Como a pancada doía</strong></td>
-        <td><strong>In the time of captivity<br>
+<td><strong>In the time of captivity<br>
 When the lord would beat me<br>
 I prayed to Our Lady, oh my God<br>
 How the blow hurt</strong></td>
-    </tr>
-    <tr>
-        <td>Ie, ai meu bem<br>
+</tr>
+<tr>
+<td>Ie, ai meu bem<br>
 Como a pancada doía</td>
-        <td>Hey, baby<br>
+<td>Hey, baby<br>
 How the blow hurt</td>
-    </tr>
-    <tr>
-        <td>Ie, ai meu Deus<br>
+</tr>
+<tr>
+<td>Ie, ai meu Deus<br>
 Como a pancada doía</td>
-        <td>Hey, oh my God<br>
+<td>Hey, oh my God<br>
 How the blow hurt</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

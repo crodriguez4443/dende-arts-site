@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Balanca é, balanca<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Balanca é, balanca<br>
 Balanca é, balanca<br>
 Que esse jogo é de bamba<br>
 Esse jogo é de bamba<br><br>
@@ -53,7 +53,7 @@ Meu mestre me falou, meu mestre me falou<br><br>
 Balanca é, balanca<br>
 Que esse jogo é de bamba<br>
 Esse jogo é de bamba</strong></td>
-        <td>Balance is, balance<br>
+<td>Balance is, balance<br>
 Balance is, balance<br>
 That this game is tough<br>
 This game is tough (for the strong)<br><br>
@@ -86,7 +86,7 @@ My master told me, my master told me<br><br>
 Balance is, balance<br>
 That this game sucks<br>
 This game is badass</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

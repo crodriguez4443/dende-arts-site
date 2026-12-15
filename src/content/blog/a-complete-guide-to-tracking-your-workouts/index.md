@@ -9,7 +9,7 @@ layout: "blog-post-layout.njk"
 
 Tracking you fitness will 100% make you more fit. Taking the guess work out and seeing your progress written down is a great booster to your motivation. It also gives an objective account of what you are doing and how much you're doing it - which will help you make gains.
 
-[![](images/neo-from-matrix.gif)](https://dendearts.com/wp-content/uploads/2021/04/neo-from-matrix.gif)
+![](images/neo-from-matrix.gif)
 
 There are four steps to tracking your fitness routine - either new or existing.
 
@@ -75,7 +75,7 @@ More on how to set this up in a later section!
 
 ### 2\. Forget the perfect workout plan
 
-[![](images/perfect-plan-1-1024x683.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/perfect-plan-1-scaled.jpeg)
+![](images/perfect-plan-1-1024x683.jpeg)
 
 There is no perfect plan so don't sweat it.
 
@@ -87,7 +87,7 @@ If you put down 4 sets of bench press at 150% bodyweight for 10 reps, you could 
 
 ### 3\. Make iterations on your workout
 
-[![](images/iterations-1.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/iterations-1.jpeg)
+![](images/iterations-1.jpeg)
 
 Once you do your workout routine, it's time to edit it. Was the workout too hard or too easy? You are the boss here. Change the workout as you see fit. Add or subtract exercises. Arrange the sets and reps according to what you think is reasonable for you. Go by your gut and don't worry about doing as much as possible. Getting into shape is about the long game. There is no 30 day shred.
 
@@ -97,7 +97,7 @@ You might think this is a lot of work, but the idea is that you yourself are cus
 
 This is where the nerdy fun begins.
 
-[![](images/calendar-week.png)](https://dendearts.com/wp-content/uploads/2021/04/calendar-week.png)
+![](images/calendar-week.png)
 
 Calendar apps are meant to give an overview of your plans for the day, week, month, and year. You can use this to your advantage and place on what days you will do your workouts. Similar to your routines, this is NOT SET IN STONE. Nor should it be. If you think that working out your legs 4 times a week is too much, then switch it to 2 or 3.
 
@@ -137,7 +137,7 @@ I'm sure you remember this list. Now, the next question is where do you put all 
 
 ## Stage 1: Get a workout journal
 
-[![](images/Notebook-workout-768x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/04/Notebook-workout.jpg)
+![](images/Notebook-workout-768x1024.jpg)
 
 The tried and true method. Many serious gym rats use a workout journal of some kind to log their adventure at the gym. Although there are higher-tech solutions further down, a simple notebook might be everything you need.
 
@@ -151,7 +151,7 @@ A big disadvantage with journals is that you have to re-write your workout routi
 
 An alternative that I used for a few months was a simple note taking app that came with my phone. I wrote my workout down as I did it. The next day I would copy and past the old workout into the next days sessions. This method was brutally simple and effective. If you're getting started, then try this one out.
 
-[![](images/Note-taking-app-workout-1-473x1024.png)](https://dendearts.com/wp-content/uploads/2021/04/Note-taking-app-workout-1.png)
+![](images/Note-taking-app-workout-1-473x1024.png)
 
 ## Stage 2: Use google calendar
 
@@ -161,13 +161,13 @@ A major advantage is that if you set your workouts on a repeating schedule - the
 
 ## Stage 3: Use a note taking app like Notion
 
-[![](images/Notion-day-workout-1-1024x832.png)](https://dendearts.com/wp-content/uploads/2021/04/Notion-day-workout-1.png)
+![](images/Notion-day-workout-1-1024x832.png)
 
 Notion is a database. It's a little complicated to get started, but I personally manage a lot of my projects and activities on Notion. I started putting down my workouts on notion when I realized I could create templates and copy and paste them into the new workout days.
 
 This meant all I have to do is press a few buttons and my workout was in a spreadsheet that contained all the information I needed in it. In case you're not familiar with Notion, here is a great post about getting started.
 
-[![](images/notion-workout-1-1024x584.png)](https://dendearts.com/wp-content/uploads/2021/04/notion-workout-1.png)
+![](images/notion-workout-1-1024x584.png)
 
 Here is another [blog](https://www.notion.so/Calendars-c00c23c26e31471496b540583e1b8c47) you can use to create a calendar like this one.
 
@@ -197,7 +197,7 @@ You can use the end of the month to do a basic assessment of your abilities. If 
 
 ### Tape measure to measure hypertrophy
 
-[![](images/tape-measure.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/tape-measure.jpeg)
+![](images/tape-measure.jpeg)
 
 If you're interested in hypertrophy, then bust out the measuring tape and measure the circumference of your arms, legs, etc. Whatever you're trying to get bigger (or smaller). Measure yourself at the beginning and at the end of the month.
 
@@ -205,7 +205,7 @@ This is something you can log in your note taking apparatus, separate from your 
 
 ### Look at body composition (selfie time)
 
-[![](images/selfie-695x1024.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/selfie.jpeg)
+![](images/selfie-695x1024.jpeg)
 
 Besides the more objective measure, a major reason we workout is to look good! There's no shame here. Take out your phone and take a few photos to see if you're meeting whatever goals you're setting out for. Another reason to use Notion is that you can add photos, but again, it's not necessary!
 

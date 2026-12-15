@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Pedra bruta lapidada<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Pedra bruta lapidada<br>
 Esculpida de sangue e suor<br>
 Um rubi que jamais se apaga<br>
 Eu sou o brilho do diamante no sol<br><br>
@@ -44,7 +44,7 @@ Que vem dos meu ancestrais<br><br>
 Esculpida de sangue e suor<br>
 Um rubi que jamais se apaga<br>
 Eu sou o brilho do diamante no sol</strong></td>
-        <td><strong>Faceted rough stone<br>
+<td><strong>Faceted rough stone<br>
 Carved from blood and sweat<br>
 A ruby that never goes out<br>
 I'm the sparkle of the diamond in the sun</strong><br><br>
@@ -68,7 +68,7 @@ That comes from my ancestors<br><br>
 Carved from blood and sweat<br>
 A ruby that never goes out<br>
 I'm the sparkle of the diamond in the sun</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Mestre Touro

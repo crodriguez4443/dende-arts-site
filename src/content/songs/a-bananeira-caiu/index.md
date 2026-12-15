@@ -15,14 +15,14 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>O facão bateu em baixo<br><strong>A bananeira caiu</strong><br>O facão bateu em baixo<br><strong>A bananeira caiu</strong><br>Cai cai bananeira<br><strong>A bananeira caiu</strong><br>cai cai bananeira<br><strong>A bananeira caiu</strong><br>Cai cai bananeira<br>Rabo de Arraia e nao rasteira<br><strong>Cai cai bananeira<br>Rabo de Arraia é nao rasteira</strong></td>
-        <td>The machete hit low<br><strong>The banana tree fell</strong><br>The machete hit low<br><strong>The banana tree fell</strong><br>Cai falls banana<br><strong>The banana tree fell</strong><br>falls falls banana<br><strong>The banana tree fell</strong><br>Cai falls banana<br>Stingray tail and not creeping<br><strong>Cai falls banana<br>Arraia's tail is not creeping</strong></td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>O facão bateu em baixo<br><strong>A bananeira caiu</strong><br>O facão bateu em baixo<br><strong>A bananeira caiu</strong><br>Cai cai bananeira<br><strong>A bananeira caiu</strong><br>cai cai bananeira<br><strong>A bananeira caiu</strong><br>Cai cai bananeira<br>Rabo de Arraia e nao rasteira<br><strong>Cai cai bananeira<br>Rabo de Arraia é nao rasteira</strong></td>
+<td>The machete hit low<br><strong>The banana tree fell</strong><br>The machete hit low<br><strong>The banana tree fell</strong><br>Cai falls banana<br><strong>The banana tree fell</strong><br>falls falls banana<br><strong>The banana tree fell</strong><br>Cai falls banana<br>Stingray tail and not creeping<br><strong>Cai falls banana<br>Arraia's tail is not creeping</strong></td>
+</tr>
 </table>
 
 <figcaption>

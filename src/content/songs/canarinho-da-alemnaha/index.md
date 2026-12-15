@@ -17,12 +17,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Canarinho da alemanha<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Canarinho da alemanha<br>
 Quem matou meu curió<br>
 Eu jogo Capoeira<br>
 Mestre Bimba é o melhor ê<br><br>
@@ -40,7 +40,7 @@ Eu jogo Capoeira<br>
 Na bahia é maceio ê<br><br>
 <strong>Canarinho da alemanha<br>
 Quem matou meu curió</strong></td>
-        <td>German canary<br>
+<td>German canary<br>
 Who killed my bullfinch (songbird)<br>
 I play Capoeira<br>
 Mestre Bimba is the best<br><br>
@@ -58,7 +58,7 @@ I play Capoeira<br>
 In Bahia it's maceio<br><br>
 Germany canary<br>
 Who killed my bullfinch (songbird)</td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

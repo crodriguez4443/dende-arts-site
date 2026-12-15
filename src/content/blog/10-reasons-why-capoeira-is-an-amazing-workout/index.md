@@ -82,7 +82,7 @@ The more complexity you add to your movement, the more your proprioception impro
 
 here is a video of [the 10 most basic movements in Capoeira](https://www.youtube.com/watch?v=8Nofh0u2l3Q). You can read more about how to do them in the link below the video
 
-https://dendearts.com/10-basic-capoeira-movements-for-beginners/
+https://dendearts.com/blog/10-basic-capoeira-movements-for-beginners/
 
 ## 4\. Balance on our feet and our hands
 

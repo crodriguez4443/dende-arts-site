@@ -524,6 +524,6 @@ The time has come
 
 Many great rodas finished with this song. The message is simple. it's time to end the roda. We're leaving now. Goodbye! This is a great note to leave this article on. If you're interested in Capoeira instruments, make sure to check out our page (below) where you can purchase pandeiros, atabaques, reco-recos, and of course, Berimbaus straight from Brazil!
 
-[See Capoeira Instruments](https://dendearts.com/resources/instruments/)
+See Capoeira Instruments
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/fNk3m-Gxbhg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

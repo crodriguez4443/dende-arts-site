@@ -83,7 +83,7 @@ Most people will want to stay at this level for a while before moving onto a bri
 
 ![](images/12-1024x819.jpg)
 
-https://dendearts.com/fix-wrist-pain-wrist-stretches-for-prevention-and-healing/
+https://dendearts.com/blog/fix-wrist-pain-wrist-stretches-for-prevention-and-healing/
 
 ## Bridge on the floor
 

@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Jogar capoeira de Angola<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Jogar capoeira de Angola<br>
 Não é brincadeira<br>
 Menino vem ver, lelê<br>
 Com a cabeça no chão<br>
@@ -64,7 +64,7 @@ Menino vem ver, lelê<br>
 Com a cabeça no chão<br>
 Vai saindo de aú<br>
 Completando rolê</strong></td>
-        <td>To play capoeira Angola<br>
+<td>To play capoeira Angola<br>
 Is no joke<br>
 Boy come see, lele<br>
 With the head on the ground<br>
@@ -109,7 +109,7 @@ Boy come see, lele<br>
 With the head on the ground<br>
 Get out with an aú<br>
 Completing with rolê</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

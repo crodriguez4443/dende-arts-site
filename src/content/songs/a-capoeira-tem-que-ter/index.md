@@ -13,14 +13,14 @@ excerpt: "A capoeira tem que ter molejo A capoeira tem que balancar"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>A capoeira tem que ter molejo<br>A capoeira tem que balancar<br><strong>A capoeira tem que ter molejo<br>A capoeira tem que balançar</strong><br>a capoeira tem que ter energia<br>muita malicia pra poder jogar<br><strong>A capoeira tem que ter molejo<br>A capoeira tem que balançar</strong><br>a capoeira tem que ter energia<br>muita mandinga pra poder vadiar<br><strong>A capoeira tem que ter molejo<br>A capoeira tem que balançar</strong></td>
-        <td>Capoeira has to have a bounce<br>Capoeira has to balance<br><strong>Capoeira has to have a bounce<br>Capoeira has to swing</strong><br>capoeira must have energy<br>too much malice to be able to play<br><strong>Capoeira has to have a bounce<br>Capoeira has to swing</strong><br>capoeira must have energy<br>a lot of mandinga to be able to have fun<br><strong>Capoeira has to have a bounce<br>Capoeira has to swing</strong></td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>A capoeira tem que ter molejo<br>A capoeira tem que balancar<br><strong>A capoeira tem que ter molejo<br>A capoeira tem que balançar</strong><br>a capoeira tem que ter energia<br>muita malicia pra poder jogar<br><strong>A capoeira tem que ter molejo<br>A capoeira tem que balançar</strong><br>a capoeira tem que ter energia<br>muita mandinga pra poder vadiar<br><strong>A capoeira tem que ter molejo<br>A capoeira tem que balançar</strong></td>
+<td>Capoeira has to have a bounce<br>Capoeira has to balance<br><strong>Capoeira has to have a bounce<br>Capoeira has to swing</strong><br>capoeira must have energy<br>too much malice to be able to play<br><strong>Capoeira has to have a bounce<br>Capoeira has to swing</strong><br>capoeira must have energy<br>a lot of mandinga to be able to have fun<br><strong>Capoeira has to have a bounce<br>Capoeira has to swing</strong></td>
+</tr>
 </table>
 
 <figcaption>Author: Mestre Fanho</figcaption>

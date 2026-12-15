@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Ê, la laê laê la<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Ê, la laê laê la<br>
 La laê laê la<br>
 Lê lê lê lê la la<br><br>
 <strong>Ê, la laê laê la<br>
@@ -65,7 +65,7 @@ La laê laê la<br><br>
 <strong>Ê, la laê laê la<br>
 La laê laê la<br>
 Lê lê lê lê la la</strong></td>
-        <td>Ê, la laê laê la<br>
+<td>Ê, la laê laê la<br>
 La laê laê la<br>
 Lê lê lê lê la la<br><br>
 <strong>Ê, la laê laê la<br>
@@ -111,7 +111,7 @@ La laê laê la<br><br>
 <strong>Ê, la laê laê la<br>
 La laê laê la<br>
 Lê lê lê lê la la</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
     Author: Unknown

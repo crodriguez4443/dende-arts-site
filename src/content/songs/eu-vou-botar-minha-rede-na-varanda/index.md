@@ -10,34 +10,34 @@ layout: "blog-post-layout.njk"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Eu vou botar minha rede na varanda<br>
-            Eu quero ver minha rede balançar<br>
-            Balança rede ioio<br>
-            Balança rede iaia<br>
-            <br>
-            <strong>Eu vou botar minha rede na varanda</strong><br>
-            <strong>Eu quero ver minha rede balançar</strong><br>
-            <strong>Balança rede ioio</strong><br>
-            <strong>Balança rede iaia</strong>
-        </td>
-        <td>
-            I’m going to put my hammock on the porch/balcony<br>
-            I want to see my hammock swing<br>
-            swing hammock ioio<br>
-            Swing hammoch iaia<br>
-            <br>
-            <strong>I’m going to put my hammock on the porch<br>
-            I want to see my hammock swing<br>
-            swing hammock ioio<br>
-            Swing hammoch iaia</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Eu vou botar minha rede na varanda<br>
+Eu quero ver minha rede balançar<br>
+Balança rede ioio<br>
+Balança rede iaia<br>
+<br>
+<strong>Eu vou botar minha rede na varanda</strong><br>
+<strong>Eu quero ver minha rede balançar</strong><br>
+<strong>Balança rede ioio</strong><br>
+<strong>Balança rede iaia</strong>
+</td>
+<td>
+I’m going to put my hammock on the porch/balcony<br>
+I want to see my hammock swing<br>
+swing hammock ioio<br>
+Swing hammoch iaia<br>
+<br>
+<strong>I’m going to put my hammock on the porch<br>
+I want to see my hammock swing<br>
+swing hammock ioio<br>
+Swing hammoch iaia</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

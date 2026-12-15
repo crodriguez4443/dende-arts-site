@@ -26,12 +26,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>O berimbau tá tocando<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>O berimbau tá tocando<br>
 A roda tá se formando<br>
 O meu mestre tá chamando<br>
 Quero ver quem vai jogar<br><br>
@@ -70,7 +70,7 @@ Para adversário voce derrubar<br><br>
 A roda tá se formando<br>
 O meu mestre tá chamando<br>
 Quero ver quem vai jogar</b></td>
-        <td>The berimbau is playing<br>
+<td>The berimbau is playing<br>
 The roda is forming<br>
 My master is calling<br>
 I want to see who will play<br><br>
@@ -109,7 +109,7 @@ The berimbau is playing<br>
 The roda is forming<br>
 My master is calling<br>
 I want to see who will play</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

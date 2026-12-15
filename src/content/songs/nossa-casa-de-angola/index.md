@@ -17,12 +17,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Dendê O Dendê O,<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Dendê O Dendê O,<br>
 Essa casa de Angola,<br>
 Areia fina, sacode a poeira,<br>
 Vem ver Janainha, Rainha do mar<br><br>
@@ -34,7 +34,7 @@ Vem ver Janainha<br><br>
 <strong>Rainha do mar</strong><br><br>
 Vem ver Janainha<br><br>
 <strong>Rainha do mar</strong></td>
-        <td>Dende O Dende O,<br>
+<td>Dende O Dende O,<br>
 This house in Angola,<br>
 Fine sand, shake off the dust,<br>
 Come see Janainha, Queen of the Sea<br><br>
@@ -46,7 +46,7 @@ Come see Janainha<br><br>
 <strong>Queen of the sea</strong><br><br>
 Come see Janainha<br><br>
 <strong>Queen of the sea</strong></td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

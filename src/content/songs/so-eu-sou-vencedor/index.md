@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Só eu sou vencedor<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Só eu sou vencedor<br>
 Ô iaiá da batalha liberal<br>
 Entre o Rio de Janeiro<br>
 Pernambuco e Ceará<br><br>
@@ -38,8 +38,8 @@ Capoeira de Angola me ajudou a vencer<br><br>
 <strong>Ê ê ê ê</strong><br><br>
 Eu venci a batalha era eu e você<br><br>
 <strong>Ê ê ê ê</strong>
-        </td>
-        <td>Only I am the winner<br>
+</td>
+<td>Only I am the winner<br>
 Oh iaiá of the liberal battle<br>
 Between Rio de Janeiro<br>
 Pernambuco and Ceará<br><br>
@@ -58,8 +58,8 @@ Capoeira de Angola helped me win<br><br>
 <strong>Ê ê ê ê</strong><br><br>
 I won the battle it was you and me<br><br>
 <strong>Ê ê ê ê</strong>
-        </td>
-    </tr>
+</td>
+</tr>
 </table>
 <figcaption>
 Author: Unknown 

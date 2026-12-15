@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Sei que a Capoeira me faz tão bem<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Sei que a Capoeira me faz tão bem<br>
 Sem ela eu não vivo bem<br>
 A Capoeira me faz tão bem<br><br>
 <strong>Sei que a Capoeira me faz tão bem<br>
@@ -38,7 +38,7 @@ Tudo o que eu tenho é minha alegria<br><br>
 <strong>Sei que a Capoeira me faz tão bem<br>
 Sem ela eu não vivo bem<br>
 A Capoeira me faz tão bem</strong></td>
-        <td>I know that Capoeira does me so well<br>
+<td>I know that Capoeira does me so well<br>
 Without her I don't live well<br>
 Capoeira does me so well<br><br>
 <strong>I know that Capoeira does me so well<br>
@@ -56,7 +56,7 @@ All I have is my joy<br><br>
 <strong>I know that Capoeira does me so well<br>
 Without her I don't live well<br>
 Capoeira does me so well</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

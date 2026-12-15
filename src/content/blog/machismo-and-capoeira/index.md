@@ -46,7 +46,7 @@ To provide some context, the event was a Women in Capoeira event, ie. meant to c
 
 ## SHARES
 
-The video has been shared many times and Mestre Ferradura, who is the topic of last week’s [post (Capoeira, with no Mestre)](https://dendearts.com/capoeira-without-a-mestre/), wrote a [blog](http://www.capoeirariodejaneiro.com.br/2017/06/21/violencia-sexo-e-fofoca/) article about the event. The reactions to the video came from men and women, universally condemning the actions of the Mestre who is in the video.
+The video has been shared many times and Mestre Ferradura, who is the topic of last week’s post (Capoeira, with no Mestre), wrote a [blog](http://www.capoeirariodejaneiro.com.br/2017/06/21/violencia-sexo-e-fofoca/) article about the event. The reactions to the video came from men and women, universally condemning the actions of the Mestre who is in the video.
 
 This issue is viral in another way. Many women who  have been in Capoeira have experienced some amount of harassment, verbal or physical from another Capoeirista. There are many men guilty of the same thing, but they were not recorded or called out for their actions by others who might have witnessed it in the roda.
 

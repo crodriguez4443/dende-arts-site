@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Lê lê lê lê lê lê<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Lê lê lê lê lê lê<br>
 Deixa o berimbau te levar<br>
 Lê lê lê lê lê lê<br>
 Pro mundo da capoeira<br>
@@ -81,7 +81,7 @@ Lê lê lê lê lê lê<br>
 Pro mundo da capoeira<br>
 Ioiô iaiá<br>
 Ioiô iaiá</strong></td>
-        <td>Lê lê lê lê lê lê<br>
+<td>Lê lê lê lê lê lê<br>
 Let the berimbau take you<br>
 Lê lê lê lê lê lê<br>
 To the world of capoeira<br>
@@ -143,7 +143,7 @@ Lê lê lê lê lê lê<br>
 To the world of capoeira<br>
 Ioiô iaiá<br>
 Ioiô iaiá</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Fala Mansa

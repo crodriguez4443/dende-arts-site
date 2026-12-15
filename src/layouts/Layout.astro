@@ -219,8 +219,7 @@ const organizationSchema = {
   <script src="/js/nav.js" defer></script>
   <script>document.getElementById('current-year').textContent = String(new Date().getFullYear());</script>
   <script>import '../scripts/motion.ts';</script>
-  <script src="https://unpkg.com/lunr/lunr.js" defer></script>
-  <script src="/js/search.js" defer></script>
+  <!-- La búsqueda vive en /search/ (src/pages/search.astro); ya no se carga lunr en cada página. -->
   <script src="/js/product-quantity.js" defer></script>
   <script src="/js/cart-utils.js" defer></script>
   <script src="/js/cart-display.js" defer></script>

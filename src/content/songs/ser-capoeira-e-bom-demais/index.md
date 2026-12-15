@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>A capoeira traçou o meu caminho<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>A capoeira traçou o meu caminho<br>
 Sua história carreguei no coração<br>
 Entrelaçado pelo amor que tenho a ela<br>
 Eu vou seguindo sempre em sua direção<br><br>
@@ -54,7 +54,7 @@ Ser como um pássaro e não ter asas pra voar<br><br>
 <strong>É muito bom<br>
 É bom demais<br>
 Ser capoeira é bom demais</strong></td>
-        <td>Capoeira traced my path<br>
+<td>Capoeira traced my path<br>
 Its story I carried in my heart<br>
 Entwined by the love I have for it<br>
 I'm always going in its direction<br><br>
@@ -89,7 +89,7 @@ Being like a bird and not having wings to fly<br><br>
 <strong>It is very good<br>
 Is too good<br>
 Being capoeira is too good</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

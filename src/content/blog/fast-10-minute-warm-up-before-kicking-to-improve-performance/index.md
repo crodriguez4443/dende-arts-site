@@ -23,7 +23,7 @@ These exercises below are meant to prepare the body for the explosive movements 
 
 ## Hip rotations
 
-[![](images/hip-rotations-1024x594.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/hip-rotations.jpeg)
+![](images/hip-rotations-1024x594.jpeg)
 
 Single leg hip rotations are a fantastic way to build stability along the base leg and into the hips. One leg will sweep from the outside to the inside, like a crescent kick. This "kick" will be slow, with a straight leg, and you need to control it through the entire range of motion. Next we reverse the kick, moving from the inside to the outside. Do not let the foot touch the floor.
 
@@ -31,7 +31,7 @@ Might look and sound easy, this is a deceptively difficult and effective protoco
 
 ## Dynamic stretches
 
-[![](images/dynamic-stretches-1024x1024.png)](https://dendearts.com/wp-content/uploads/2021/04/dynamic-stretches.png)
+![](images/dynamic-stretches-1024x1024.png)
 
 **There is a debate regarding the kind of stretching you should do before any physical activity. There is pretty good research on this, and the science says that dynamic is preferred before a workout.** Passive stretching is better for after a workout.
 
@@ -72,7 +72,7 @@ Stretches ideally take place at the end of your workout. These three stretches t
 
 ### Hip-flexors Stretch
 
-[![](images/hip-flexor-stretches-1024x683.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/hip-flexor-stretches-scaled.jpeg)
+![](images/hip-flexor-stretches-1024x683.jpeg)
 
 There are two ways to do this stretch. The first is with the knee on the ground and the chest up. Placing the knee on the ground helps remove weight from your knee, which can be uncomfortable. Keeping the knee on the ground also decreases the intensity of the stretch. Another way to regress this hip-flexor stretch is to lower the chest a few degrees. By bringing up the chest, you will creating a lot more tension on the hip-flexor. Hold this position for 30 seconds to a two minutes.
 
@@ -80,7 +80,7 @@ The second method is to hold your lunge with you knee off the ground. This varia
 
 ### Hamstrings Stretch
 
-[![](images/hamstrings-stretch-1024x768.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/hamstrings-stretch-scaled.jpeg)
+![](images/hamstrings-stretch-1024x768.jpeg)
 
 There is a reason you don't want to stretch your hamstrings the traditional way of reaching down to the floor, touching your toes. In most cases people worry more about touching their toes, than actually stretching. This breeds terrible habits, and a false sense of progress let on by compensations that make it look like you're flexibility is better than it is. By contrast, stretching the hamstring from the lung position avoids compensations, activates the antagonistic muscle groups, and allows the hamstring to relax in the stretch.
 
@@ -92,7 +92,7 @@ The key to this stretch is to start from a lunge position with the knee on the f
 
 ### Groin Stretch
 
-[![](images/groin-stretch-1024x768.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/groin-stretch-scaled.jpeg)
+![](images/groin-stretch-1024x768.jpeg)
 
 The last area critical to stretch is the frog stretch. Many people complain that holding this position hurts the inside part of their knees so it's advisable to hold a cushion or something soft under your weakling knees.
 

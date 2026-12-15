@@ -32,14 +32,14 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Negro não quer mais correr<br>Negro não quer mais sofrer feitor<br><br><strong>Ôoo , ôoo , ôoo</strong><br><br>Negro nasceu na senzala<br>Ficou doente sem amor<br><br><strong>Ôoo , ôoo , ôoo</strong><br><br>Ele veio do cativeiro<br>Na chibata do feitor<br>O suor que se escorria<br>É sangue do trabalhador<br><br><strong>Ôoo , ôoo , ôoo</strong><br><br>Ai meu Deus o que eu faço<br>A imagem não se apagou<br>Até hoje nessa vida<br>A escravidão não se acabou<br><br><strong>Ôoo , ôoo , ôoo</strong></td>
-        <td>Black man doesn't want to run anymore<br>Black no longer wants to suffer, overseer<br><br><strong>Ooo, ooo, ooo</strong><br><br>Black man was born in the senzala<br>Got sick without love<br><br><strong>Ooo, ooo, ooo</strong><br><br>He came from captivity<br>In the overseer's whip<br>The sweat that ran<br>Is the worker's blood<br><br><strong>Ooo, ooo, ooo</strong><br><br>Oh my God what do I do<br>The image did not fade<br>Even today in this life<br>Slavery is not over<br><br><strong>Ooo, ooo, ooo</strong></td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Negro não quer mais correr<br>Negro não quer mais sofrer feitor<br><br><strong>Ôoo , ôoo , ôoo</strong><br><br>Negro nasceu na senzala<br>Ficou doente sem amor<br><br><strong>Ôoo , ôoo , ôoo</strong><br><br>Ele veio do cativeiro<br>Na chibata do feitor<br>O suor que se escorria<br>É sangue do trabalhador<br><br><strong>Ôoo , ôoo , ôoo</strong><br><br>Ai meu Deus o que eu faço<br>A imagem não se apagou<br>Até hoje nessa vida<br>A escravidão não se acabou<br><br><strong>Ôoo , ôoo , ôoo</strong></td>
+<td>Black man doesn't want to run anymore<br>Black no longer wants to suffer, overseer<br><br><strong>Ooo, ooo, ooo</strong><br><br>Black man was born in the senzala<br>Got sick without love<br><br><strong>Ooo, ooo, ooo</strong><br><br>He came from captivity<br>In the overseer's whip<br>The sweat that ran<br>Is the worker's blood<br><br><strong>Ooo, ooo, ooo</strong><br><br>Oh my God what do I do<br>The image did not fade<br>Even today in this life<br>Slavery is not over<br><br><strong>Ooo, ooo, ooo</strong></td>
+</tr>
 </table>
 <figcaption>
 

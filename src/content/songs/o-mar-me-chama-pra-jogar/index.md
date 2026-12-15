@@ -26,12 +26,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>O mar me chama pra jogar<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>O mar me chama pra jogar<br>
 Capoeira na roda<br>
 Mas um dia eu chego lá<br>
 <br>
@@ -68,7 +68,7 @@ Eu tenho fé<br>
 Se Deus quiser<br>
 Eu chego lá, camará<br>
 Eu tenho fé</strong></td>
-        <td>The sea calls me to play<br>
+<td>The sea calls me to play<br>
 Capoeira in the roda<br>
 But one day I'll get there<br>
 <br>
@@ -105,7 +105,7 @@ I have faith<br>
 If it is God's will<br>
 I'll get there, buddy<br>
 I have faith</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

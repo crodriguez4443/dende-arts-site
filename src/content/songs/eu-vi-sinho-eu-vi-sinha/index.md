@@ -16,14 +16,14 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td><strong>Eu vi sinhô, eu vi sinhá</strong><br><br>O menino pulava pra qui<br>O menino pulava pra cá<br><br><strong>Eu vi sinhô, eu vi sinhá</strong><br><br>E lá no cais da Bahia<br>Eu vi Mestre Bimba jogar<br><br><strong>Eu vi sinhô, eu vi sinhá</strong><br><br>E lá no cais da Bahia<br>Eu vi seu Pastinha jogar<br><br><strong>Eu vi sinhô, eu vi sinhá</strong></td>
-        <td><strong>I saw mister, I saw madam</strong><br><br>The boy jumped here<br>The boy would jump there<br><br><strong>I saw mister, I saw madam</strong><br><br>And there on the pier in Bahia<br>I saw Mestre Bimba play<br><br><strong>I saw mister, I saw madam</strong><br><br>And there on the pier in Bahia<br>I saw Mr. Pastinha play<br><br><strong>I saw mister, I saw madam</strong></td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td><strong>Eu vi sinhô, eu vi sinhá</strong><br><br>O menino pulava pra qui<br>O menino pulava pra cá<br><br><strong>Eu vi sinhô, eu vi sinhá</strong><br><br>E lá no cais da Bahia<br>Eu vi Mestre Bimba jogar<br><br><strong>Eu vi sinhô, eu vi sinhá</strong><br><br>E lá no cais da Bahia<br>Eu vi seu Pastinha jogar<br><br><strong>Eu vi sinhô, eu vi sinhá</strong></td>
+<td><strong>I saw mister, I saw madam</strong><br><br>The boy jumped here<br>The boy would jump there<br><br><strong>I saw mister, I saw madam</strong><br><br>And there on the pier in Bahia<br>I saw Mestre Bimba play<br><br><strong>I saw mister, I saw madam</strong><br><br>And there on the pier in Bahia<br>I saw Mr. Pastinha play<br><br><strong>I saw mister, I saw madam</strong></td>
+</tr>
 </table>
 <figcaption>
     Author: Unknown

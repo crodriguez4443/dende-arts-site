@@ -24,12 +24,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Saia do mar, minha sereia<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Saia do mar, minha sereia<br>
 Saia do mar venha brincar na areia<br><br>
 <b>Saia do mar, minha sereia</b><br><br>
 Saia do mar venha brincar na areia<br><br>
@@ -38,7 +38,7 @@ Chega pra cá, venha brincar na areia<br>
 <b><br>Saia do mar, minha sereia</b><br><br>
 Saia do mar venha sambar na areia<br><br>
 <b>Saia do mar, minha sereia</b></td>
-        <td>Get out of the sea, my mermaid<br>
+<td>Get out of the sea, my mermaid<br>
 Get out of the sea come and play in the sand<br><br>
 Get out of the sea, my mermaid<br><br>
 Get out of the sea come and play in the sand<br><br>
@@ -47,7 +47,7 @@ Get over here, come and play in the sand<br><br>
 Get out of the sea, my mermaid<br><br>
 Get out of the sea come dance samba in the sand<br><br>
 Get out of the sea, my mermaid</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown (Do you know who wrote this song? Tell us in the comments!)

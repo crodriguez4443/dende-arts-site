@@ -67,6 +67,6 @@ The arranhado is perhaps the most technically difficult of the three notes to pl
 
 If you’re buying your first berimbau, I suggest buying a medio. The reason is that the Gunga and the viola are more difficult to hold and string, respectively. Often times, the gunga’s cabaça is so big that it gets in the way of holding it. If you have smaller hands, this goes double for you. The viola easier to hold, but usually more difficult to set up. The verga (wood) of the viola is usually thicker, requiring much more strength to string. The medio is a good middle ground of both that is easy to hold and string. 
 
-If you’re looking for a berimbau, we have a [resource page](https://dendearts.com/resources/instruments/) where we can point you to some excellent berimbaus and other Capoeira instruments. 
+If you’re looking for a berimbau, we have a resource page where we can point you to some excellent berimbaus and other Capoeira instruments. 
 
-[Buy a Berimbau](https://dendearts.com/resources/instruments/)
+Buy a Berimbau

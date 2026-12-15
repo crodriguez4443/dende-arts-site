@@ -19,7 +19,7 @@ In the 1980's, Rainha VL2500 exploded in sports like Futsal (indoor soccer), bas
 
 Since the 90's, Rainha VL2500 has become more of a casual shoe that has since been adopted by the Capoeira community. In Capoeira, it's very common to see the Rainha used. This is partly because of the popularity of the shoe, its price, and its increasing adoption by Capoeiristas around the world.
 
-[![](images/arthur-viu-with-rainhas-1.jpeg)](https://dendearts.com/wp-content/uploads/2021/10/arthur-viu-with-rainhas-1.jpeg)
+![](images/arthur-viu-with-rainhas-1.jpeg)
 
 Want to join the thousands of Capoeirsitas that have a pair of Rainhas? Check out a link to see different sizes and styles. Rainhas come in a lot of awesome colors!
 
@@ -27,7 +27,7 @@ Want to join the thousands of Capoeirsitas that have a pair of Rainhas? Check ou
 
 If you're looking for an in-depth review of the other shoe options for Capoeirsitas, here it is. I created this review after hundreds and thousands of cumulative hours of training in each shoe option. Each shoe option has its pros and cons. Having a shoe for Capoeira is very important for Capoerisitas as you won't always be training or playing on a nice wood surface or mats.
 
-👟 [The Best Shoes for Capoeira](https://dendearts.com/the-best-shoes-for-capoeira/)
+👟 [The Best Shoes for Capoeira](/blog/the-best-shoes-for-capoeira/)
 
 ## Should you buy Rainhas for Capoeira?
 
@@ -35,7 +35,7 @@ As I mentioned. Rainhas are iconic for Capoeristas. They have become nearly as i
 
 This does not mean Rainhas are the best shoe for you either. There are several shoe options that may work better for you depending on your needs. Below, I will highlight some of the advantages and disadvantages of Rainhas for Capoeira.
 
-[![](images/IMG_6879-edited-scaled.jpg)](https://dendearts.com/wp-content/uploads/2021/10/IMG_6879-scaled.jpg)
+![](images/IMG_6879-edited-scaled.jpg)
 
 ## What makes Rainhas a good shoe for Capoeira?
 
@@ -82,7 +82,7 @@ Capoeira shoes has tons of style available. As a side note, they helped sponsor 
 
 <figure>
 
-[![](images/IMG_6880-1024x768.jpg)](https://dendearts.com/wp-content/uploads/2021/10/IMG_6880.jpg)
+![](images/IMG_6880-1024x768.jpg)
 
 <figcaption>
 

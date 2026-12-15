@@ -17,7 +17,7 @@ The Berimbau is probably the last instrument you think can be improvised. The mu
 
 ### Carry things with your pinky for improved strength and endurance
 
-[![](images/pinky-strength-768x1024.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/pinky-strength-scaled.jpeg)
+![](images/pinky-strength-768x1024.jpeg)
 
 **The first way is to focus on the strength of the pinky supporting your Berimbau.** The first thing you'll notice when you start playing the Berimbau is that it is heavy and unwieldy. The instrument is very difficult to balance on your poor pinky.
 
@@ -25,7 +25,7 @@ My favorite exercise to build strength in your pinky is to hold random household
 
 ### The Air Berimbau for visualization
 
-[![](images/Air-berimbau-1024x686.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/Air-berimbau-scaled.jpeg)
+![](images/Air-berimbau-1024x686.jpeg)
 
 The second way to practice, is to play the air Berimbau. The brain does not differentiate well between practice that is real and imagined. This is why **visualization is a great tool when you are able to give a lot of attention to your imagined practice. Move your hands in the same way you would a normal Berimbau and think about the sounds it would produce.** Believe it or not, this type of practice is very beneficial.
 
@@ -37,7 +37,7 @@ This may not be easy for some people as it might be difficult to know when you m
 
 **The Pandeiro can easily be substituted by your thigh, a book, or a simple piece of cardboard.** The great thing about using your body as the improvised instrument is that you everything you need with you all the time. You can tap and hit your thigh the same way you would a Pandeiro. And even though the sound will not come out the same way, the mechanics are identical.
 
-[![](images/Pandeiro-on-thigh-768x1024.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/Pandeiro-on-thigh-scaled.jpeg)
+![](images/Pandeiro-on-thigh-768x1024.jpeg)
 
 One thing I really enjoy about practicing the Pandeiro on my thigh is that it can be done ANYWHERE. This method is free, and is effective at improving your playing ability.
 
@@ -45,11 +45,11 @@ The only thing you can not train in this way is the use of the hand holding the 
 
 Now you can rotate the hand as you would when playing a Pandeiro. You can also try playing the book (in this case) in different positions as you would with the real thing. This is very useful as you need to practice while moving both hands at the same time.
 
-[![](images/pandeiro-on-book-1024x966.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/pandeiro-on-book-scaled.jpeg)
+![](images/pandeiro-on-book-1024x966.jpeg)
 
 In case you're curious about playing the Pandeiro, we have a very thorough guide that goes through playing the Pandeiro for Capoeira.
 
-https://dendearts.com/how-to-play-the-pandeiro-for-capoeira
+https://dendearts.com/blog/how-to-play-the-pandeiro-for-capoeira/
 
 ### Making the playing the Pandeiro feels natural
 
@@ -69,7 +69,7 @@ If you try this, you'll be surprised to find out that the way you play the ataba
 
 Here is a photo of a typical Capoeira rhythm on the table.
 
-[![](images/numbers-on-desk-1024x768.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/numbers-on-desk-scaled.jpeg)
+![](images/numbers-on-desk-1024x768.jpeg)
 
 You can do the same for Samba, Barravento, Maculêlê,etc.
 
@@ -93,7 +93,7 @@ The three rhythms are...
 
 The numbers 1 to 4 are the beats. The "&" symbols are the spaces between the beets.
 
-[![](images/palma-de-bimba-beats-1024x311.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/palma-de-bimba-beats.jpeg)
+![](images/palma-de-bimba-beats-1024x311.jpeg)
 
 One of the reasons this clapping pattern is so ubiquitous is because it is easy to learn. 99% of new students can clap on beat using this pattern after a couple classes. Within the musical structure of Capoeira rhythms, this clap is very easy to learn and use.
 
@@ -107,7 +107,7 @@ If you enjoy Samba music, you'll notice that the same clapping pattern is used. 
 
 Note the need to divide the beats into quarters. For example: "1" represents the 1/4, "e" represents the 2/4, ""&" represents the 3/4, and "a" represents the 4/4 of the beat.
 
-[![](images/Palma_de_Terreiro-1024x261.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/Palma_de_Terreiro.jpeg)
+![](images/Palma_de_Terreiro-1024x261.jpeg)
 
 ## Palma de Dois
 
@@ -119,7 +119,7 @@ Unlike Palma de Terreiro or Palma de Bimba, this is most likely not a rhythm you
 
 Palma de dois has a little more swing than Palma de Bimba, but is equally easy for beginners to grasp. Here is an illustration of the clapping pattern.
 
-[![](images/Palma_de_Dois-1024x276.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/Palma_de_Dois.jpeg)
+![](images/Palma_de_Dois-1024x276.jpeg)
 
 ### Is there clapping during Capoeira Angola rodas?
 

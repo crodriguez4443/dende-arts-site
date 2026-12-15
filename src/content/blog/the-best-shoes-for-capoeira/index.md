@@ -101,7 +101,7 @@ Rainha is a Brazilian brand that until recently was difficult to purchase outsid
 
 After years of using Rainhas VL2500 in many different ways, I wrote an in-depth review that will help Capoeira practitioners decide if this is the right shoe for them.
 
-👟 [A review of Rainha VL2500: The Capoeira shoe, and where to buy them](https://dendearts.com/a-review-of-rainha-vl2500-the-capoeira-shoe-and-where-to-buy-them/)
+👟 [A review of Rainha VL2500: The Capoeira shoe, and where to buy them](/blog/a-review-of-rainha-vl2500-the-capoeira-shoe-and-where-to-buy-them/)
 
 ### **RAINHAS: Cost ~30-90**
 
@@ -175,7 +175,7 @@ Although you might think to bring any old pair of sneakers to class, I would say
 
 ## **BAREFOOT**
 
-[![](images/Exercise-3a-1024x768.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/Exercise-3a-scaled.jpeg)
+![](images/Exercise-3a-1024x768.jpeg)
 
 If I had a baseline to compare the shoes I wear to Capoeira, it would be my bare feet!
 

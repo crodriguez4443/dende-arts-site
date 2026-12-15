@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>É a força das águas que me leva<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>É a força das águas que me leva<br>
 É a força das águas que me guia<br>
 É a força das águas que me leva pro mar<br>
 É a força das águas que me guia<br><br>
@@ -41,7 +41,7 @@ O clarão das estrelas alumeia<br><br>
 É a força das águas que me guia<br>
 É a força das águas que me leva pro mar<br>
 É a força das águas que me guia</strong></td>
-        <td>It is the strength of the waters that takes me<br>
+<td>It is the strength of the waters that takes me<br>
 It is the strength of the waters that guides me<br>
 It is the strength of the waters that takes me to the sea<br>
 It is the strength of the waters that guides me<br><br>
@@ -62,7 +62,7 @@ And brightnedd of the starts light it up<br><br>
 It is the strength of the waters that guides me<br>
 It is the strength of the waters that takes me to the sea<br>
 It is the strength of the waters that guides me</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Mestre Acordeon

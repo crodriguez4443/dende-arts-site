@@ -14,13 +14,13 @@ One of the most effective ways to make your cartwheel look better is to improve 
 
 The majority of people are unable to bring their arms directly over their shoulders. Improving your overhead flexion can be done in several ways. Here are a few of those exercises.
 
-[![](images/4BA3A12A-4DC9-4B3B-AA66-B284E76B32EC-1024x1024.png)](https://dendearts.com/wp-content/uploads/2021/05/4BA3A12A-4DC9-4B3B-AA66-B284E76B32EC.png)
+![](images/4BA3A12A-4DC9-4B3B-AA66-B284E76B32EC-1024x1024.png)
 
 ### Wall slides
 
-[![](images/IMG_6438-1024x584.jpg)](https://dendearts.com/wp-content/uploads/2021/09/IMG_6438.jpg)
+![](images/IMG_6438-1024x584.jpg)
 
-[![](images/IMG_6439-2-1024x582.jpg)](https://dendearts.com/wp-content/uploads/2021/09/IMG_6439-2.jpg)
+![](images/IMG_6439-2-1024x582.jpg)
 
 Wall slides are a very common exercise often seen in physical therapy clinics. One of the reasons they are so effective is that they are very safe to do, and you can work at your own level. Start with the lumbar, hands, and elbows pressed against the wall. both arms should make a "W" shape.
 
@@ -42,7 +42,7 @@ Repeat this movement 8 times.
 
 ### PAILS and RAILS for shoulder flexion
 
-[![](images/IMG_6443-1024x506.png)](https://dendearts.com/wp-content/uploads/2021/09/IMG_6443.png)
+![](images/IMG_6443-1024x506.png)
 
 PAILS and RAILS is a system developed by Andreo Spina, who founded FRC. This system is used to improve people's mobility.
 
@@ -56,7 +56,7 @@ Many people think that in order to learn the middle split they have to sit in th
 
 <figure>
 
-[![](images/Mandukasana-—-Frog-Pose-1.jpeg)](https://dendearts.com/wp-content/uploads/2021/09/Mandukasana-—-Frog-Pose-1.jpeg)
+![](images/Mandukasana-—-Frog-Pose-1.jpeg)
 
 <figcaption>
 
@@ -74,7 +74,7 @@ You can sit in this position for about 30 seconds. After 30 seconds, squeeze the
 
 <figure>
 
-[![](images/IMG_6444.jpg)](https://dendearts.com/wp-content/uploads/2021/09/IMG_6444.jpg)
+![](images/IMG_6444.jpg)
 
 <figcaption>
 
@@ -86,7 +86,7 @@ step 1
 
 <figure>
 
-[![](images/IMG_6445.jpg)](https://dendearts.com/wp-content/uploads/2021/09/IMG_6445.jpg)
+![](images/IMG_6445.jpg)
 
 <figcaption>
 
@@ -104,7 +104,7 @@ Once at your max, hold the split for a bout 2 seconds before sliding your legs b
 
 There are two variations to the peeing dog. Starting from the quadruped position, I want to raise our leg up as if we were a dog being on a fire hydrant. The first way that we do this is by bending our leg at 90° and lifting it up to the side. The higher we can lift up our leg the more we will be engaging our glutes which will help us during our middle splits. Make sure to keep the hips parallel with the ground as you raise the leg. Hold this position for about 10 seconds before going to the next side.
 
-[![](images/IMG_6440-1024x548.jpg)](https://dendearts.com/wp-content/uploads/2021/09/IMG_6440.jpg)
+![](images/IMG_6440-1024x548.jpg)
 
 The second variation is more difficult. We can also do the peeing dog is by keeping our raised leg straight and lifting it up to the side. This is a more difficult variation however it is very effective for training your abductor muscles. Your abductor muscles are very important as they are the primary muscle group that will help pull you into the middle split stretch. The stronger you can get these muscles the easier it will be to enter the middle split.
 
@@ -114,13 +114,13 @@ As with the first variation of the peeing do, hold the position for about 10 sec
 
 People are unable to bring their arms directly above their shoulders. Whether you're doing gymnastics, Capoeira, or any other movement art, doing cartwheels in a straight line is a fundamental part of the technique.
 
-[![](images/2-768x1024.png)](https://dendearts.com/wp-content/uploads/2021/09/2.png)
+![](images/2-768x1024.png)
 
 For range of motion in the hips can be seen by cartwheels that are done with the legs are very close together. If you are unable to separate the legs sufficiently the movement starts looking very clunky and uncoordinated.
 
 <figure>
 
-[![](images/bad-cartwheel-1-1024x682.jpeg)](https://dendearts.com/wp-content/uploads/2021/09/bad-cartwheel-1.jpeg)
+![](images/bad-cartwheel-1-1024x682.jpeg)
 
 <figcaption>
 

@@ -16,12 +16,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Capoeira antigamente<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Capoeira antigamente<br>
 Tinha que movimentar<br>
 Que era pra enganar a gente<br>
 Que era pra negaciar<br>
@@ -105,7 +105,7 @@ Capoeira parado não dá<br>
 <strong>Se arrasta no chão feito cobra coral</strong><br>
 <br>
 <strong>Capoeira parado não dá</strong></td>
-        <td>Capoeira in the past<br>
+<td>Capoeira in the past<br>
 One had to move<br>
 That was to deceive us<br>
 That was to provoke<br>
@@ -189,7 +189,7 @@ Still capoeira just doesn't work<br>
 <strong>It crawls on the ground like a coral snake</strong><br>
 <br>
 <strong>Still capoeira just doesn't work</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

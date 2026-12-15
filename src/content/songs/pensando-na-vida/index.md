@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Eu hoje parei pra pensar um pouco na vida<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Eu hoje parei pra pensar um pouco na vida<br>
 E no toque do meu berimbau poder falar<br>
 Que essa vida ela é bela e passageira<br>
 E o que hoje eu mais quero, é vadiar<br><br>
@@ -69,7 +69,7 @@ Pela capoeira eu encontrar<br><br>
 E no toque do meu berimbau poder falar<br>
 Que essa vida ela é bela e passageira<br>
 E o que hoje eu mais quero, é vadiar</strong></td>
-        <td>Today I stopped to think a little about life<br>
+<td>Today I stopped to think a little about life<br>
 And in the beat of my berimbau to be able to speak<br>
 That this life is beautiful and fleeting<br>
 And what I want most today is to play<br><br>
@@ -118,7 +118,7 @@ For my finding capoeira<br><br>
 And in the beat of my berimbau to be able to speak<br>
 That this life is beautiful and fleeting<br>
 And what I want most today is to play</strong></td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

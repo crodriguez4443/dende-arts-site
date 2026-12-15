@@ -34,12 +34,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Mare ta cheia o barco na agua<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Mare ta cheia o barco na agua<br>
 Vento forte, onda brava<br>
 E a mare alta nao da pe<br>
 Quebra mar<br><br>
@@ -53,7 +53,7 @@ Quebra mar<br><br>
 Quebra mare<br><br>
 Quebra mar<br><br>
 Quebra mare</td>
-        <td>The tide is full, the boat is in the water<br>
+<td>The tide is full, the boat is in the water<br>
 Strong wind, rough wave<br>
 And the high tide does gives no exit<br>
 Seawall<br><br>
@@ -67,7 +67,7 @@ Seawall<br><br>
 breaks the tide<br><br>
 Seawall<br><br>
 breaks the tide</td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

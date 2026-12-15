@@ -66,7 +66,7 @@ Honestly I could have listened to him all day rant about these things. We have a
 
 Something that I’m very happy about was the fact that we recorded a ton of videos and had them streamed live through facebook. We used an ipad with a tripod for the majority of the recordings([part 1](https://m.facebook.com/story.php?story_fbid=1519986398041070&id=100000891720727&_rdr), [part 2](https://m.facebook.com/story.php?story_fbid=10213048613468059&id=1174541155&_rdr), [part3](https://m.facebook.com/story.php?story_fbid=1519113264795050&id=100000891720727&_rdr)), but also iphones when we were [outside](https://m.facebook.com/story.php?story_fbid=1519637864742590&id=100000891720727&_rdr) of the academy.
 
-I’ve mentioned this idea in another post about my [5 ways to improve a Batizados](https://dendearts.com/5waystomakeabetterbatizado/), but the intention behind this effort is to let those who could not come, see the event and think about coming the following year. Hopefully next year we’ll get some better equipment, but for now, I’m very happy with the effort.
+I’ve mentioned this idea in another post about my [5 ways to improve a Batizados](/blog/5waystomakeabetterbatizado/), but the intention behind this effort is to let those who could not come, see the event and think about coming the following year. Hopefully next year we’ll get some better equipment, but for now, I’m very happy with the effort.
 
 ## KEEPING RECORDS
 

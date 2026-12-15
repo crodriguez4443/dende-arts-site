@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Tindolelê auê Cauiza<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Tindolelê auê Cauiza<br>
 Tindolelê é sangue real<br>
 Meu pai é filho eu sou neto de Aruanda<br>
 Tindolelê auê Cauiza<br>
@@ -34,7 +34,7 @@ E o atabaque, de onde é que veio<br><br>
 <strong>Eu vim de Angola ê</strong><br><br>
 E o agogô, de onde é que veio<br><br>
 <strong>Eu vim de Angola ê</strong></td>
-        <td>Tindolelê auê Cauiza<br>
+<td>Tindolelê auê Cauiza<br>
 Tindolelê is royal blood<br>
 My father is the son, I am the grandson of Aruanda<br>
 Tindolelê auê Cauiza<br>
@@ -48,7 +48,7 @@ And the atabaque, where did it come from<br><br>
 <strong>I came from Angola</strong><br><br>
 And the agogô, where did it come from<br><br>
 <strong>I came from Angola</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

@@ -15,38 +15,38 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Ê Ogum ê Ogum é tata que malembe, Ê Ogum ê Ogum é tata que malembe<br>
-        <strong>Coro</strong><br>
-        Ê Ogum ê Ogum é tata que malembe, Ê Ogum ê Ogum é tata que malembe<br>
-        Ê Ogum ê Ogum é tata que malembe, Ê Ogum ê Ogum é tata que malembe<br>
-        <strong>Ê Ogum ê Ogum é tata que malembe Ê Ogum ê Ogum é tata que malembe</strong><br>
-        <br>
-        Ogum ê!<br>
-        <strong>Tata que malembe</strong><br>
-        Ogum ê!<br>
-        <strong>Tata que malembe</strong><br>
-        Ogum ê!<br>
-        <strong>Tata que malembe</strong>
-        </td>
-        <td>Ê Ogum ê Ogum é father that soothes, Ê Ogum ê Ogum é father that soothes<br>
-        <strong>Coro</strong><br>
-        Ê Ogum ê Ogum é father that soothes Ê Ogum ê Ogum é father that soothes<br>
-        Ê Ogum ê Ogum é tata que malembe Ê Ogum ê Ogum é tata que malembe<br>
-        <strong>Ê Ogum ê Ogum é father that soothes Ê Ogum ê Ogum é father that soothes</strong><br>
-        <br>
-        Ogum ê!<br>
-        <strong>Father that soothes</strong><br>
-        Ogum ê!<br>
-        <strong>Father that soothes</strong><br>
-        Ogum ê!<br>
-        <strong>Father that soothes</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Ê Ogum ê Ogum é tata que malembe, Ê Ogum ê Ogum é tata que malembe<br>
+<strong>Coro</strong><br>
+Ê Ogum ê Ogum é tata que malembe, Ê Ogum ê Ogum é tata que malembe<br>
+Ê Ogum ê Ogum é tata que malembe, Ê Ogum ê Ogum é tata que malembe<br>
+<strong>Ê Ogum ê Ogum é tata que malembe Ê Ogum ê Ogum é tata que malembe</strong><br>
+<br>
+Ogum ê!<br>
+<strong>Tata que malembe</strong><br>
+Ogum ê!<br>
+<strong>Tata que malembe</strong><br>
+Ogum ê!<br>
+<strong>Tata que malembe</strong>
+</td>
+<td>Ê Ogum ê Ogum é father that soothes, Ê Ogum ê Ogum é father that soothes<br>
+<strong>Coro</strong><br>
+Ê Ogum ê Ogum é father that soothes Ê Ogum ê Ogum é father that soothes<br>
+Ê Ogum ê Ogum é tata que malembe Ê Ogum ê Ogum é tata que malembe<br>
+<strong>Ê Ogum ê Ogum é father that soothes Ê Ogum ê Ogum é father that soothes</strong><br>
+<br>
+Ogum ê!<br>
+<strong>Father that soothes</strong><br>
+Ogum ê!<br>
+<strong>Father that soothes</strong><br>
+Ogum ê!<br>
+<strong>Father that soothes</strong>
+</td>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

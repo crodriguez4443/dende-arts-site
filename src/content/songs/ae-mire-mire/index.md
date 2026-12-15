@@ -14,40 +14,40 @@ excerpt: "Aé Miré Miré Aé Miré Miré"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Aé Miré Miré<br>
-            Aé Miré Miré<br>
-            É de Babá é de Olorum<br>
-            Mas Aé Miré Miré<br>
-            Ê de Babá Luanda ô<br><br>
-            <strong>Aé Miré Miré<br>
-            Aé Miré Miré</strong><br><br>
-            Ê de Babá é de Olorum<br>
-            Mas Aé Miré Miré<br>
-            Ê de Babá Luanda ô<br><br>
-            <strong>Aé Miré Miré<br>
-            Aé Miré Miré</strong>
-        </td>
-        <td>
-            Aé Miré Miré<br>
-            Aé Miré Miré<br>
-            It’s from Babá Olorum<br>
-            Yet Aé Miré Miré<br>
-            It’s from Babá It’s from Luanda ô<br><br>
-            <strong>Aé Miré Miré<br>
-            Aé Miré Miré</strong><br><br>
-            It’s from Babá it's from Olorum<br>
-            yet Aé Miré Miré<br>
-            It’s from Babá It’s from Luanda ô<br><br>
-            <strong>Aé Miré Miré<br>
-            Aé Miré Miré</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Aé Miré Miré<br>
+Aé Miré Miré<br>
+É de Babá é de Olorum<br>
+Mas Aé Miré Miré<br>
+Ê de Babá Luanda ô<br><br>
+<strong>Aé Miré Miré<br>
+Aé Miré Miré</strong><br><br>
+Ê de Babá é de Olorum<br>
+Mas Aé Miré Miré<br>
+Ê de Babá Luanda ô<br><br>
+<strong>Aé Miré Miré<br>
+Aé Miré Miré</strong>
+</td>
+<td>
+Aé Miré Miré<br>
+Aé Miré Miré<br>
+It’s from Babá Olorum<br>
+Yet Aé Miré Miré<br>
+It’s from Babá It’s from Luanda ô<br><br>
+<strong>Aé Miré Miré<br>
+Aé Miré Miré</strong><br><br>
+It’s from Babá it's from Olorum<br>
+yet Aé Miré Miré<br>
+It’s from Babá It’s from Luanda ô<br><br>
+<strong>Aé Miré Miré<br>
+Aé Miré Miré</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

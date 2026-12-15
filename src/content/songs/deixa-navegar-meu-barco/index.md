@@ -16,12 +16,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Deixa navegar meu barco iôiô<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Deixa navegar meu barco iôiô<br>
 Deixa o meu barco navegar<br>
 Navio oh navio<br>
 Navega nas ondas do mar<br><br>
@@ -42,7 +42,7 @@ Navega navega iôiô<br><br>
 Deixa o meu barco navegar<br>
 Navio oh navio<br>
 Navega nas ondas do mar</strong></td>
-        <td>Let my boat sail, iôiô<br>
+<td>Let my boat sail, iôiô<br>
 Let my boat sail<br>
 Ship oh ship<br>
 Sail the sea waves<br><br>
@@ -63,7 +63,7 @@ Sail, sail iôiô<br><br>
 Let my boat sail<br>
 Ship oh ship<br>
 Sail the sea waves</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

@@ -14,7 +14,7 @@ Can everyone really do Capoeira? **Yes. To reach a high level of Capoeira takes 
 
 If you look up "Best Capoeira video" you will see a lot of things that are considered extra and are not necessarily essential. The essentials to Capoeira at mostly the things you will learn in your first few classes. Concepts like the ginga, round kicks, straight kicks, and basic esquivas are the foundations of Capoeira. If you don't know what these moves look like, you can check out some of them in a previous post about fundamental Capoeira moves.
 
-https://dendearts.com/list-of-fundamental-capoeira-movements/
+https://dendearts.com/blog/list-of-fundamental-capoeira-movements/
 
 ## RECOMMENDED: What kind of Capoeira do I want to learn?
 

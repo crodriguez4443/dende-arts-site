@@ -1,18 +1,110 @@
 ---
+// Búsqueda del sitio (rediseño 2026). Lee /search-index.json (títulos, extractos y
+// categorías de artículos y canciones) y filtra en el navegador. Acepta ?q=, que
+// usa el SearchAction del schema de la home.
 import Layout from '../layouts/Layout.astro';
+import Rings from '../components/Rings.astro';
 ---
 <Layout
   title="Search - Dende Arts"
   description="Search Dendê Arts blog articles and the Capoeira Songbook for movement guides, music, history, and training tips."
   noindex={true}
 >
-  <div class="main-grid">
-    <div class="search-page-container">
-      <h1>Search</h1>
-      <div class="search-container">
-        <input type="text" id="mainSearchInput" class="searchInput" placeholder="Search articles and songs..." />
+  <div class="hm-page" data-theme="light">
+    <section class="pg-hero-sm">
+      <Rings class="hm-rings" />
+      <div class="hm-wrap">
+        <p class="hm-eyebrow hm-rise" style="--d:0">Search</p>
+        <h1 class="hm-hero__title hm-rise" style="--d:1">Search guides and songs.</h1>
+        <form class="pg-search hm-rise" style="--d:2" role="search" action="/search/" method="get" id="siteSearch">
+          <label class="hm-sr" for="q">Search the site</label>
+          <svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>
+          <input id="q" name="q" class="pg-search__in" type="search" placeholder="Search guides and songs" autocomplete="off" />
+        </form>
       </div>
-      <div id="search-results" class="search-results"></div>
-    </div>
+    </section>
+    <section class="hm-section">
+      <div class="hm-wrap">
+        <p class="hm-quiet" role="status" id="searchStatus">Type at least two letters to search.</p>
+        <div id="searchGuides" hidden>
+          <h2 class="hm-h2" style="margin:32px 0 16px;font-size:32px">Guides</h2>
+          <div class="pg-songs" id="guideList"></div>
+        </div>
+        <div id="searchSongs" hidden>
+          <h2 class="hm-h2" style="margin:48px 0 16px;font-size:32px">Songs</h2>
+          <div class="pg-songs" id="songList"></div>
+        </div>
+      </div>
+    </section>
   </div>
 </Layout>
+
+<script>
+  type Doc = { title: string; excerpt?: string; categories?: string; tags?: string; url: string };
+  const input = document.getElementById('q') as HTMLInputElement;
+  const status = document.getElementById('searchStatus')!;
+  const norm = (t: string) => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  let guides: Doc[] = [];
+  let songs: Doc[] = [];
+
+  function item(d: Doc, i: number) {
+    const a = document.createElement('a');
+    a.className = 'pg-song';
+    a.href = d.url;
+    const n = document.createElement('span'); n.className = 'pg-song__n'; n.textContent = String(i + 1);
+    const t = document.createElement('span'); t.className = 'pg-song__t'; t.textContent = d.title;
+    a.append(n, t);
+    return a;
+  }
+  function score(d: Doc, terms: string[]) {
+    const title = norm(d.title);
+    const rest = norm(`${d.excerpt || ''} ${d.categories || ''} ${d.tags || ''}`);
+    let s = 0;
+    for (const t of terms) {
+      if (title.includes(t)) s += 10;
+      else if (rest.includes(t)) s += 2;
+      else return 0;
+    }
+    return s;
+  }
+  function render() {
+    const q = norm(input.value.trim());
+    const params = new URLSearchParams(location.search);
+    if (q) params.set('q', input.value.trim()); else params.delete('q');
+    history.replaceState(null, '', location.pathname + (params.toString() ? `?${params}` : ''));
+    const terms = q.split(/\s+/).filter(Boolean);
+    const show = (wrapId: string, listId: string, docs: Doc[]) => {
+      const list = document.getElementById(listId)!;
+      const wrap = document.getElementById(wrapId)!;
+      list.replaceChildren(...docs.map(item));
+      wrap.hidden = docs.length === 0;
+    };
+    if (q.length < 2) {
+      show('searchGuides', 'guideList', []);
+      show('searchSongs', 'songList', []);
+      status.textContent = 'Type at least two letters to search.';
+      return;
+    }
+    const rank = (docs: Doc[]) => docs.map((d) => [d, score(d, terms)] as const).filter(([, s]) => s > 0).sort((a, b) => b[1] - a[1]).map(([d]) => d);
+    const g = rank(guides);
+    const s = rank(songs);
+    show('searchGuides', 'guideList', g);
+    show('searchSongs', 'songList', s);
+    status.textContent = g.length + s.length
+      ? `${g.length} guide${g.length === 1 ? '' : 's'} and ${s.length} song${s.length === 1 ? '' : 's'} for “${input.value.trim()}”.`
+      : `Nothing found for “${input.value.trim()}”. Try a shorter word.`;
+  }
+
+  input.value = new URLSearchParams(location.search).get('q') || '';
+  input.addEventListener('input', render);
+  document.getElementById('siteSearch')?.addEventListener('submit', (e) => { e.preventDefault(); render(); });
+  fetch('/search-index.json')
+    .then((r) => r.json())
+    .then((data) => {
+      guides = data.regular?.posts || [];
+      songs = data.songs?.posts || [];
+      render();
+    })
+    .catch(() => { status.textContent = 'Search is unavailable right now. Browse the blog or the songbook instead.'; });
+  input.focus();
+</script>

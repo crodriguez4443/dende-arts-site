@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Era um domingo de alegria<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Era um domingo de alegria<br>
 Tocava Angola e Santa Maria<br>
 E foi assim que começou animado<br>
 Com muitos alunos e também convidados<br><br>
@@ -48,7 +48,7 @@ Joga bonito e não fala besteira<br>
 <br>
 <strong>Assim procede quem é capoeira<br>
 Joga bonito e não fala besteira</strong></td>
-        <td>It was a Sunday of joy<br>
+<td>It was a Sunday of joy<br>
 He played Angola and Santa Maria<br>
 And that's how it started, with excitement<br>
 With many students and also guests<br><br>
@@ -77,7 +77,7 @@ Play nice and don't talk nonsense<br>
 <br>
 <strong>This is how capoeira works<br>
 Play nice and don't talk nonsense</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Mestre Boneco

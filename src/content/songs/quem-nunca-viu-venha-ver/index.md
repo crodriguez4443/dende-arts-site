@@ -9,46 +9,46 @@ layout: "blog-post-layout.njk"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Quem nunca viu, venha ver<br>
-            Licuri vai quebrar dendê<br>
-            <strong>Quem nunca viu, venha ver</strong><br>
-            <br>
-            Venha ver para aprender<br>
-            <strong>Quem nunca viu, venha ver</strong><br>
-            <br>
-            Venha ver, oi venha ver<br>
-            <strong>Quem nunca viu, venha ver</strong><br>
-            <br>
-            O licuri quebra dendê<br>
-            <strong>Quem nunca viu, venha ver</strong><br>
-            <br>
-            Na roda de capoeira<br>
-            <strong>Quem nunca viu, venha ver</strong>
-        </td>
-        <td>
-            Whoever hasn't seen it, come and see<br>
-            The licuri will break the dende tree<br>
-            <strong>Whoever hasn't seen it, come and see</strong><br>
-            <br>
-            Come and see to learn<br>
-            <strong>Whoever hasn't seen it, come and see</strong><br>
-            <br>
-            Come see, come see<br>
-            <strong>Whoever hasn't seen it, come and see</strong><br>
-            <br>
-            The licuri breaks the dende tree<br>
-            <strong>Whoever hasn't seen it, come and see</strong><br>
-            <br>
-            In the capoeira roda<br>
-            <strong>Whoever hasn't seen it, come and see</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Quem nunca viu, venha ver<br>
+Licuri vai quebrar dendê<br>
+<strong>Quem nunca viu, venha ver</strong><br>
+<br>
+Venha ver para aprender<br>
+<strong>Quem nunca viu, venha ver</strong><br>
+<br>
+Venha ver, oi venha ver<br>
+<strong>Quem nunca viu, venha ver</strong><br>
+<br>
+O licuri quebra dendê<br>
+<strong>Quem nunca viu, venha ver</strong><br>
+<br>
+Na roda de capoeira<br>
+<strong>Quem nunca viu, venha ver</strong>
+</td>
+<td>
+Whoever hasn't seen it, come and see<br>
+The licuri will break the dende tree<br>
+<strong>Whoever hasn't seen it, come and see</strong><br>
+<br>
+Come and see to learn<br>
+<strong>Whoever hasn't seen it, come and see</strong><br>
+<br>
+Come see, come see<br>
+<strong>Whoever hasn't seen it, come and see</strong><br>
+<br>
+The licuri breaks the dende tree<br>
+<strong>Whoever hasn't seen it, come and see</strong><br>
+<br>
+In the capoeira roda<br>
+<strong>Whoever hasn't seen it, come and see</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

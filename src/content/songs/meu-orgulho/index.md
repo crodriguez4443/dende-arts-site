@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>O meu orgulho é ver meu mestre jogar<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>O meu orgulho é ver meu mestre jogar<br>
 Quando ele joga é aquela euforia<br>
 Ver tanta gente querendo chegar<br>
 Oh, essa é a minha alegria<br><br>
@@ -57,7 +57,7 @@ Mas viva capoeira<br><br>
 <strong>Quando ele joga é aquela euforia</strong><br>
 <strong>Ver tanta gente querendo chegar</strong><br>
 <strong>Oh, essa é a minha alegria</strong></td>
-        <td>My pride is watching my master play<br>
+<td>My pride is watching my master play<br>
 When he plays is that euphoria<br>
 See so many people wanting to come<br>
 Oh, that's my joy<br><br>
@@ -94,7 +94,7 @@ But long live capoeira<br><br>
 <strong>When he plays is that euphoria</strong><br>
 <strong>See so many people wanting to come</strong><br>
 <strong>Oh, that's my joy</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Eros

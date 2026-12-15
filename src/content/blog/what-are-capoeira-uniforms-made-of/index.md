@@ -54,7 +54,7 @@ In Brazil, Helanca is a very desirable fabric, especially for items that need to
 
 Mestre Senna, a student of Mestre Bimba, [pioneered the use of Abadás in Capoeira after founding Capoeira Senovax in 1955](https://www.facebook.com/ftwcap/posts/mestre-carlos-senna-1931-10-28-2002-11-04english-version-followsnasceu-em-28-de-/304125829775835/?locale=pt_BR). The abadá was modeled after the uniforms used by carriage drivers, cargo loaders, and clothes collectors. Mestre Senna may have liked the style and chose to adopt it. As we saw, during this time, synthetic stretch fibers began to gain popularity around the world. Given it's popularity, it is possible Mestre Senna decided to use helanca for his academy's abadás. Below is a photo of estivadores in the early 1900's.
 
-[![](images/estivadores-no-brasil-761x1024.jpeg)](https://dendearts.com/wp-content/uploads/2024/04/estivadores-no-brasil.jpeg)
+![](images/estivadores-no-brasil-761x1024.jpeg)
 
 Mestre Senna needed uniforms made from a material that was easy to find and met the needs of Capoeiristas. Helanca is easy to source, affordable, flexible and durable. These synthetic flexible fibers were an innovation at the time! Helanca was a practical decision. One based on the need for an affordable and practical material. Choosing Helanca reflects a balance between flexibility, durability, and cost. Although material science has produced new and better materials, helanca continues to be the main fabric for abadás. This was not always the case. Before Mestre Senna, there was little standardization or rules regarding uniforms.
 
@@ -74,4 +74,4 @@ Helanca, however is not a great material. It can be rough, absorbs moisture, and
 
 ## High quality Abadás
 
-Since I started Capoeira, I wished for an affordable and high quality Abada. Something like Lululemon for Capoeira. It took years, but in 2023 I finally finished [my first model and they are in our website store.](https://dendearts.com/product/abada-joggers/) So if you're interested in grabbing a pair, I would love it if you tried them.
+Since I started Capoeira, I wished for an affordable and high quality Abada. Something like Lululemon for Capoeira. It took years, but in 2023 I finally finished [my first model and they are in our website store.](/abada-joggers/) So if you're interested in grabbing a pair, I would love it if you tried them.

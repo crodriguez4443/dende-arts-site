@@ -14,7 +14,7 @@ Capoeira is a standing martial art that employs a variety of kicks, dodges, and 
 
 The discussion of Capoeira as an effective martial has often come under question either due to pop culture references or a mistaking of Capoeira as a dance. There are dance elements in Capoeira, some of which do not have a place in the world of self defense, but so does [Muay Thai](https://www.youtube.com/watch?v=XxV9jHMcQ-w) and [Senegalese wrestling](https://youtu.be/_QvbwX1rQOI?t=4). The question is "capoeira be an effective for self defense", and the answer is, "yes".
 
-[Check out my article – “what is Capoeira”, where I give a broad overview of Capoeira.](https://dendearts.com/what-is-capoeira-the-best-damn-online-explanation/)
+[Check out my article – “what is Capoeira”, where I give a broad overview of Capoeira.](/blog/what-is-capoeira-the-best-damn-online-explanation/)
 
 ## Does Capoeira work in MMA
 
@@ -74,7 +74,7 @@ Although Capoeira gets a reputation because of having large and round kicks, bas
 
 For a list of kicks in Capoeira, check out the post below.
 
-https://dendearts.com/a-comprehensive-list-of-capoeira-kicks/
+https://dendearts.com/blog/a-comprehensive-list-of-capoeira-kicks/
 
 ## Why Capoeira doesn't work
 
@@ -100,7 +100,7 @@ Large movements are difficult to apply in a real fight. In MMA, you see spinning
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/l4oliRhn66c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-[Capoeira has a variety of strikes](https://dendearts.com/7-hand-strikes-in-capoeira-godeme-galopante-dedeira/) with the palm, fist, and elbow, however the system of throwing hand strikes and blocking/evading the strikes of your opponent does not go into as much depth as other martial arts like Boxing or Muay Thai. This is not to say that someone who trained Capoeira will not know how to strike with their hands, however the level of sophistication is lower the the other martial arts mentioned.
+[Capoeira has a variety of strikes](/blog/7-hand-strikes-in-capoeira-godeme-galopante-dedeira/) with the palm, fist, and elbow, however the system of throwing hand strikes and blocking/evading the strikes of your opponent does not go into as much depth as other martial arts like Boxing or Muay Thai. This is not to say that someone who trained Capoeira will not know how to strike with their hands, however the level of sophistication is lower the the other martial arts mentioned.
 
 ### Capoeiristas do not compete in full contact tournaments.
 
@@ -174,7 +174,7 @@ In Capoeira, floreios are the only Optional category of movement. Acrobatics are
 
 For a more in depth look at basic Capoeira movements, check out our blog on Basic Capoeira movements for beginners. There we give explanations on how to do the movements and a movements sequence that you can try on your own.
 
-https://dendearts.com/10-basic-capoeira-movements-for-beginners/
+https://dendearts.com/blog/10-basic-capoeira-movements-for-beginners/
 
 ## How to get started with Capoeira
 
@@ -210,4 +210,4 @@ Here are a list of exercises I recommend:
 
 Yes, Capoeira was created by enslaved Africans in Brazil as a form of self defense. This martial art drew upon several traditions brought over by the African slaves. This includes their music, movements, and rituals. For a in depth look at the origins of Capoeira, you can check out the post below.
 
-https://dendearts.com/what-is-the-origin-of-capoeira/
+https://dendearts.com/blog/what-is-the-origin-of-capoeira/

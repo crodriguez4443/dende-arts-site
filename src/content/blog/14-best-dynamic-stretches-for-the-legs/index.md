@@ -56,7 +56,7 @@ This group of muscles includes the...
 
 These muscles can be found in the medial aspect of the thigh (inside thigh). This group of muscles originate very close together near the pubis and connect at the other end at several locations along the femur. The adductor muscles are in charge of adducting the muscles. That is, moving the leg inwards toward the other leg.
 
-[![](images/Adductors.png)](https://dendearts.com/wp-content/uploads/2021/04/Adductors.png)
+![](images/Adductors.png)
 
 ### Abductors
 
@@ -68,7 +68,7 @@ The Abductors include...
 
 The abductor muscles are in charge of abducting the leg. This means that they bring the leg away from the other leg. One example of a movement that includes abduction is stepping out of a car. In addition to moving the leg away from the body, the abductor muscles help to rotate the leg at the hip.
 
-[![](images/Quads-1.png)](https://dendearts.com/wp-content/uploads/2021/04/Quads-1.png)
+![](images/Quads-1.png)
 
 ### Quads
 

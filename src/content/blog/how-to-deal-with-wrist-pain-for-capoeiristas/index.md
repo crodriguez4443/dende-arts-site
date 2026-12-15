@@ -42,7 +42,7 @@ Playing capoeira with wrist pain might take the enjoyment out of it. As a capoei
 
 ## Common Causes of Wrist Pain in Capoeira
 
-[![](images/jseda-1.jpeg)](https://dendearts.com/wp-content/uploads/2023/04/jseda-1.jpeg)
+![](images/jseda-1.jpeg)
 
 Most often, capoeiristas experience pain on the inner part of the wrist (ulnar side, if we’re being anatomical).
 

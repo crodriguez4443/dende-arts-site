@@ -59,7 +59,7 @@ Cocorinhas is one of the most straightforward esquivas in Capoeira. Cocorinhas i
 
 One of the main reasons people opt for the cocorinha is that you can do this dodge very close to your opponent. This ensures that you stay engaged with the person you're playing with. As you'll see with other dodges, such as esquiva atras (below), when you move too far away from your opponent you disengage from the game of capoeira. Meaning that neither you nor your opponent can hit each other. You're both out of range and if you want the game to continue you'll both have to move within range again. Using cocorinha is a great way to stay close and continue exchanging attacks and esquivas with the person you're playing with.
 
-A common follow up for the cocorinha is armada. This attack can be seen in a lot of Master bimba's sequences (such as the first one) and can be done from the cocorinha position. A guide on doing armada can be found [here](https://dendearts.com/a-comprehensive-list-of-capoeira-kicks/). Although it's not necessary to follow up with an attack, this is one movement option you can choose for your game.
+A common follow up for the cocorinha is armada. This attack can be seen in a lot of Master bimba's sequences (such as the first one) and can be done from the cocorinha position. A guide on doing armada can be found [here](/blog/a-comprehensive-list-of-capoeira-kicks/). Although it's not necessary to follow up with an attack, this is one movement option you can choose for your game.
 
 ## Esquiva Atras (Backward Dodge)
 

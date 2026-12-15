@@ -30,11 +30,11 @@ The goal of any exercise meant to relieve stiffness should be to...
 
 If you find it difficult to perform the movement smoothly, consider standing in front of a wall and try to touch one part of your body to the wall at a time. Starting with the nose, chin, chest, stomach, and pelvis. This movement should be fluid. If you record yourself, you'll probably see a lot of jerky motion. This is an indication that there is poor communication between the brain and certain segments of your spine. Doing spinal waves helps to build that connection, allowing for smoother movement and a reduction in any inflammation.
 
-[![](images/6-1024x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/01/6.jpg)
+![](images/6-1024x1024.jpg)
 
-[![](images/7-1024x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/01/7.jpg)
+![](images/7-1024x1024.jpg)
 
-[![](images/8-1024x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/01/8.jpg)
+![](images/8-1024x1024.jpg)
 
 ## Cat/Cow
 
@@ -48,9 +48,9 @@ Our goal with this movement is to extend the spine and flex the spine as much as
 
 If there is any pain during the movement, try to stay within a range of motion that does not aggravate the pain and make it worse. This will most likely mean extending or flexing a little less than your normal maximum.
 
-[![](images/10-1-1024x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/01/10-1.jpg)
+![](images/10-1-1024x1024.jpg)
 
-[![](images/9-1024x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/01/9.jpg)
+![](images/9-1024x1024.jpg)
 
 ## Thoracic CARs
 
@@ -62,9 +62,9 @@ Thoracic CARs are a way of mobilizing the thoracic portion of the spine while en
 
 Similar to the cat/cow, stay away from any ranges that cause any pain. If you feel a sharp pain, you should either decrease the intensity of your isometric contraction, or move away from the range of motion that is causing you pain - whichever one works.
 
-[![](images/3-1024x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/01/3.jpg)
+![](images/3-1024x1024.jpg)
 
-[![](images/4-1024x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/01/4.jpg)
+![](images/4-1024x1024.jpg)
 
 ## Standing QL Stretch
 
@@ -76,7 +76,7 @@ The QL (Quadratus Lumborum) is a muscle located in your lower back on either sid
 
 This happens mostly because we sit for a very long amount of time, or the QL is supporting other muscles like the glutes. For example, you might have some lower back pain while jogging because the hamstrings or glutes are fatigued and the QL is picking up the slack.
 
-[![](images/11-1024x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/01/11.jpg)
+![](images/11-1024x1024.jpg)
 
 ## Neck CARs
 
@@ -90,9 +90,9 @@ Neck CARs target the cervical part of your spine. This is the highest section th
 
 Similar to the cat/cow, stay away from any ranges that cause any pain. If you feel a sharp pain, you should either decrease the intensity of your isometric contraction, or move away from the range of motion that is causing you pain - whichever one works.
 
-[![](images/1-1024x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/01/1.jpg)
+![](images/1-1024x1024.jpg)
 
-[![](images/2-1024x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/01/2.jpg)
+![](images/2-1024x1024.jpg)
 
 ## What causes Morning Back stiffness
 

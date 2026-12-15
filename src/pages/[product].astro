@@ -191,7 +191,9 @@ const rings = (cls: string) => '<svg class="' + cls + '" viewBox="0 0 400 400" f
                   class="pg-slide pg-slide--swell"
                   data-on={idx === 0 ? '1' : '0'}
                   data-slide={idx}
-                  src={img.file.url}
+                  src={`${img.file.url}?width=720`}
+                  srcset={`${img.file.url}?width=480 480w, ${img.file.url}?width=720 720w, ${img.file.url}?width=1080 1080w`}
+                  sizes="(max-width: 900px) 92vw, 600px"
                   alt={idx === 0 ? product.name : `${product.name} - image ${idx + 1}`}
                   width="600"
                   height="624"
@@ -206,7 +208,7 @@ const rings = (cls: string) => '<svg class="' + cls + '" viewBox="0 0 400 400" f
             <div class="pg-thumbs" role="group" aria-label="Product images">
               {images.map((img: any, idx: number) => (
                 <button type="button" class="pg-thumb" data-on={idx === 0 ? '1' : '0'} data-slide={idx} aria-label={`Show image ${idx + 1}`} aria-pressed={idx === 0 ? 'true' : 'false'}>
-                  <img src={img.file.url} alt="" width="120" height="120" loading="lazy" />
+                  <img src={`${img.file.url}?width=240`} alt="" width="120" height="120" loading="lazy" />
                 </button>
               ))}
             </div>
@@ -347,7 +349,7 @@ const rings = (cls: string) => '<svg class="' + cls + '" viewBox="0 0 400 400" f
           </div>
           <div class="pg-chart dd-reveal" style="--i:1">
             <h3 class="pg-chart__h">Full size chart <small>inches</small></h3>
-            <div class="pg-chart__scroll">
+            <div class="pg-chart__scroll" tabindex="0" role="region" aria-label="Size chart, scrolls sideways">
               <table class="pg-table">
                 <thead><tr><th scope="col">Size</th><th scope="col">Waist</th><th scope="col">Hip width</th><th scope="col">Thigh</th><th scope="col">Rising length</th><th scope="col">Bottom width</th><th scope="col">Inseam</th></tr></thead>
                 <tbody>
@@ -432,7 +434,7 @@ const rings = (cls: string) => '<svg class="' + cls + '" viewBox="0 0 400 400" f
 
     <div class="pg-buybar" id="buyBar" data-on="0" role="region" aria-label="Quick buy">
       <div class="hm-wrap pg-buybar__in">
-        {images[0] && <img src={images[0].file.url} alt="" width="52" height="52" />}
+        {images[0] && <img src={`${images[0].file.url}?width=120`} alt="" width="52" height="52" loading="lazy" />}
         <p class="pg-buybar__t">{isAbada ? 'Abadá Jogger' : product?.name}<span id="buyBarSize">Pick a size · ${priceLabel}</span></p>
         <button type="button" class="dd-btn dd-btn--accent hm-mag js-add" data-product-id={product?.id} data-product-name={product?.name} data-price={product?.price} data-state="idle"><span class="dd-btn__label">Add to cart</span></button>
       </div>
@@ -451,7 +453,7 @@ const rings = (cls: string) => '<svg class="' + cls + '" viewBox="0 0 400 400" f
         method="POST"
         data-netlify="true"
         netlify-honeypot="bot-field"
-        action="/Thank-you/"
+        action="/thank-you/"
       >
         <p hidden><label>Don't fill this out if you're human: <input name="bot-field" /></label></p>
         <input type="hidden" name="product_title" value={product?.slug || ''} />
@@ -482,6 +484,8 @@ const rings = (cls: string) => '<svg class="' + cls + '" viewBox="0 0 400 400" f
   .pg-slide--swell { object-fit: contain !important; padding: 6%; filter: drop-shadow(0 24px 22px #16262d33); }
   .pg-desc p { margin: 0 0 12px; }
   .pg-desc strong { color: var(--text-strong); }
+  /* La barra de compra fija no tapa el final del footer */
+  body:has(#buyBar) .hm-foot__base { padding-bottom: 88px; }
 </style>
 
 <script>
@@ -551,6 +555,7 @@ const rings = (cls: string) => '<svg class="' + cls + '" viewBox="0 0 400 400" f
   function addToCart(btn: HTMLButtonElement) {
     if (groupsMissing()) {
       if (hint) hint.hidden = false;
+      // From the quick-buy bar, bring the size picker into view.
       document.querySelector('.pg-sizes')?.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'center' });
       return;
     }
@@ -568,8 +573,9 @@ const rings = (cls: string) => '<svg class="' + cls + '" viewBox="0 0 400 400" f
   const buyBar = document.getElementById('buyBar');
   if (buyRow && buyBar && 'IntersectionObserver' in window) {
     new IntersectionObserver(([e]) => {
-      const below = !e.isIntersecting && e.boundingClientRect.top < 0;
-      buyBar.dataset.on = below ? '1' : '0';
+      // Visible whenever the main add-to-cart row is off screen (above or below):
+      // on phones the row starts below the fold, after the gallery.
+      buyBar.dataset.on = e.isIntersecting ? '0' : '1';
     }).observe(buyRow);
   }
 

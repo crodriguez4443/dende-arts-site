@@ -17,12 +17,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Quando eu pego minha viola<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Quando eu pego minha viola<br>
 No terreiro de Jesus<br>
 Me lembro de mestre Bimba<br>
 Ajoelhado ao pé da cruz<br><br>
@@ -49,7 +49,7 @@ Idalina<br>
 <strong>De Bimba</strong><br><br>
 Regional<br>
 <strong>De Bimba</strong></td>
-        <td>When I pick up my viola<br>
+<td>When I pick up my viola<br>
 At the terreiro de Jesus<br>
 I remember Master Bimba<br>
 Kneeling at the foot of the cross<br><br>
@@ -76,7 +76,7 @@ Idalina<br>
 <strong>From Bimba</strong><br><br>
 Regional<br>
 <strong>From Bimba</strong></td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

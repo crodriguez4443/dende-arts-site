@@ -16,12 +16,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Berimbau batia<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Berimbau batia<br>
 Cabaça gemia<br>
 Moeda corria<br>
 Eu queria pular<br>
@@ -88,7 +88,7 @@ Não vai me prender</strong><br>
 <strong>Eh fuzuê<br>
 Parede de barro<br>
 Não vai me prender</strong></td>
-        <td>Berimbau beat<br>
+<td>Berimbau beat<br>
 Gourd moaned<br>
 Currency ran<br>
 I wanted to jump<br>
@@ -155,7 +155,7 @@ Won't hold me</strong><br>
 <strong>Hey fuzuê<br>
 Clay walls<br>
 Won't hold me</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

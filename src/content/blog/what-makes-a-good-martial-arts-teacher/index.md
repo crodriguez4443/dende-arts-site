@@ -83,7 +83,7 @@ If you do have an injury, then the best advice would be to go to a medical profe
 
 Here is an article on injuries in Capoeira
 
-https://dendearts.com/most-common-injuries-in-capoeira-and-why-we-get-them/
+https://dendearts.com/blog/most-common-injuries-in-capoeira-and-why-we-get-them/
 
 ## Keeps students coming back for more
 

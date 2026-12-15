@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Aruanda ê<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Aruanda ê<br>
 Aruanda ê Aruanda<br>
 Aruanda ê camará<br><br>
 <strong>Aruanda ê<br>
@@ -47,7 +47,7 @@ Aruanda ê camará<br><br>
 <strong>Aruanda ê<br>
 Aruanda ê Aruanda<br>
 Aruanda ê camará</strong></td>
-        <td>Aruanda ê<br>
+<td>Aruanda ê<br>
 Aruanda ê Aruanda<br>
 Aruanda ê camará<br><br>
 <strong>Aruanda ê<br>
@@ -69,7 +69,7 @@ The struggle of a people to free themselves<br><br>
 <strong>Aruanda ê<br>
 Aruanda ê Aruanda<br>
 Aruanda ê camará</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

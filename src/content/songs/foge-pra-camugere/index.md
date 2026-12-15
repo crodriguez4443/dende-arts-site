@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Aidê era uma negra africana<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Aidê era uma negra africana<br>
 Tinha magia no seu cantar<br>
 Tinha os olhos esverdeados<br>
 E sabia como cozinhar<br><br>
@@ -61,7 +61,7 @@ Aidê<br>
 <strong>Foge pra Camugerê</strong><br><br>
 Aidê<br>
 <strong>Foge pra Camugerê</strong></td>
-        <td>Aidê was a black African woman<br>
+<td>Aidê was a black African woman<br>
 There was magic in her singing<br>
 Her eyes were greenish<br>
 And she knew how to cook<br><br>
@@ -103,7 +103,7 @@ Aide<br>
 <strong>Escape to Camugerê</strong><br><br>
 Aide<br>
 <strong>Escape to Camugerê</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Marquinho Coreba<br>

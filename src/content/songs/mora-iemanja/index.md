@@ -25,12 +25,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Quando a maré baixar<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Quando a maré baixar<br>
 Vá lhe visitar<br>
 Vá lhe fazer devoção<br>
 Vá lhe presentear<br><br>
@@ -73,7 +73,7 @@ No mar<br>
 No mar<br>
 <strong>Mora Iemanjá</strong>
 </td>
-        <td>When the tide goes out<br>
+<td>When the tide goes out<br>
 Go visit her<br>
 Go and make her devotion<br>
 Go give her a gift<br><br>
@@ -116,7 +116,7 @@ In the sea<br>
 In the sea<br>
 <strong>Lives Iemanjá</strong>
 </td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

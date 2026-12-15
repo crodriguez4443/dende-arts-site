@@ -26,12 +26,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Que amor é esse que trago no coração<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Que amor é esse que trago no coração<br>
 Uma alegria e uma vontade de gingar<br>
 São Bento Grande, Iuna, Cavalaria<br>
 Quando toca me arrepiahoje é dia de jogar<br>
@@ -51,7 +51,7 @@ Sou Capoeira olha eu sei que sou<br>
 Eu vim aqui foi para jogar<br>
 Faço bonito só porque tenho talento<br>
 E solto meus movimentos com a voz no coração</td>
-        <td>What love is this that I carry in my heart<br>
+<td>What love is this that I carry in my heart<br>
 A joy and a desire to swing<br>
 São Bento Grande, Iuna, Cavalry (capoeira rhythms)<br>
 When it touches [me] I get goosebumps, today it's a day to play<br>
@@ -71,7 +71,7 @@ I'm Capoeira look I know I am<br>
 I came here to play<br>
 I do it pretty just because I have talent<br>
 And I release my movements with the voice in my heart</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

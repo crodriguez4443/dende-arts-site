@@ -12,74 +12,74 @@ excerpt: "Seu Capoeira Que Aconteceu Naquela roda em noite de lua"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            **Introdução opcional:<br>
-            **Seu Capoeira Que Aconteceu<br>
-            Naquela roda em noite de lua<br>
-            Deu meia-lua, levou cabeçada<br>
-            Meu camarada pode acreditar<br>
-            Pois nessa roda foi uma beleza<br>
-            Na certeza que eu vim de la<br>
-            Daquela terra muito abençoada<br>
-            É da Bahia que eu vou falar<br><br>
-            <strong>Vou mandar lecô</strong><br><br>
-            <strong>Cajuê</strong><br><br>
-            <strong>Vou mandar loiá</strong><br><br>
-            <strong>Cajuê</strong><br><br>
-            <strong>Vou mandar leco cajuê</strong><br>
-            <strong>Vou mandar loiá</strong><br>
-            <strong>Vou mandar leco cajuê</strong><br>
-            <strong>Vou mandar loiá</strong><br><br>
-            <strong>Vou mandar leco cajuê</strong><br>
-            <strong>Vou mandar loiá</strong><br>
-            <strong>Vou mandar leco cajuê</strong><br>
-            <strong>Vou mandar loiá</strong><br><br>
-            <strong>Vou mandar lecô</strong><br><br>
-            <strong>Cajuê</strong><br><br>
-            <strong>Vou mandar loiá</strong><br><br>
-            <strong>Cajuê</strong><br><br>
-            <strong>Vou mandar lecô</strong><br><br>
-            <strong>Cajuê</strong><br><br>
-            <strong>Vou mandar loiá</strong><br><br>
-            <strong>Cajuê</strong>
-        </td>
-        <td>
-            <strong>Optional introduction:</strong><br>
-            Capoeira Master, what happened<br>
-            In that roda on a moonlit night<br>
-            He gave a meia-lua, received a headbutt<br>
-            My friend, you can believe it<br>
-            Because in that roda, it was beautiful<br>
-            I'm certain because I came from there<br>
-            From that very blessed land<br>
-            It's Bahia that I'm going to talk about<br><br>
-            <strong>Vou send lecô</strong><br><br>
-            <strong>Cashew</strong><br><br>
-            <strong>I'll send loiá</strong><br><br>
-            <strong>Cashew</strong><br><br>
-            <strong>I'll send leco cajuê</strong><br>
-            <strong>I'll send loiá</strong><br>
-            <strong>I'll send leco cajuê</strong><br>
-            <strong>I'll send loiá</strong><br><br>
-            <strong>I'll send leco cajuê</strong><br>
-            <strong>I'll send loiá</strong><br>
-            <strong>I'll send leco cajuê</strong><br>
-            <strong>I'll send loiá</strong><br><br>
-            <strong>Vou send lecô</strong><br><br>
-            <strong>Cashew</strong><br><br>
-            <strong>I'll send loiá</strong><br><br>
-            <strong>Cashew</strong><br><br>
-            <strong>Vou send lecô</strong><br><br>
-            <strong>Cashew</strong><br><br>
-            <strong>I'll send loiá</strong><br><br>
-            <strong>Cashew</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+**Introdução opcional:<br>
+**Seu Capoeira Que Aconteceu<br>
+Naquela roda em noite de lua<br>
+Deu meia-lua, levou cabeçada<br>
+Meu camarada pode acreditar<br>
+Pois nessa roda foi uma beleza<br>
+Na certeza que eu vim de la<br>
+Daquela terra muito abençoada<br>
+É da Bahia que eu vou falar<br><br>
+<strong>Vou mandar lecô</strong><br><br>
+<strong>Cajuê</strong><br><br>
+<strong>Vou mandar loiá</strong><br><br>
+<strong>Cajuê</strong><br><br>
+<strong>Vou mandar leco cajuê</strong><br>
+<strong>Vou mandar loiá</strong><br>
+<strong>Vou mandar leco cajuê</strong><br>
+<strong>Vou mandar loiá</strong><br><br>
+<strong>Vou mandar leco cajuê</strong><br>
+<strong>Vou mandar loiá</strong><br>
+<strong>Vou mandar leco cajuê</strong><br>
+<strong>Vou mandar loiá</strong><br><br>
+<strong>Vou mandar lecô</strong><br><br>
+<strong>Cajuê</strong><br><br>
+<strong>Vou mandar loiá</strong><br><br>
+<strong>Cajuê</strong><br><br>
+<strong>Vou mandar lecô</strong><br><br>
+<strong>Cajuê</strong><br><br>
+<strong>Vou mandar loiá</strong><br><br>
+<strong>Cajuê</strong>
+</td>
+<td>
+<strong>Optional introduction:</strong><br>
+Capoeira Master, what happened<br>
+In that roda on a moonlit night<br>
+He gave a meia-lua, received a headbutt<br>
+My friend, you can believe it<br>
+Because in that roda, it was beautiful<br>
+I'm certain because I came from there<br>
+From that very blessed land<br>
+It's Bahia that I'm going to talk about<br><br>
+<strong>Vou send lecô</strong><br><br>
+<strong>Cashew</strong><br><br>
+<strong>I'll send loiá</strong><br><br>
+<strong>Cashew</strong><br><br>
+<strong>I'll send leco cajuê</strong><br>
+<strong>I'll send loiá</strong><br>
+<strong>I'll send leco cajuê</strong><br>
+<strong>I'll send loiá</strong><br><br>
+<strong>I'll send leco cajuê</strong><br>
+<strong>I'll send loiá</strong><br>
+<strong>I'll send leco cajuê</strong><br>
+<strong>I'll send loiá</strong><br><br>
+<strong>Vou send lecô</strong><br><br>
+<strong>Cashew</strong><br><br>
+<strong>I'll send loiá</strong><br><br>
+<strong>Cashew</strong><br><br>
+<strong>Vou send lecô</strong><br><br>
+<strong>Cashew</strong><br><br>
+<strong>I'll send loiá</strong><br><br>
+<strong>Cashew</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

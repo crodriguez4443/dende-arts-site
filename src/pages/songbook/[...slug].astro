@@ -168,7 +168,7 @@ const breadcrumbSchema = {
   .song-tag { padding: 4px 12px; border: 2px solid var(--border-control); border-radius: var(--radius-pill); background: var(--surface-raised); color: var(--text-strong); font: 600 13px/16px var(--font-sans); text-transform: capitalize; white-space: nowrap; }
 
   /* ─── Contenido: video → letra → nota ─── */
-  .song-content { display: flex; flex-direction: column; }
+  .song-content { display: flex; flex-direction: column; overflow-wrap: anywhere; }
   :global(.song-content iframe) { order: 1; width: 100%; aspect-ratio: 16 / 9; height: auto; border: none; border-radius: var(--radius-xl); margin-bottom: 40px; box-shadow: var(--shadow-3); }
   :global(.song-content .capoeira-table) { order: 2; width: 100%; border-collapse: separate; border-spacing: 0; margin-bottom: 32px; font: 400 18px/1.75 var(--font-sans); color: var(--text-body); background: var(--surface-raised); border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-2), var(--shadow-sheen); }
   :global(.song-content .capoeira-table .header-row th) { padding: 16px 24px; text-align: left; background: var(--ink-900); color: #fff; font: 700 13px/16px var(--font-sans); letter-spacing: 0.14em; text-transform: uppercase; border: 0; }

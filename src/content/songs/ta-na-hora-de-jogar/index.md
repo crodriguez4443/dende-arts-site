@@ -15,16 +15,16 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Ta na hora de jogar<br>Vamos la vadiar<br><br><strong>Ta na hora de jogar<br>Vamos la vadiar</strong><br><br>O Berimbau me convido<br>E nao posso recusar<br>Eu benzo o meu corpo<br>E entro para jogar<br><br><strong>Ta na hora de jogar<br>Vamos la vadiar</strong><br><br>E quando chega a hora<br>Para mim e uma alegria<br>Eu pego no Berimbau<br>e comeso a canturia<br><br><strong>Ta na hora de jogar<br>Vamos la vadiar</strong><br><br>A roda passa no meio<br>Berimbau falo assim<br>O jogo termina agora<br>Capoeira nao tem fim<br><br><strong>Ta na hora de jogar<br>Vamos la vadiar</strong><br><br>Pra que vive Capoeira<br>Quando o Berimbau desarma<br>e uma tristeza no espirito<br>Os olhos enchendo d’agua<br><br><strong>Ta na hora de jogar<br>Vamos la vadiar</strong><br><br>eu vou eu vou, vou vadiar<br><br><strong>eu vou eu vou, vou vadiar</strong><br><br>Ta na hora de jogar<br>Vamos la vadiar<br><br><strong>Ta na hora de jogar<br>Vamos la vadiar</strong><br><br>eu vou eu vou, vou vadiar<br><br><strong>eu vou eu vou, vou vadiar</strong>
-        </td>
-        <td>It's time to play<br>let's vadiar<br><br><strong>It's time to play<br>let's vadiar</strong><br><br>The berimbau invites me<br>And I can't refuse<br>I bless my body<br>and I go in to play<br><br><strong>It's time to play<br>let's vadiar</strong><br><br>And when the time comes<br>for me and a joy<br>I pick up at Berimbau<br>and eat cantery<br><br><strong>It's time to play<br>let's vadiar</strong><br><br>the roda passes in the middle<br>Berimbau I speak like this<br>The game ends now<br>Capoeira has no end<br><br><strong>It's time to play<br>let's vadiar</strong><br><br>What does Capoeira live for?<br>When Berimbau Disarms<br>and a sadness in the spirit<br>the eyes filling with water<br><br><strong>It's time to play<br>let's vadiar</strong><br><br>i will i will i will vadiar<br><br><strong>i will i will i will vadiar</strong><br><br>It's time to play<br>let's vadiar<br><br><strong>It's time to play<br>let's vadiar</strong><br><br>i will i will i will vadiar<br><br><strong>i will i will i will vadiar</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Ta na hora de jogar<br>Vamos la vadiar<br><br><strong>Ta na hora de jogar<br>Vamos la vadiar</strong><br><br>O Berimbau me convido<br>E nao posso recusar<br>Eu benzo o meu corpo<br>E entro para jogar<br><br><strong>Ta na hora de jogar<br>Vamos la vadiar</strong><br><br>E quando chega a hora<br>Para mim e uma alegria<br>Eu pego no Berimbau<br>e comeso a canturia<br><br><strong>Ta na hora de jogar<br>Vamos la vadiar</strong><br><br>A roda passa no meio<br>Berimbau falo assim<br>O jogo termina agora<br>Capoeira nao tem fim<br><br><strong>Ta na hora de jogar<br>Vamos la vadiar</strong><br><br>Pra que vive Capoeira<br>Quando o Berimbau desarma<br>e uma tristeza no espirito<br>Os olhos enchendo d’agua<br><br><strong>Ta na hora de jogar<br>Vamos la vadiar</strong><br><br>eu vou eu vou, vou vadiar<br><br><strong>eu vou eu vou, vou vadiar</strong><br><br>Ta na hora de jogar<br>Vamos la vadiar<br><br><strong>Ta na hora de jogar<br>Vamos la vadiar</strong><br><br>eu vou eu vou, vou vadiar<br><br><strong>eu vou eu vou, vou vadiar</strong>
+</td>
+<td>It's time to play<br>let's vadiar<br><br><strong>It's time to play<br>let's vadiar</strong><br><br>The berimbau invites me<br>And I can't refuse<br>I bless my body<br>and I go in to play<br><br><strong>It's time to play<br>let's vadiar</strong><br><br>And when the time comes<br>for me and a joy<br>I pick up at Berimbau<br>and eat cantery<br><br><strong>It's time to play<br>let's vadiar</strong><br><br>the roda passes in the middle<br>Berimbau I speak like this<br>The game ends now<br>Capoeira has no end<br><br><strong>It's time to play<br>let's vadiar</strong><br><br>What does Capoeira live for?<br>When Berimbau Disarms<br>and a sadness in the spirit<br>the eyes filling with water<br><br><strong>It's time to play<br>let's vadiar</strong><br><br>i will i will i will vadiar<br><br><strong>i will i will i will vadiar</strong><br><br>It's time to play<br>let's vadiar<br><br><strong>It's time to play<br>let's vadiar</strong><br><br>i will i will i will vadiar<br><br><strong>i will i will i will vadiar</strong>
+</td>
+</tr>
 </table>
 <figcaption>
 Author: unknown

@@ -16,12 +16,12 @@ socialImage:
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Se o mar vermelho abrir<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Se o mar vermelho abrir<br>
 Pecador não passa não<br>
 Pecador não passa não<br>
 Pecador não passa não<br><br>
@@ -53,7 +53,7 @@ No mar passou também<br><br>
 Pecador não passa não<br>
 Pecador não passa não<br>
 Pecador não passa não</strong></td>
-        <td>If the red sea opens<br>
+<td>If the red sea opens<br>
 Sinners do not pass<br>
 Sinners do not pass<br>
 Sinners do not pass<br><br>
@@ -85,7 +85,7 @@ At sea he passed too<br><br>
 Sinners do not pass<br>
 Sinners do not pass<br>
 Sinners do not pass</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Cacau

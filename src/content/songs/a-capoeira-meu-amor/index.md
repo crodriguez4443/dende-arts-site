@@ -13,14 +13,14 @@ excerpt: "Você se lembra de mim Eu nunca vi você tão só"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Você se lembra de mim<br>Eu nunca vi você tão só<br>O meu amor, o meu xodó<br>minha Bahia<br><strong>Você se lembra de mim<br>Eu nunca vi você tão só<br>O meu amor, o meu xodo<br>minha Bahia</strong><br>A Capoeira meu Amor<br>A Capoeira meu Amor<br><strong>A Capoeira meu Amor<br>A Capoeira meu Amor</strong></td>
-        <td>You remember me<br>I’ve never seen you so lonely<br>My love, my darling<br>my Bahia<br><strong>You remember me<br>I’ve never seen you so lonely<br>My love, my exodus<br>my Bahia</strong><br>Capoeira My Love<br>Capoeira my love<br><strong>Capoeira My Love<br>Capoeira my love</strong></td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Você se lembra de mim<br>Eu nunca vi você tão só<br>O meu amor, o meu xodó<br>minha Bahia<br><strong>Você se lembra de mim<br>Eu nunca vi você tão só<br>O meu amor, o meu xodo<br>minha Bahia</strong><br>A Capoeira meu Amor<br>A Capoeira meu Amor<br><strong>A Capoeira meu Amor<br>A Capoeira meu Amor</strong></td>
+<td>You remember me<br>I’ve never seen you so lonely<br>My love, my darling<br>my Bahia<br><strong>You remember me<br>I’ve never seen you so lonely<br>My love, my exodus<br>my Bahia</strong><br>Capoeira My Love<br>Capoeira my love<br><strong>Capoeira My Love<br>Capoeira my love</strong></td>
+</tr>
 </table>
 
 <figcaption>

@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Eu vim pra vadiar no berimbau<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Eu vim pra vadiar no berimbau<br>
 Eu vim pra vadiar no jogo<br>
 Eu vim pra vadiar no canto e na palma<br>
 Eu vim ver capoeira vadiar<br><br>
@@ -52,7 +52,7 @@ E a palma animando a bateria<br><br>
 <strong>Eu vim pra vadiar no jogo</strong><br>
 <strong>Eu vim pra vadiar no canto e na palma</strong><br>
 <strong>Eu vim ver capoeira vadiar</strong></td>
-        <td>I came to play the berimbau<br>
+<td>I came to play the berimbau<br>
 I came to have fun in the game<br>
 I came to have a good time, singing and clapping<br>
 I came to see capoeira play<br><br>
@@ -84,7 +84,7 @@ And the palm animating the drums<br><br>
 <strong>I came to have fun in the game</strong><br>
 <strong>I came to have a good time, singing and clapping</strong><br>
 <strong>I came to see capoeira play</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

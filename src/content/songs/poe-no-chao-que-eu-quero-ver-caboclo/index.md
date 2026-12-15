@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Põe no chão que eu quero ver, caboclo<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Põe no chão que eu quero ver, caboclo<br>
 Põe no chão que eu quero ver, sinhá<br><br>
 <strong>Põe no chão que eu quero ver, caboclo<br>
 Põe no chão que eu quero ver, sinhá</strong><br><br>
@@ -56,7 +56,7 @@ Quero aprender<br>
 O seu jogar<br>
 <strong>Sinhá</strong>
 </td>
-        <td>Put it on the ground 'cause I want to see, caboclo<br>
+<td>Put it on the ground 'cause I want to see, caboclo<br>
 Put it on the ground 'cause I want to see, ma'am<br><br>
 <strong>Put it on the ground 'cause I want to see, caboclo<br>
 Put it on the ground 'cause I want to see, ma'am</strong><br><br>
@@ -93,7 +93,7 @@ I want to learn<br>
 Your playing<br>
 <strong>Ma'am</strong>
 </td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

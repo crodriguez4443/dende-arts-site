@@ -65,7 +65,7 @@ I couldn’t finish this post without doing a little shout out to my group CDO. 
 
 from Green(first chord) to White(last chord).
 
-[![](images/chords-1024x765.jpg)](https://dendearts.com/wp-content/uploads/2018/05/chords.jpg)
+![](images/chords-1024x765.jpg)
 
 #mc\_embed\_signup{background:#fff; clear:left; font:14px Helvetica,Arial,sans-serif; } /\* Add your own MailChimp form style overrides in your site stylesheet or in this style block. We recommend moving this block and the preceding CSS link to the HEAD of your HTML file. \*/
 

@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>A muito tempo no meu Rio antigo<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>A muito tempo no meu Rio antigo<br>
 Lá nos Arcos da Lapa um lugar muito temido<br><br>
 <strong>Era Manduca da Praia e Madame Satã que mandavam por lá</strong><br>
 <strong>Era Manduca da Praia e Madame Satã que mandavam por lá</strong><br><br>
@@ -35,7 +35,7 @@ Lenço de seda amarrado no pescoço<br>
 Cuidado seu moço pra navalha não cortar<br><br>
 <strong>Era Manduca da Praia e Madame Satã que mandavam por lá</strong><br>
 <strong>Era Manduca da Praia e Madame Satã que mandavam por lá</strong></td>
-        <td>A long time in my old Rio<br>
+<td>A long time in my old Rio<br>
 There in Arcos da Lapa a very dreaded place<br><br>
 <strong>Manduca da Praia and Madame Satã were the bosses there</strong><br>
 <strong>Manduca da Praia and Madame Satã were the bosses there</strong><br><br>
@@ -51,7 +51,7 @@ Silk scarf tied around the neck<br>
 Watch out boy so the razor doesn't cut<br><br>
 <strong>Manduca da Praia and Madame Satã were the bosses there</strong><br>
 <strong>Manduca da Praia and Madame Satã were the bosses there</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

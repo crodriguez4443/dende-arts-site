@@ -24,12 +24,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Um dois três<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Um dois três<br>
 Três e três, seis<br>
 Seis e três, nove<br>
 Nove e três, doze<br><br>
@@ -45,7 +45,7 @@ Quem tem roupa vai na missa<br><br>
 <strong>Seis e três, nove</strong><br><br>
 Quem nao tem faz como eu<br><br>
 <strong>Nove e três, doze</strong></td>
-        <td>One two Three<br>
+<td>One two Three<br>
 Three and three, six<br>
 Six and three, nine<br>
 Nine and three, twelve<br><br>
@@ -61,7 +61,7 @@ Who has clothes goes to mass<br><br>
 <strong>Six and three, nine</strong><br><br>
 Who doesn't have it like me<br><br>
 <strong>Nine and three, twelve</strong></td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

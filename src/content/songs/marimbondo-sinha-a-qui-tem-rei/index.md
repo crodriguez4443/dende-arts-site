@@ -15,36 +15,36 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Aqui tem rei Marimbondo sinhá<br>
-            Aqui tem rei<br><br>
-            <strong>Marimbondo sinhá (chorus)</strong><br>
-            <strong>Aqui tem rei</strong><br>
-            <strong>Marimbondo sinhá (chorus)</strong><br>
-            <strong>Tem rei</strong><br>
-            <strong>Marimbondo sinhá (chorus)</strong><br>
-            <strong>Aqui tem rei</strong><br>
-            <strong>Marimbondo sinhá (chorus)</strong><br>
-            <strong>Tem rei</strong>
-        </td>
-        <td>
-            Here is a king, Marimbondo, miss<br>
-            Here is a king<br><br>
-            <strong>Marimbondo miss (chorus)</strong><br>
-            <strong>Here is a king</strong><br>
-            <strong>Sinhá wasp (chorus)</strong><br>
-            <strong>Here is a king</strong><br>
-            <strong>Sinhá wasp (chorus)</strong><br>
-            <strong>Here is a king</strong><br>
-            <strong>Sinhá wasp (chorus)</strong><br>
-            <strong>Here is a king</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Aqui tem rei Marimbondo sinhá<br>
+Aqui tem rei<br><br>
+<strong>Marimbondo sinhá (chorus)</strong><br>
+<strong>Aqui tem rei</strong><br>
+<strong>Marimbondo sinhá (chorus)</strong><br>
+<strong>Tem rei</strong><br>
+<strong>Marimbondo sinhá (chorus)</strong><br>
+<strong>Aqui tem rei</strong><br>
+<strong>Marimbondo sinhá (chorus)</strong><br>
+<strong>Tem rei</strong>
+</td>
+<td>
+Here is a king, Marimbondo, miss<br>
+Here is a king<br><br>
+<strong>Marimbondo miss (chorus)</strong><br>
+<strong>Here is a king</strong><br>
+<strong>Sinhá wasp (chorus)</strong><br>
+<strong>Here is a king</strong><br>
+<strong>Sinhá wasp (chorus)</strong><br>
+<strong>Here is a king</strong><br>
+<strong>Sinhá wasp (chorus)</strong><br>
+<strong>Here is a king</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

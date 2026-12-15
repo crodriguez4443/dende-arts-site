@@ -34,12 +34,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>O dia em que o berimbau chorou<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>O dia em que o berimbau chorou<br>
 O dia em que a capoeira sofreu<br>
 Foi quando falaram que Bimba<br>
 Mestre da Bahia morreu<br><br>
@@ -71,7 +71,7 @@ Também muito arrependido por não ter aluno confiável<br><br>
 O dia em que a capoeira sofreu<br>
 Foi quando falaram que Bimba<br>
 Mestre da Bahia morreu</strong></td>
-        <td>The day the berimbau cried<br>
+<td>The day the berimbau cried<br>
 The day that capoeira suffered<br>
 It was when they said that Bimba<br>
 Mestre da Bahia died<br><br>
@@ -103,7 +103,7 @@ The day the berimbau cried<br>
 The day that capoeira suffered<br>
 It was when they said that Bimba<br>
 Mestre da Bahia died</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

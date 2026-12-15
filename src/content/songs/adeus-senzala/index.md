@@ -25,12 +25,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Le le le le le le le<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Le le le le le le le<br>
 Le le le le le le le<br><br>
 <b>Le le le le le le le<br>
 Le le le le le le le</b><br><br>
@@ -51,7 +51,7 @@ Maltratado pelo chicote do feitor<br>
 Amarrando tronco ele era punido<br>
 Com sofrimento e muita dor
 </td>
-        <td>Le le le le le le<br>
+<td>Le le le le le le<br>
 Le le le le le le<br><br>
 Le le le le le le<br>
 Le le le le le le<br><br>
@@ -71,7 +71,7 @@ At that time black was chased<br>
 Mistreated by the overseer's whip<br>
 Tying trunk he was punished<br>
 With suffering and a lot of pain</td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

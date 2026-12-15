@@ -47,7 +47,7 @@ Movement = flexion and abduction
 
 This is a long and thin muscle located on the lateral border of the plantar aspect of the foot. So basically, this small muscle runs along the bottom outside part of your foot. This muscle starts from the heel and attaches to your pinky toes. Attaching to your pinky toe means that this muscle does in fact govern at least some movement in your pinky toe. The Abductor Digiti Mimimi serves two roles. This small muscle governs abduction as well as flexion of the pinky toe.
 
-[![](images/abductor-digiti-minimi-1024x820.png)](https://dendearts.com/wp-content/uploads/2021/04/abductor-digiti-minimi.png)
+![](images/abductor-digiti-minimi-1024x820.png)
 
 ### Flexor Digiti Minimi Brevis
 
@@ -55,7 +55,7 @@ Movement = Flexion
 
 This much smaller muscle is also found at the plantar aspect of the foot. The proximal attachment is at the 5th Metatarsal bone and attaches distally to the pinky toe, similar to the other muscle we looked at. The Flexor Digiti Minimi acts is the muscles that allows for extension of the pinky toe.
 
-[![](images/flexor-digiti-minimi-brevis-1024x882.png)](https://dendearts.com/wp-content/uploads/2021/04/flexor-digiti-minimi-brevis.png)
+![](images/flexor-digiti-minimi-brevis-1024x882.png)
 
 As you can see from the diagrams, the Flexor Digiti Minimi is a very small muscle, and building enough strength in that muscle to flex your pinky toe will not be easy. The same goes for the Abductor muscle.
 
@@ -65,7 +65,7 @@ Movement = Adduction
 
 The Plantar Interossei Muscles are actually a group of muscles between the metatarsal bones of the pinky, ring, and middle toe. These muscles all govern adduction for the toes (bringing them together). The muscle that governs adduction for the pinky toe is called Plantar Interossei Muscle III.
 
-[![](images/plantar-interossei-muscles.png)](https://dendearts.com/wp-content/uploads/2021/04/plantar-interossei-muscles.png)
+![](images/plantar-interossei-muscles.png)
 
 ## Go barefoot whenever possible
 
@@ -88,28 +88,28 @@ The video below shows a list of exercises that you can use to strengthen the int
 - It's likely that you will feel cramping in the foot. If you do, try to breathe and eat the cramp. The pain does go down after some time.
 - You can make this easier by pushing your four toes down and let your big to rise up.
 
-[![](images/exercise-1-1024x768.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/exercise-1-scaled.jpeg)
+![](images/exercise-1-1024x768.jpeg)
 
 ### **Exercise 2 (Extension/Flexion) - Push down only the big toe and raise up the other four toes**
 
 - You'll also probably feel cramping in your feet as you do this drill. You can feel the cramp on any part of the foot, but most likely, it will be on lateral (oustisde) and medial (inside) part of your foot.
 - When I did this, I noticed my left foot cramps, while my right foot does not. This implies I have more control with my right foot than my left.
 
-[![](images/IMG_3498-1-1024x768.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/IMG_3498-1-scaled.jpeg)
+![](images/IMG_3498-1-1024x768.jpeg)
 
 ### **Exercise 3 (Adduction) - Bring your toes together**
 
 - Squeeze the toes together without curling the toes (flexion).
 - If you're unable to this, you can place a finger or a pencil between the toes and then try to squeeze the pencil. For the pinky toe, place the pencil between the pinky toe and the ring finger toe, then squeeze.
 
-[![](images/Exercise-3a-1024x768.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/Exercise-3a-scaled.jpeg)
+![](images/Exercise-3a-1024x768.jpeg)
 
 ### **Exercise 3 (Abduction) - Separate your toes apart**
 
 - Bring your feet up, and then splay (spread apart) them one at a time. Once your feet are spread apart, plant them down on the floor one at a time starting with the pinky toe.
 - This is probably the most difficult exercise to do, so make sure to take your time with this. Gaining some control will likely take a few weeks to see results.
 
-[![](images/exercise-3-1024x519.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/exercise-3-scaled.jpeg)
+![](images/exercise-3-1024x519.jpeg)
 
 ### **Exercise 4 (Flexion + Strengthening) - Towel pulls**
 
@@ -117,7 +117,7 @@ The video below shows a list of exercises that you can use to strengthen the int
 - You can add a weight onto the towel 5lb or 15lb to increase the difficulty. This last exercise is recommended once you have some control over your big toe and smaller toes.
 - Doing this will increase strength of the muscles that govern your pinky toe movement.
 
-[![](images/IMG_3499-1-768x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/01/IMG_3499-1-scaled.jpg)
+![](images/IMG_3499-1-768x1024.jpg)
 
 If you do cramp during any of these exercises, understatnd that cramping doesn't necessarily mean you need potasium and water. In these cases, it means you do not have a lot of control in your foot.
 

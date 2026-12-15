@@ -38,11 +38,11 @@ type: "blog-article"
 
 Just like the game of chess or poker, there are certain rules that exist in the world of Capoeira. For example, there is very little grappling in a Capoeira roda. Another rule is that the instruments dictate the character of the Capoeira game played in the roda. At the same time, there is no official rule book and it is said that everything is allowed in the Capoeira roda. This might seem confusing, but this mix of custom and freedom is one of the things that makes Capoeira so unique. It can also make Capoeira a confusing thing to figure out!
 
-When you’re brand new, you most likely start learning fundamental Capoeira movements. If you don’t know them, here is a list of [the most fundamental Capeoira movements](https://dendearts.com/list-of-fundamental-capoeira-movements/) that everyone should know. 
+When you’re brand new, you most likely start learning fundamental Capoeira movements. If you don’t know them, here is a list of [the most fundamental Capeoira movements](/blog/list-of-fundamental-capoeira-movements/) that everyone should know. 
 
 <figure>
 
-[![fundamental capoeira moves](images/Ginga-normal.gif)](https://dendearts.com/list-of-fundamental-capoeira-movements/)
+[![fundamental capoeira moves](images/Ginga-normal.gif)](/blog/list-of-fundamental-capoeira-movements/)
 
 <figcaption>
 

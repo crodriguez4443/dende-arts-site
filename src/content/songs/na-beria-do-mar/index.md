@@ -24,12 +24,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Na beira do mar<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Na beira do mar<br>
 É, na beira do mar<br>
 Aprendi a jogar<br>
 Capoeira de Angola<br>
@@ -57,7 +57,7 @@ Quem não é quer ciúmar<br><br>
 Aprendi a jogar<br>
 Capoeira de Angola<br>
 Na beira do mar</strong></td>
-        <td>At the seashore<br>
+<td>At the seashore<br>
 Yeah, at the edge of the sea<br>
 I learned to play<br>
 Capoeira de Angola<br>
@@ -85,7 +85,7 @@ Yeah, at the edge of the sea<br>
 I learned to play<br>
 Capoeira de Angola<br>
 At the seashore</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

@@ -34,12 +34,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Sinto um vazio no peito<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Sinto um vazio no peito<br>
 Berimbau vem me ajudar<br>
 Vem, vem, vem<br>
 Berimbau vem me ajudar<br><br>
@@ -79,7 +79,7 @@ Que acalma o meu corpo e me faz respirar<br><br>
 Berimbau vem me ajudar<br>
 Vem, vem, vem<br>
 Berimbau vem me ajudar</b></td>
-        <td>I feel an emptiness in my chest<br>
+<td>I feel an emptiness in my chest<br>
 Berimbau come help me<br>
 Come, come, come<br>
 Berimbau come help me<br><br>
@@ -119,7 +119,7 @@ I feel an emptiness in my chest<br>
 Berimbau come help me<br>
 Come, come, come<br>
 Berimbau come help me</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

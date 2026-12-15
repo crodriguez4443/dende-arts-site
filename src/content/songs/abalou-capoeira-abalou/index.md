@@ -10,78 +10,78 @@ layout: "blog-post-layout.njk"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Entrada opcional por DJ Capoeira:<br>
-            <br>
-            No tempo que a capoeira<br>
-            Era um jogo pesado,<br>
-            Menino que entrava em roda<br>
-            Saia de braço quebrado.<br>
-            Ê, dava nele uma rasteira<br>
-            Coice de mula e uma queixada,<br>
-            Rabo de arraia e uma benção pulada<br>
-            Jogava ele na calçada<br>
-            Menino que entrava em roda<br>
-            E não sabia dá pernada.”<br>
-            <br>
-            Abalou cachoeira abalou<br>
-            E abalou deixa abalar<br>
-            <br>
-            <strong>Abalou cachoeira abalou<br>
-            </strong><br>
-            E abalou vem abalar<br>
-            <br>
-            <strong>Abalou cachoeira abalou<br>
-            </strong><br>
-            E abalou vai abalar<br>
-            <br>
-            <strong>Abalou cachoeira abalou<br>
-            </strong><br>
-            Menino bom deixa jogar<br>
-            <br>
-            <strong>Abalou cachoeira abalou<br>
-            </strong><br>
-            Abalou deixa abalar
-        </td>
-        <td>
-            Optional Intro by DJ Capoeira<br>
-            <br>
-            In the time that capoeira<br>
-            It was a rough game<br>
-            Boy enters the roda<br>
-            Leaves with a broken arm.<br>
-            Ê, They gave him a rasteira<br>
-            Mule kick and a Queixada,<br>
-            Rabo de arraia and a jumping Benção<br>
-            Played him on the pavement<br>
-            Boy walking around<br>
-            And I didn’t know about pernada\*<br>
-            <br>
-            Shook, cachoeira shook<br>
-            It shook, let it shake<br>
-            <br>
-            shook cachoeira shook<br>
-            <br>
-            It shook, come shake<br>
-            <br>
-            shook cachoeira shook<br>
-            <br>
-            It shook, it will shake<br>
-            <br>
-            shook cachoeira shook<br>
-            <br>
-            Good boy let him play<br>
-            <br>
-            shook cachoeira shook<br>
-            <br>
-            it shook, let it shake
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Entrada opcional por DJ Capoeira:<br>
+<br>
+No tempo que a capoeira<br>
+Era um jogo pesado,<br>
+Menino que entrava em roda<br>
+Saia de braço quebrado.<br>
+Ê, dava nele uma rasteira<br>
+Coice de mula e uma queixada,<br>
+Rabo de arraia e uma benção pulada<br>
+Jogava ele na calçada<br>
+Menino que entrava em roda<br>
+E não sabia dá pernada.”<br>
+<br>
+Abalou cachoeira abalou<br>
+E abalou deixa abalar<br>
+<br>
+<strong>Abalou cachoeira abalou<br>
+</strong><br>
+E abalou vem abalar<br>
+<br>
+<strong>Abalou cachoeira abalou<br>
+</strong><br>
+E abalou vai abalar<br>
+<br>
+<strong>Abalou cachoeira abalou<br>
+</strong><br>
+Menino bom deixa jogar<br>
+<br>
+<strong>Abalou cachoeira abalou<br>
+</strong><br>
+Abalou deixa abalar
+</td>
+<td>
+Optional Intro by DJ Capoeira<br>
+<br>
+In the time that capoeira<br>
+It was a rough game<br>
+Boy enters the roda<br>
+Leaves with a broken arm.<br>
+Ê, They gave him a rasteira<br>
+Mule kick and a Queixada,<br>
+Rabo de arraia and a jumping Benção<br>
+Played him on the pavement<br>
+Boy walking around<br>
+And I didn’t know about pernada\*<br>
+<br>
+Shook, cachoeira shook<br>
+It shook, let it shake<br>
+<br>
+shook cachoeira shook<br>
+<br>
+It shook, come shake<br>
+<br>
+shook cachoeira shook<br>
+<br>
+It shook, it will shake<br>
+<br>
+shook cachoeira shook<br>
+<br>
+Good boy let him play<br>
+<br>
+shook cachoeira shook<br>
+<br>
+it shook, let it shake
+</td>
+</tr>
 </table>
 
 <figcaption>

@@ -12,32 +12,32 @@ excerpt: "Lá no morro dos lamentos eu fiz minha oração E pedi para São Bento
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Lá no morro dos lamentos eu fiz minha oração<br>
-            E pedi para São Bento que me desse proteção<br>
-            Mas eu jurei no pé do Berimbau<br>
-            Se segura camarada que a roda vai começar<br><br>
-            Mas eu jurei<br>
-            <strong>Mas eu jurei no pé do berimbau</strong><br><br>
-            Mas eu jurei<br>
-            <strong>Mas eu jurei no pé do berimbau</strong>
-        </td>
-        <td>
-            There in the hill of the lament I said my prayer<br>
-            And I asked São Bento to give me protection<br>
-            But I swore at the foot of the berimbau<br>
-            Hold on buddy the roda will start<br><br>
-            But I swore<br>
-            <strong>But I swore at the foot of the berimbau</strong><br><br>
-            But I swore<br>
-            <strong>But I swore at the foot of the berimbau</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Lá no morro dos lamentos eu fiz minha oração<br>
+E pedi para São Bento que me desse proteção<br>
+Mas eu jurei no pé do Berimbau<br>
+Se segura camarada que a roda vai começar<br><br>
+Mas eu jurei<br>
+<strong>Mas eu jurei no pé do berimbau</strong><br><br>
+Mas eu jurei<br>
+<strong>Mas eu jurei no pé do berimbau</strong>
+</td>
+<td>
+There in the hill of the lament I said my prayer<br>
+And I asked São Bento to give me protection<br>
+But I swore at the foot of the berimbau<br>
+Hold on buddy the roda will start<br><br>
+But I swore<br>
+<strong>But I swore at the foot of the berimbau</strong><br><br>
+But I swore<br>
+<strong>But I swore at the foot of the berimbau</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

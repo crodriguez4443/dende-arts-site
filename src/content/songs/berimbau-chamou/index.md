@@ -27,12 +27,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Berimbau chamou seu moço<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Berimbau chamou seu moço<br>
 Berimbau chamou sinhá<br>
 Berimbau chamou seu Bimba<br>
 Berimbau chamou iaiá<br><br>
@@ -65,7 +65,7 @@ Venha pro meu Paraná<br><br>
 Berimbau chamou sinhá<br>
 Berimbau chamou seu Bimba<br>
 Berimbau chamou iaiá</strong></td>
-        <td>Berimbau called, young man<br>
+<td>Berimbau called, young man<br>
 Berimbau called sinhá<br>
 Berimbau called Mr. Bimba<br>
 Berimbau called iaiá<br><br>
@@ -98,7 +98,7 @@ Berimbau called, young man<br>
 Berimbau called sinhá<br>
 Berimbau called Mr. Bimba<br>
 Berimbau called iaiá</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Sagui

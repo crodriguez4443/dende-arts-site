@@ -68,7 +68,7 @@ The following graduation system is based on the Brazilian flag, which is 1 of th
 
 For an in depth look at the Capoeira Graduation system, check out this deep dive:
 
-https://dendearts.com/the-capoeira-belt-system-explained-by-a-capoeira-teacher/#Two\_Main\_Chord\_Systems\_in\_Capoeira
+https://dendearts.com/blog/the-capoeira-belt-system-explained-by-a-capoeira-teacher/#Two\_Main\_Chord\_Systems\_in\_Capoeira
 
 Currently, Capoeira de Valor has the following graduation color system:
 

@@ -194,7 +194,7 @@ _A mare desceu_
 
 _Desce mare (choros)_
 
-Check out the rest of the song here! [https://dendearts.com/a-mare-ta-cheia-ioio/](https://dendearts.com/a-mare-ta-cheia-ioio/)
+Check out the rest of the song here! [https://dendearts.com/songbook/a-mare-ta-cheia-ioio/](/songbook/a-mare-ta-cheia-ioio/)
 
 This song says, "_Look at the fish jump out of the sea, Look at the fish jump out of the sea. The sea rose. Sea Rises. The sea descends. Sea descends_". This song sounds silly, but it's a very common song for children and the simple vocabulary makes it easy to learn.
 

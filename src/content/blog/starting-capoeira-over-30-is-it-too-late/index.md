@@ -106,7 +106,7 @@ Rolê: (Au modified) Hover legs on the ground around the body.
 
 These are just a few examples of how you can modify your training to a level and intensity that can fit your needs. And again, this has nothing to do with your age. I have fit people in their mid 20’s show up to class  and struggle in the same way anyone else would who is new to the art. This is the same as someone who walks into a gym for the first time. Nobody starts deadlifting 500lbs. This is something you have to work up to over a period of time.
 
-[8 Fundamental Capoeira Movements: CLICK HERE](https://dendearts.com/list-of-fundamental-capoeira-movements/)
+[8 Fundamental Capoeira Movements: CLICK HERE](/blog/list-of-fundamental-capoeira-movements/)
 
 Feel free to talk to your teacher after class, there is no god teacher who is not there to answer questions by their students. Students should feel free to ask any questions they have no matter how “dumb” it may sound to them. This is not just because there is no such thing as a dumb question, but also because the answer the student receives could greatly improve their performance in class. No teacher can say no to that. 
 

@@ -13,12 +13,12 @@ excerpt: "A hora e essa A hora e essa"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>A hora e essa<br><br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>A hora e essa<br><br>
 <strong>A hora e essa</strong><br><br>
 Berimbau tocou na Capoeira<br>
 Berimbau tocou eu vou jogar<br><br>
@@ -26,7 +26,7 @@ Berimbau tocou eu vou jogar<br><br>
 <strong>A hora e essa</strong><br><br>
 Berimbau tocou na Capoeira<br><br>
 <strong>Berimbau tocou eu vou jogar</strong></td>
-        <td>The hour is now<br><br>
+<td>The hour is now<br><br>
 <strong>The hour is now</strong><br><br>
 The Berimbau played Capoeira<br>
 The Berimbau played I will play<br><br>
@@ -34,7 +34,7 @@ The Berimbau played I will play<br><br>
 <strong>The hour is now</strong><br><br>
 The Berimbau played Capoeira<br><br>
 <strong>The Berimbau played I will play</strong></td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

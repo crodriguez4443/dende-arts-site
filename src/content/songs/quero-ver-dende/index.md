@@ -15,182 +15,182 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Quero ver dendê<br>
-            Quero ver dendê<br>
-            Na roda de bamba, eu<br>
-            Quero ver dendê<br><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Na roda de bamba, eu</strong><br>
-            <strong>Quero ver dendê</strong><br><br>
-            Agbá é àduní<br>
-            Nagôs, malês e obás<br>
-            É tata que adupé<br>
-            Por que eu quero ver dendê<br><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Na roda de bamba, eu</strong><br>
-            <strong>Quero ver dendê</strong><br><br>
-            E pra quem quiser dizer, oi iáiá<br>
-            Que essa língua não é minha<br>
-            Preste atenção na cantiga<br>
-            Que vosmicê vai me entender<br>
-            Quero ver dendê<br><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Na roda de bamba, eu</strong><br>
-            <strong>Quero ver dendê</strong><br><br>
-            É banda lá no quimbundo<br>
-            Cangerê que imbelecô<br>
-            É mo jubá de oió<br>
-            Por que eu quero ver dendê<br><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Na roda de bamba, eu</strong><br>
-            <strong>Quero ver dendê</strong><br><br>
-            É tempo que passa, é tempo<br>
-            Ai meu Deus<br>
-            Que esse povo veio de lá<br>
-            É preciso entender<br>
-            Um pouco do seu cantar<br>
-            Quero ver dendê<br><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Na roda de bamba, eu</strong><br>
-            <strong>Quero ver dendê</strong><br><br>
-            Tem fome faz ageum<br>
-            Tá triste é de calundú<br>
-            Dinheiro me dê equé<br>
-            Por que eu quero ver dendê<br><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Na roda de bamba, eu</strong><br>
-            <strong>Quero ver dendê</strong><br><br>
-            Outro dia escutei<br>
-            Indaka de afofô<br>
-            E fui procurar saber<br>
-            Que é o tal do falador<br><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Na roda de bamba, eu</strong><br>
-            <strong>Quero ver dendê</strong><br><br>
-            Em toda a cantoria<br>
-            Eu peço pra ver dendê<br>
-            Do banto coisa excelente<br>
-            Bom mesmo é ter dendê<br><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Na roda de bamba, eu</strong><br>
-            <strong>Quero ver dendê</strong><br><br>
-            Surpreso fiquei ao ver<br>
-            Buscando no Iorubá<br>
-            Que a frase para sempre<br>
-            É a palavra àbádá<br><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Na roda de bamba, eu</strong><br>
-            <strong>Quero ver dendê</strong><br><br>
-            Pra oxalá de òrum<br>
-            Eu peço minha àsálù<br>
-            E na terra pros meus òrés<br>
-            Eu peço pra ver dendê<br><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Quero ver dendê</strong><br>
-            <strong>Na roda de bamba, eu</strong><br>
-            <strong>Quero ver dendê</strong>
-        </td>
-        <td>
-            I want to see dendê<br>
-            I want to see dendê<br>
-            At the bamba's roda, I<br>
-            Want to see dendê<br><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>At the bamba's roda, I</strong><br>
-            <strong>Want to see dendê</strong><br><br>
-            Agbá is àduní<br>
-            Nagô, Malês and Obás<br>
-            It's tata who adupé<br>
-            Why do I want to see dendê<br><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>At the bamba's roda, I</strong><br>
-            <strong>Want to see dendê</strong><br><br>
-            And for those who want to say, oh iaiá<br>
-            That this language is not mine<br>
-            Pay attention to the song<br>
-            And you will understand me<br>
-            I want to see dendê<br><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>At the bamba's roda, I</strong><br>
-            <strong>Want to see dendê</strong><br><br>
-            It's banda there in the kimbundu<br>
-            Cangerê that imbelecô<br>
-            It's oró's mo jubá<br>
-            Why do I want to see dendê<br><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>At the bamba's roda, I</strong><br>
-            <strong>Want to see dendê</strong><br><br>
-            It's time that passes, it's time<br>
-            My goodness<br>
-            That these people came from there<br>
-            It is necessary to understand<br>
-            A little bit of their singing<br>
-            I want to see dendê<br><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>At the bamba's roda, I</strong><br>
-            <strong>Want to see dendê</strong><br><br>
-            If you're hungry, make ageum<br>
-            If you're sad, calundú<br>
-            Money give me equé<br>
-            Why do I want to see dendê<br><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>At the bamba's roda, I</strong><br>
-            <strong>Want to see dendê</strong><br><br>
-            The other day I heard<br>
-            Indaka of afofô<br>
-            And I went to find out<br>
-            Who is the talker<br><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>At the bamba's roda, I</strong><br>
-            <strong>Want to see dendê</strong><br><br>
-            In all the singing<br>
-            I ask to see dendê<br>
-            From bantu excellent thing<br>
-            It's really good to have dendê<br><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>At the bamba's roda, I</strong><br>
-            <strong>Want to see dendê</strong><br><br>
-            I was surprised to see<br>
-            Searching in Yoruba<br>
-            That the phrase meaning forever<br>
-            Is the word àbádá<br><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>At the bamba's roda, I</strong><br>
-            <strong>Want to see dendê</strong><br><br>
-            For òrum's oxalá<br>
-            I ask for my àsálù<br>
-            And on earth for my òrés<br>
-            I ask to see dendê<br><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>I want to see dendê</strong><br>
-            <strong>At the bamba's roda, I</strong><br>
-            <strong>Want to see dendê</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Quero ver dendê<br>
+Quero ver dendê<br>
+Na roda de bamba, eu<br>
+Quero ver dendê<br><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Na roda de bamba, eu</strong><br>
+<strong>Quero ver dendê</strong><br><br>
+Agbá é àduní<br>
+Nagôs, malês e obás<br>
+É tata que adupé<br>
+Por que eu quero ver dendê<br><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Na roda de bamba, eu</strong><br>
+<strong>Quero ver dendê</strong><br><br>
+E pra quem quiser dizer, oi iáiá<br>
+Que essa língua não é minha<br>
+Preste atenção na cantiga<br>
+Que vosmicê vai me entender<br>
+Quero ver dendê<br><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Na roda de bamba, eu</strong><br>
+<strong>Quero ver dendê</strong><br><br>
+É banda lá no quimbundo<br>
+Cangerê que imbelecô<br>
+É mo jubá de oió<br>
+Por que eu quero ver dendê<br><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Na roda de bamba, eu</strong><br>
+<strong>Quero ver dendê</strong><br><br>
+É tempo que passa, é tempo<br>
+Ai meu Deus<br>
+Que esse povo veio de lá<br>
+É preciso entender<br>
+Um pouco do seu cantar<br>
+Quero ver dendê<br><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Na roda de bamba, eu</strong><br>
+<strong>Quero ver dendê</strong><br><br>
+Tem fome faz ageum<br>
+Tá triste é de calundú<br>
+Dinheiro me dê equé<br>
+Por que eu quero ver dendê<br><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Na roda de bamba, eu</strong><br>
+<strong>Quero ver dendê</strong><br><br>
+Outro dia escutei<br>
+Indaka de afofô<br>
+E fui procurar saber<br>
+Que é o tal do falador<br><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Na roda de bamba, eu</strong><br>
+<strong>Quero ver dendê</strong><br><br>
+Em toda a cantoria<br>
+Eu peço pra ver dendê<br>
+Do banto coisa excelente<br>
+Bom mesmo é ter dendê<br><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Na roda de bamba, eu</strong><br>
+<strong>Quero ver dendê</strong><br><br>
+Surpreso fiquei ao ver<br>
+Buscando no Iorubá<br>
+Que a frase para sempre<br>
+É a palavra àbádá<br><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Na roda de bamba, eu</strong><br>
+<strong>Quero ver dendê</strong><br><br>
+Pra oxalá de òrum<br>
+Eu peço minha àsálù<br>
+E na terra pros meus òrés<br>
+Eu peço pra ver dendê<br><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Quero ver dendê</strong><br>
+<strong>Na roda de bamba, eu</strong><br>
+<strong>Quero ver dendê</strong>
+</td>
+<td>
+I want to see dendê<br>
+I want to see dendê<br>
+At the bamba's roda, I<br>
+Want to see dendê<br><br>
+<strong>I want to see dendê</strong><br>
+<strong>I want to see dendê</strong><br>
+<strong>At the bamba's roda, I</strong><br>
+<strong>Want to see dendê</strong><br><br>
+Agbá is àduní<br>
+Nagô, Malês and Obás<br>
+It's tata who adupé<br>
+Why do I want to see dendê<br><br>
+<strong>I want to see dendê</strong><br>
+<strong>I want to see dendê</strong><br>
+<strong>At the bamba's roda, I</strong><br>
+<strong>Want to see dendê</strong><br><br>
+And for those who want to say, oh iaiá<br>
+That this language is not mine<br>
+Pay attention to the song<br>
+And you will understand me<br>
+I want to see dendê<br><br>
+<strong>I want to see dendê</strong><br>
+<strong>I want to see dendê</strong><br>
+<strong>At the bamba's roda, I</strong><br>
+<strong>Want to see dendê</strong><br><br>
+It's banda there in the kimbundu<br>
+Cangerê that imbelecô<br>
+It's oró's mo jubá<br>
+Why do I want to see dendê<br><br>
+<strong>I want to see dendê</strong><br>
+<strong>I want to see dendê</strong><br>
+<strong>At the bamba's roda, I</strong><br>
+<strong>Want to see dendê</strong><br><br>
+It's time that passes, it's time<br>
+My goodness<br>
+That these people came from there<br>
+It is necessary to understand<br>
+A little bit of their singing<br>
+I want to see dendê<br><br>
+<strong>I want to see dendê</strong><br>
+<strong>I want to see dendê</strong><br>
+<strong>At the bamba's roda, I</strong><br>
+<strong>Want to see dendê</strong><br><br>
+If you're hungry, make ageum<br>
+If you're sad, calundú<br>
+Money give me equé<br>
+Why do I want to see dendê<br><br>
+<strong>I want to see dendê</strong><br>
+<strong>I want to see dendê</strong><br>
+<strong>At the bamba's roda, I</strong><br>
+<strong>Want to see dendê</strong><br><br>
+The other day I heard<br>
+Indaka of afofô<br>
+And I went to find out<br>
+Who is the talker<br><br>
+<strong>I want to see dendê</strong><br>
+<strong>I want to see dendê</strong><br>
+<strong>At the bamba's roda, I</strong><br>
+<strong>Want to see dendê</strong><br><br>
+In all the singing<br>
+I ask to see dendê<br>
+From bantu excellent thing<br>
+It's really good to have dendê<br><br>
+<strong>I want to see dendê</strong><br>
+<strong>I want to see dendê</strong><br>
+<strong>At the bamba's roda, I</strong><br>
+<strong>Want to see dendê</strong><br><br>
+I was surprised to see<br>
+Searching in Yoruba<br>
+That the phrase meaning forever<br>
+Is the word àbádá<br><br>
+<strong>I want to see dendê</strong><br>
+<strong>I want to see dendê</strong><br>
+<strong>At the bamba's roda, I</strong><br>
+<strong>Want to see dendê</strong><br><br>
+For òrum's oxalá<br>
+I ask for my àsálù<br>
+And on earth for my òrés<br>
+I ask to see dendê<br><br>
+<strong>I want to see dendê</strong><br>
+<strong>I want to see dendê</strong><br>
+<strong>At the bamba's roda, I</strong><br>
+<strong>Want to see dendê</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

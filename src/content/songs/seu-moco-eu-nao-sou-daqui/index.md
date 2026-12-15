@@ -13,76 +13,76 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Ô moço eu não sou daqui<br>
-            Ô moço eu não sou de lá<br>
-            Seu moço eu sou capoeira<br>
-            Seu moço eu vim vadiar<br><br>
-            <strong>Ô moço eu não sou daqui<br>
-            Ô moço eu não sou de lá<br>
-            Seu moço eu sou capoeira<br>
-            Seu moço eu vim vadiar</strong><br><br>
-            Sou cabra forte do sertão<br>
-            Peguei touro bravo bom<br>
-            Não sou de areia não<br><br>
-            <strong>Ô moço eu não sou daqui<br>
-            Ô moço eu não sou de lá<br>
-            Seu moço eu sou capoeira<br>
-            Seu moço eu vim vadiar</strong><br><br>
-            Me ensina me a jogar<br>
-            Ter tempo para treinar<br>
-            Família quero criar<br><br>
-            <strong>Ô moço eu não sou daqui<br>
-            Ô moço eu não sou de lá<br>
-            Seu moço eu sou capoeira<br>
-            Seu moço eu vim vadiar</strong><br><br>
-            A vida me ensinou<br>
-            Meus pais disseram também<br>
-            Que o fraco morre sem tentar<br>
-            E o forte morre contente<br><br>
-            <strong>Ô moço eu não sou daqui<br>
-            Ô moço eu não sou de lá<br>
-            Seu moço eu sou capoeira<br>
-            Seu moço eu vim vadiar</strong>
-        </td>
-        <td>
-            Hey mister I'm not from here<br>
-            Hey mister I'm not from there<br>
-            Hey mister I am capoeira<br>
-            Hey mister I came to play<br><br>
-            <strong>Hey mister I'm not from here<br>
-            Hey mister I'm not from there<br>
-            Hey mister I am capoeira<br>
-            Hey mister I came to play</strong><br><br>
-            I'm a strong guy from the backlands<br>
-            I got a good angry bull<br>
-            I'm not made of sand<br><br>
-            <strong>Hey mister I'm not from here<br>
-            Hey mister I'm not from there<br>
-            Hey mister I am capoeira<br>
-            Hey mister I came to play</strong><br><br>
-            Teach me how to play<br>
-            Take time to train<br>
-            Family I want to raise<br><br>
-            <strong>Hey mister I'm not from here<br>
-            Hey mister I'm not from there<br>
-            Hey mister I am capoeira<br>
-            Hey mister I came to play</strong><br><br>
-            Life taught me<br>
-            My parents also told me<br>
-            That the weak die without trying<br>
-            And the strong die content<br><br>
-            <strong>Hey mister I'm not from here<br>
-            Hey mister I'm not from there<br>
-            Hey mister I am capoeira<br>
-            Hey mister I came to play</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Ô moço eu não sou daqui<br>
+Ô moço eu não sou de lá<br>
+Seu moço eu sou capoeira<br>
+Seu moço eu vim vadiar<br><br>
+<strong>Ô moço eu não sou daqui<br>
+Ô moço eu não sou de lá<br>
+Seu moço eu sou capoeira<br>
+Seu moço eu vim vadiar</strong><br><br>
+Sou cabra forte do sertão<br>
+Peguei touro bravo bom<br>
+Não sou de areia não<br><br>
+<strong>Ô moço eu não sou daqui<br>
+Ô moço eu não sou de lá<br>
+Seu moço eu sou capoeira<br>
+Seu moço eu vim vadiar</strong><br><br>
+Me ensina me a jogar<br>
+Ter tempo para treinar<br>
+Família quero criar<br><br>
+<strong>Ô moço eu não sou daqui<br>
+Ô moço eu não sou de lá<br>
+Seu moço eu sou capoeira<br>
+Seu moço eu vim vadiar</strong><br><br>
+A vida me ensinou<br>
+Meus pais disseram também<br>
+Que o fraco morre sem tentar<br>
+E o forte morre contente<br><br>
+<strong>Ô moço eu não sou daqui<br>
+Ô moço eu não sou de lá<br>
+Seu moço eu sou capoeira<br>
+Seu moço eu vim vadiar</strong>
+</td>
+<td>
+Hey mister I'm not from here<br>
+Hey mister I'm not from there<br>
+Hey mister I am capoeira<br>
+Hey mister I came to play<br><br>
+<strong>Hey mister I'm not from here<br>
+Hey mister I'm not from there<br>
+Hey mister I am capoeira<br>
+Hey mister I came to play</strong><br><br>
+I'm a strong guy from the backlands<br>
+I got a good angry bull<br>
+I'm not made of sand<br><br>
+<strong>Hey mister I'm not from here<br>
+Hey mister I'm not from there<br>
+Hey mister I am capoeira<br>
+Hey mister I came to play</strong><br><br>
+Teach me how to play<br>
+Take time to train<br>
+Family I want to raise<br><br>
+<strong>Hey mister I'm not from here<br>
+Hey mister I'm not from there<br>
+Hey mister I am capoeira<br>
+Hey mister I came to play</strong><br><br>
+Life taught me<br>
+My parents also told me<br>
+That the weak die without trying<br>
+And the strong die content<br><br>
+<strong>Hey mister I'm not from here<br>
+Hey mister I'm not from there<br>
+Hey mister I am capoeira<br>
+Hey mister I came to play</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

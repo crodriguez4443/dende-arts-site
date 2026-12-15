@@ -122,4 +122,4 @@ If this exercise feels too easy, you can add resistance to the warm up by includ
 
 Although that is the end of this general warm up routine, there are plenty of other body parts that could use a good warm up. One of those body parts is the wrist. The wrist is a joint that receives a lot of punishment in Capoeira and taking the time to warm them up is a good idea. I made a whole blog post equipped with a video on how to do this in the link below. Enjoy!
 
-https://dendearts.com/fix-wrist-pain-wrist-stretches-for-prevention-and-healing/
+https://dendearts.com/blog/fix-wrist-pain-wrist-stretches-for-prevention-and-healing/

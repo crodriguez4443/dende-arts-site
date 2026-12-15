@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Eu não posso ficar aqui<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Eu não posso ficar aqui<br>
 Lá pra senzala eu não quero ir<br>
 Hoje eu vou me libertar<br>
 Vou lá pra Capoeira<br>
@@ -77,7 +77,7 @@ Lá pra senzala eu não quero ir<br>
 Hoje eu vou me libertar<br>
 Vou lá pra Capoeira<br>
 Vou encontrar Zumbi</strong></td>
-        <td>I can't stay here<br>
+<td>I can't stay here<br>
 I don't want to go to the slave quarters<br>
 Today I will break free<br>
 I'm going over to Capoeira<br>
@@ -135,7 +135,7 @@ I don't want to go to the slave quarters<br>
 Today I will break free<br>
 I'm going over to Capoeira<br>
 I will find Zumbi</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Pretinho

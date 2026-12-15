@@ -21,7 +21,7 @@ Just like any activity, memberships are not the only cost. There are other thing
 
 ## Does more expensive mean better quality classes?
 
-[![](images/thought-catalog-Xeo_7HSwYsA-unsplash-1-1024x767.jpg)](https://dendearts.com/wp-content/uploads/2021/07/thought-catalog-Xeo_7HSwYsA-unsplash-1-scaled.jpg)
+![](images/thought-catalog-Xeo_7HSwYsA-unsplash-1-1024x767.jpg)
 
 Expensive does not mean better quality. The most important thing to look into is if the teacher's instruction is clear, the class is safe, and you enjoy what you are learning. Teaching is a skill and cost is not always associated with being a better teacher.
 
@@ -38,7 +38,7 @@ If you are someone who learns quickly by watching, then this may not be an issue
 
 ## How much does a Capoeira uniform cost?
 
-[![](images/abadas.jpg)](https://dendearts.com/wp-content/uploads/2021/07/abadas.jpg)
+![](images/abadas.jpg)
 
 - $50 - $100: Uniform pants (Abadas)
 - $60 - $100: non-uniform Capoeira pants
@@ -66,7 +66,7 @@ Capoeira is a martial art that requires minimal equipment. Training gear is not 
 
 The reason I recommend this gear is because of it has the potential to improve your Capoeira in almost every regard.
 
-[Check out our list of the best Capoeira gear, here!](https://dendearts.com/resources/)
+Check out our list of the best Capoeira gear, here!
 
 - pullup bar - Balance pulling strength against pushing strength
 - yoga block - Regression many different stretches
@@ -97,9 +97,9 @@ A roda is a gathering where people play Capoeira. **A more expensive roda of $25
 
 ### Cost of a Batizado
 
-[![](images/Screen-Shot-2021-04-27-at-9.48.08-AM-1024x640.png)](https://dendearts.com/wp-content/uploads/2021/04/Screen-Shot-2021-04-27-at-9.48.08-AM.png)
+![](images/Screen-Shot-2021-04-27-at-9.48.08-AM-1024x640.png)
 
-A batizado is a graduation ceremony, also referred to a ["troca de cordoes" where students graduate to the next cord.](https://dendearts.com/the-capoeira-belt-system-explained-by-a-capoeira-teacher/) **The cost of a batizado can vary wildly from $60 - $250. Single day events often cost under $100. Other teachers host multi-day events with many activities throughout the week and these can reach upwards of $200 for the full week.** If you are not able to attend a full week of events, the price is often scaled so you only pay for the activities you attend.
+A batizado is a graduation ceremony, also referred to a ["troca de cordoes" where students graduate to the next cord.](/blog/the-capoeira-belt-system-explained-by-a-capoeira-teacher/) **The cost of a batizado can vary wildly from $60 - $250. Single day events often cost under $100. Other teachers host multi-day events with many activities throughout the week and these can reach upwards of $200 for the full week.** If you are not able to attend a full week of events, the price is often scaled so you only pay for the activities you attend.
 
 A Batizados often have several invited teachers who are sometimes flown in from other countries and give workshops. The vast majority of funds collected go towards these expenses.
 
@@ -131,7 +131,7 @@ This alone makes paying for their time worth the money.
 
 ## How do I know if a Capoeira class is good quality?
 
-[![](images/gabriel-rodrigues-4Cc0rs9pWI8-unsplash-1-1024x683.jpg)](https://dendearts.com/wp-content/uploads/2021/07/gabriel-rodrigues-4Cc0rs9pWI8-unsplash-1.jpg)
+![](images/gabriel-rodrigues-4Cc0rs9pWI8-unsplash-1-1024x683.jpg)
 
 A good class should be safe, instructive, and fun.
 

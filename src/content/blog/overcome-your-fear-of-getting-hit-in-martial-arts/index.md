@@ -46,7 +46,7 @@ The first and most fundamental step to losing our fear is to work on the basics.
 
 **In order to speed up the learning curve, take 1 or 2 dodges and apply them as much as possible.** Be a troll and just do the same dodge and block in every scenario you can find. Yes, the way you play Capoeira is going to be weird, and the dodges won't always work the way you want, but **this is a powerful learning tool.** By laser focusing your attention onto 1 or 2 options, you start to learn the limits of what works and what doesn't really fast. Much faster than if you try to learn 20 movements at the same time.
 
-https://dendearts.com/esquivas-dodges/
+https://dendearts.com/blog/esquivas-dodges/
 
 ## Simulating sparring/games
 
@@ -96,6 +96,6 @@ Time yourself for 30 seconds playing an imaginary game at a slow, medium, and fa
 
 ### Simplify your moves as things get faster
 
-https://dendearts.com/list-of-fundamental-capoeira-movements/
+https://dendearts.com/blog/list-of-fundamental-capoeira-movements/
 
 When the game gets fast, you want to simplify your movement options. Forget about that complicated move that you can barely do. When the sparring or game gets fast, this is the time for "arroz e feijão". "Arroz e feijão" means rice and beans in Portuguese. This saying means "the basics". When things get fast and tough, remember the moves you learned during your first week in class.

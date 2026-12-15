@@ -39,7 +39,7 @@ Not everyone who trains in Brazil has a youtube highlight reel with them doing d
 
 ## Squeeze Every Minute Out of Your Training
 
-The biggest indicator of your improvement is the hours you put into your training. I wrote an article about the amount of hours you need to put in to reach the coveted 10,000 hours of practice [here](https://dendearts.com/this-is-how-long-it-takes-to-learn-capoeira/). 
+The biggest indicator of your improvement is the hours you put into your training. I wrote an article about the amount of hours you need to put in to reach the coveted 10,000 hours of practice [here](/blog/this-is-how-long-it-takes-to-learn-capoeira/). 
 
 ### **Take whatever crazy opportunity to train that you can**
 

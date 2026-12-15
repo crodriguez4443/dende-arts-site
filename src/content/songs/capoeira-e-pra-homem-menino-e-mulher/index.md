@@ -14,56 +14,56 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Eu conheci mestre Bimba<br>
-            Conheci Canjiquinha<br>
-            E tambem seu mare<br>
-            Eles me disse um dia<br>
-            Capoeira é pra homem, menino e mulher<br>
-            <strong>ê ê ê</strong><br>
-            <strong>Pra menino e mulher</strong><br><br>
-            <strong>ê ê ê</strong><br>
-            <strong>Pra menino e mulher</strong><br><br>
-            <strong>ê ê ê</strong><br><br>
-            Eu conheci seu Traira<br>
-            Conheci Canjiquinha<br>
-            e tambem valdemar<br>
-            Eles me disse um dia<br>
-            Capoeira é pra homem, menino e mulher<br>
-            <strong>ê ê ê</strong><br>
-            <strong>Pra menino e mulher</strong><br><br>
-            <strong>ê ê ê</strong><br>
-            <strong>Pra menino e mulher</strong><br><br>
-            <strong>ê ê ê</strong>
-        </td>
-        <td>
-            I met master Bimba<br>
-            I met Canjiquinha<br>
-            And also your sea<br>
-            They told me one day<br>
-            Capoeira is for men, boys, and women<br>
-            <strong>ê ê ê</strong><br>
-            <strong>For boys and women</strong><br><br>
-            <strong>ê ê ê</strong><br>
-            <strong>For boys and women</strong><br><br>
-            <strong>ê ê ê</strong><br><br>
-            I met your Traira<br>
-            I met Canjiquinha<br>
-            and also valdemar<br>
-            They told me one day<br>
-            Capoeira is for men, boys, and women<br>
-            <strong>ê ê ê</strong><br>
-            <strong>For boys and women</strong><br><br>
-            <strong>ê ê ê</strong><br>
-            <strong>For boys and women</strong><br><br>
-            <strong>ê ê ê</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Eu conheci mestre Bimba<br>
+Conheci Canjiquinha<br>
+E tambem seu mare<br>
+Eles me disse um dia<br>
+Capoeira é pra homem, menino e mulher<br>
+<strong>ê ê ê</strong><br>
+<strong>Pra menino e mulher</strong><br><br>
+<strong>ê ê ê</strong><br>
+<strong>Pra menino e mulher</strong><br><br>
+<strong>ê ê ê</strong><br><br>
+Eu conheci seu Traira<br>
+Conheci Canjiquinha<br>
+e tambem valdemar<br>
+Eles me disse um dia<br>
+Capoeira é pra homem, menino e mulher<br>
+<strong>ê ê ê</strong><br>
+<strong>Pra menino e mulher</strong><br><br>
+<strong>ê ê ê</strong><br>
+<strong>Pra menino e mulher</strong><br><br>
+<strong>ê ê ê</strong>
+</td>
+<td>
+I met master Bimba<br>
+I met Canjiquinha<br>
+And also your sea<br>
+They told me one day<br>
+Capoeira is for men, boys, and women<br>
+<strong>ê ê ê</strong><br>
+<strong>For boys and women</strong><br><br>
+<strong>ê ê ê</strong><br>
+<strong>For boys and women</strong><br><br>
+<strong>ê ê ê</strong><br><br>
+I met your Traira<br>
+I met Canjiquinha<br>
+and also valdemar<br>
+They told me one day<br>
+Capoeira is for men, boys, and women<br>
+<strong>ê ê ê</strong><br>
+<strong>For boys and women</strong><br><br>
+<strong>ê ê ê</strong><br>
+<strong>For boys and women</strong><br><br>
+<strong>ê ê ê</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

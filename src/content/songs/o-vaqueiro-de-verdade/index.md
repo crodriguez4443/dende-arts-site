@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>O vaqueiro de verdade<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>O vaqueiro de verdade<br>
 Não teme a morte e a fome<br>
 Não foge de emboscada<br>
 E não treme diante de homem<br><br>
@@ -38,7 +38,7 @@ Pega o jaleco de couro<br><br>
 Na porteira do curral<br><br>
 <strong>Ponha lá vaqueiro</strong>
 </td>
-        <td>The real cowboy<br>
+<td>The real cowboy<br>
 Does not fear death and hunger<br>
 Doesn't run away from ambushes<br>
 And doesn't tremble before man<br><br>
@@ -55,7 +55,7 @@ Oh on the corral gate<br><br>
 Oh put the leather coat<br>
 On the corral gate<br><br>
 <strong>Put it there cowboy</strong></td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

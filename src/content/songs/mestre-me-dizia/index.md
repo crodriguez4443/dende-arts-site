@@ -34,12 +34,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Meu Mestre dizia, menino presta atenção<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Meu Mestre dizia, menino presta atenção<br>
 Meu Mestre dizia, menino presta atenção<br>
 Se você e bom capoeira, tem que cantar de coração<br>
 Se voce tá, no atabaque ou berimbau<br>
@@ -56,7 +56,7 @@ Agua de beber<br><br>
 e aruandé<br><br>
 <b>éé Aruandé Camar</b>
 </td>
-        <td>My Master said, boy pay attention<br>
+<td>My Master said, boy pay attention<br>
 My Master said, boy pay attention<br>
 If you are good at capoeira, you have to sing from the heart<br>
 If you are[playing], on the atabaque or berimbau<br>
@@ -73,7 +73,7 @@ Hey, water to drink comrade.<br><br>
 and aruandé<br><br>
 Hey, Aruandé Camara
 </td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Mestre Muito Tempo

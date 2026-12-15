@@ -15,7 +15,7 @@ For someone starting a martial art, it might not be clear how much practice is r
 
 ## Start slow and ramp up as you go
 
-[![](images/felipe-simo-4Ls_AHROkAA-unsplash-1-1024x576.jpg)](https://dendearts.com/wp-content/uploads/2021/07/felipe-simo-4Ls_AHROkAA-unsplash-1.jpg)
+![](images/felipe-simo-4Ls_AHROkAA-unsplash-1-1024x576.jpg)
 
 **One of the biggest misconceptions is that you need to train 6 hours a day every single day.** This is NOT true for beginners! Everyone who starts training martial arts should start slow. Start with two to three classes per week spread out across the week. Over the course of a few weeks or months, you can increase that amount to 4 or even 6 times a week.
 

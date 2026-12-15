@@ -1,16 +1,25 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Rings from '../components/Rings.astro';
 ---
 <Layout
   title="Oops! Not Found"
   description="Page not found. Head back to Dendê Arts for Capoeira training resources, premium abadas, joggers, bulk uniforms, and the Capoeira songbook."
   noindex={true}
 >
-  <section>
-    <div class="container-404">
-      <h1 class="title-404">404</h1>
-      <p>TWAANK!!! Looks like you broke the arame</p>
-      <a href="/" class="btn btn-very-dark">Back to Home Page</a>
-    </div>
-  </section>
+  <div class="hm-page" data-theme="light">
+    <section class="pg-hero-sm" data-parallax style="min-height:60vh;display:grid;align-items:center">
+      <Rings class="hm-rings" />
+      <div class="hm-wrap">
+        <p class="hm-eyebrow hm-rise" style="--d:0">404 · Page not found</p>
+        <h1 class="hm-hero__title hm-rise" style="--d:1">TWAANK! Looks like you broke the arame.</h1>
+        <p class="hm-hero__sub hm-rise" style="--d:2">The page you’re looking for moved or doesn’t exist. Try one of these instead.</p>
+        <div class="hm-cta hm-rise" style="--d:3">
+          <a class="dd-btn dd-btn--accent dd-btn--lg hm-mag" href="/"><span class="dd-btn__label">Back to home</span></a>
+          <a class="dd-btn dd-btn--ghost dd-btn--lg hm-mag" href="/blog/"><span class="dd-btn__label">Read the blog</span></a>
+          <a class="dd-btn dd-btn--ghost dd-btn--lg hm-mag" href="/songbook/"><span class="dd-btn__label">Open the songbook</span></a>
+        </div>
+      </div>
+    </section>
+  </div>
 </Layout>

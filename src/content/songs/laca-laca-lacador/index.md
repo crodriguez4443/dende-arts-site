@@ -16,12 +16,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>E o boi fugiu da fazenda do senhor<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>E o boi fugiu da fazenda do senhor<br>
 E o boi fugiu da fazenda do senhor<br>
 Vaqueiro tava dormindo quando o mandado chegou<br>
 Vaqueiro velho mas ainda é laçador<br>
@@ -43,7 +43,7 @@ E o boi fugiu da fazenda do senhor<br>
 <br>
 Vaqueiro velho mas ainda é laçador<br>
 <strong>Pega, pega, larga, larga, laça, laça, laçador</strong></td>
-        <td>And the bull escaped from the lord's farm<br>
+<td>And the bull escaped from the lord's farm<br>
 And the bull escaped from the lord's farm<br>
 Cowboy was sleeping when the warrant arrived<br>
 Old cowboy but still a lassoer<br>
@@ -65,7 +65,7 @@ And the bull escaped from the lord's farm<br>
 <br>
 Old cowboy but he is still a lassoer<br>
 <strong>Catch, catch, release, release, lasso, lasso, lassoer</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

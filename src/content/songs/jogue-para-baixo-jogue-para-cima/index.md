@@ -13,30 +13,30 @@ excerpt: "Eu quero ver você jogar Eu quero ver você jogar"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Eu quero ver você jogar<br>
-            Eu quero ver você jogar<br>
-            Capoeira da Angola<br>
-            Capoeira de Angola e Regional, Idalina<br><br>
-            <strong>Jogue Para Baixo, Jogue Para Cima</strong><br><br>
-            Capoeira de Angola, Idalina<br><br>
-            <strong>Jogue Para Baixo, Jogue Para Cima</strong>
-        </td>
-        <td>
-            I want to see you play<br>
-            I want to see you play<br>
-            Capoeira from Angola<br>
-            Capoeira de Angola and Regional, Idalina<br><br>
-            <strong>Play low, play high</strong><br><br>
-            Capoeira de Angola, Idalina<br><br>
-            <strong>Play low, play high</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Eu quero ver você jogar<br>
+Eu quero ver você jogar<br>
+Capoeira da Angola<br>
+Capoeira de Angola e Regional, Idalina<br><br>
+<strong>Jogue Para Baixo, Jogue Para Cima</strong><br><br>
+Capoeira de Angola, Idalina<br><br>
+<strong>Jogue Para Baixo, Jogue Para Cima</strong>
+</td>
+<td>
+I want to see you play<br>
+I want to see you play<br>
+Capoeira from Angola<br>
+Capoeira de Angola and Regional, Idalina<br><br>
+<strong>Play low, play high</strong><br><br>
+Capoeira de Angola, Idalina<br><br>
+<strong>Play low, play high</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

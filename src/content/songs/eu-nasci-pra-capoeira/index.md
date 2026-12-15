@@ -16,24 +16,24 @@ socialImage:
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Eu nasci pra capoeira<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Eu nasci pra capoeira<br>
 Capoeirista eu hei de ser<br>
 Só deixarei a capoeira<br>
 Quando eu morrer, camará...<br><br>
 <strong>Iê viva meu mestre</strong><br>
 <strong>Iê viva meu mestre camará</strong></td>
-        <td>I was born for capoeira<br>
+<td>I was born for capoeira<br>
 Capoeirista I have to be<br>
 I will only leave capoeira<br>
 When I die, comrade…<br><br>
 <strong>long live my master</strong><br>
 <strong>Iê viva my master camará</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
     Author: Unknown

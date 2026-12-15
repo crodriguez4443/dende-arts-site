@@ -16,12 +16,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Sinhá me tira da senzala, sinhá<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Sinhá me tira da senzala, sinhá<br>
 Me leva pra Angola por favor<br>
 Que eu preciso rever o meu amor<br><br>
 
@@ -54,7 +54,7 @@ Voltar para Iaiá<br><br>
 <strong>Sinhá me tira da senzala, sinhá<br>
 Me leva pra Angola por favor<br>
 Que eu preciso rever o meu amor</strong></td>
-        <td>Sinhá take me out of the slave quarters, sinhá<br>
+<td>Sinhá take me out of the slave quarters, sinhá<br>
 Take me to Angola please<br>
 'Cause I need to see my love<br><br>
 
@@ -87,7 +87,7 @@ Return to iaiá<br><br>
 <strong>Sinhá take me out of the slave quarters, sinhá<br>
 Take me to Angola please<br>
 'Cause I need to see my love</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

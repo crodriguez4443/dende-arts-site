@@ -9,34 +9,34 @@ layout: "blog-post-layout.njk"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Não bata na criança<br>
-            Que a criança cresce<br>
-            Quem bate não se lembra<br>
-            Quem apanha não esquece<br>
-            <br>
-            <strong>Não bata na criança<br>
-            Que a criança cresce<br>
-            Quem bate não se lembra<br>
-            Quem apanha não esquece</strong>
-        </td>
-        <td>
-            Don't hit the child<br>
-            'Cause the child will grow<br>
-            Those who beat don't remember<br>
-            Those who get beaten don't forget<br>
-            <br>
-            Don't hit the child<br>
-            'Cause the child will grow<br>
-            Those who beat don't remember<br>
-            Those who get beaten don't forget
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Não bata na criança<br>
+Que a criança cresce<br>
+Quem bate não se lembra<br>
+Quem apanha não esquece<br>
+<br>
+<strong>Não bata na criança<br>
+Que a criança cresce<br>
+Quem bate não se lembra<br>
+Quem apanha não esquece</strong>
+</td>
+<td>
+Don't hit the child<br>
+'Cause the child will grow<br>
+Those who beat don't remember<br>
+Those who get beaten don't forget<br>
+<br>
+Don't hit the child<br>
+'Cause the child will grow<br>
+Those who beat don't remember<br>
+Those who get beaten don't forget
+</td>
+</tr>
 </table>
 
 <figcaption>

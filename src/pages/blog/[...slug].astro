@@ -216,7 +216,9 @@ const breadcrumbSchema = {
   .blog-cover-image { width: 100%; height: auto; display: block; aspect-ratio: 860 / 480; object-fit: cover; }
 
   /* ─── Contenido ─── */
-  :global(.blog-post-content) { max-width: 760px; font: 400 18px/1.75 var(--font-sans); color: var(--text-body); }
+  :global(.blog-post-content) { max-width: 760px; font: 400 18px/1.75 var(--font-sans); color: var(--text-body); overflow-wrap: anywhere; }
+  :global(.blog-post-content pre) { overflow-x: auto; max-width: 100%; }
+  @media (max-width: 640px) { :global(.blog-post-content table) { display: block; overflow-x: auto; } }
   :global(.blog-post-content h2) { font: 800 clamp(26px, 2.6vw, 34px)/1.15 var(--font-sans); letter-spacing: -0.015em; color: var(--text-strong); margin: 56px 0 16px; scroll-margin-top: 110px; }
   :global(.blog-post-content h3) { font: 700 22px/1.3 var(--font-sans); color: var(--text-strong); margin: 36px 0 12px; scroll-margin-top: 110px; }
   :global(.blog-post-content h4) { font: 700 18px/1.4 var(--font-sans); color: var(--text-strong); margin: 28px 0 8px; }

@@ -34,12 +34,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Seus olhos parecem dois rios rolando pro mar<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Seus olhos parecem dois rios rolando pro mar<br>
 Quando você chora, quando você chora<br>
 E eu como bom capoeira não posso negar<br>
 Que o meu berimbau também já me fez chorar<br>
@@ -88,7 +88,7 @@ Seus olhos parecem dois rios rolando pro mar<br>
 Quando você chora, quando você chora<br>
 E eu como bom capoeira não posso negar<br>
 Que o meu berimbau também já me fez chorar</td>
-        <td>Your eyes look like two rivers rolling into the sea<br>
+<td>Your eyes look like two rivers rolling into the sea<br>
 When you cry, when you cry<br>
 And I like a good capoeira can't deny<br>
 That my berimbau has also made me cry<br>
@@ -137,7 +137,7 @@ Your eyes look like two rivers rolling into the sea<br>
 When you cry, when you cry<br>
 And I like a good capoeira can't deny<br>
 That my berimbau has also made me cry</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

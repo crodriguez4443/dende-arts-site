@@ -33,12 +33,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Olha, pega, derruba<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Olha, pega, derruba<br>
 Levanta ligeiro<br>
 Só entra na roda<br>
 Quem é mandingueiro<br>
@@ -81,7 +81,7 @@ Capoeira de valor<br>
 Eu vou jogar capoeira<br>
 Que o meu mestre me ensinou</b>
 </td>
-        <td>Look, take it, knock them down<br>
+<td>Look, take it, knock them down<br>
 Get up quickly<br>
 You only get in this roda<br>
 If you are a mandingueiro<br>
@@ -123,7 +123,7 @@ Who goes there is me<br>
 Capoeira of value<br>
 I'm going to play capoeira<br>
 That my master taught me</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Sereno cai<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Sereno cai<br>
 Eu ralo tanto no cumbuco do balaio<br><br>
 <strong>Sereno cai<br>
 Eu ralo tanto no cumbuco do balaio</strong><br><br>
@@ -36,7 +36,7 @@ Aê, aê, aê, aô<br><br>
 <strong>Aê, aê, aê<br>
 Aê, aê, aê, aô</strong>
 </td>
-        <td>Dew falls<br>
+<td>Dew falls<br>
 I work so much in the cumbuco of the hamper<br><br>
 <strong>Dew falls<br>
 I work so much in the cumbuco of the hamper</strong><br><br>
@@ -53,7 +53,7 @@ Aê, aê, aê, aô<br><br>
 <strong>Aê, aê, aê<br>
 Aê, aê, aê, aô</strong>
 </td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

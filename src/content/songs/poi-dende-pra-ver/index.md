@@ -16,14 +16,14 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Poi dendê, poi dendê<br>Poi dendê pra ver<br><br><strong>Poi dendê, poi dendê<br>Poi dendê pra ver</strong><br><br>Poi dendê no Berimbau<br><br><strong>Poi dendê pra ver</strong><br><br>Pra roda fica legal<br><br><strong>Poi dendê pra ver</strong><br><br>O Axé ser ancestral<br><br><strong>Poi dendê pra ver</strong><br><br>Pra ficar na moral<br><br><strong>Poi dendê pra ver</strong></td>
-        <td>Put dendê (palm oil), Put dendê,<br>Put dendê to see<br><br><strong>Put dendê (palm oil), Put dendê,<br>Put dendê to see</strong><br><br>Put dendê on the Berimbau<br><br><strong>Put dendê to see</strong><br><br>So the roda gets good<br><br><strong>Put dendê to see</strong><br><br>For the Axé (energy) being ancestral<br><br><strong>Put dendê to see</strong><br><br>To stay chill/without worries<br><br><strong>Put dendê to see</strong></td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Poi dendê, poi dendê<br>Poi dendê pra ver<br><br><strong>Poi dendê, poi dendê<br>Poi dendê pra ver</strong><br><br>Poi dendê no Berimbau<br><br><strong>Poi dendê pra ver</strong><br><br>Pra roda fica legal<br><br><strong>Poi dendê pra ver</strong><br><br>O Axé ser ancestral<br><br><strong>Poi dendê pra ver</strong><br><br>Pra ficar na moral<br><br><strong>Poi dendê pra ver</strong></td>
+<td>Put dendê (palm oil), Put dendê,<br>Put dendê to see<br><br><strong>Put dendê (palm oil), Put dendê,<br>Put dendê to see</strong><br><br>Put dendê on the Berimbau<br><br><strong>Put dendê to see</strong><br><br>So the roda gets good<br><br><strong>Put dendê to see</strong><br><br>For the Axé (energy) being ancestral<br><br><strong>Put dendê to see</strong><br><br>To stay chill/without worries<br><br><strong>Put dendê to see</strong></td>
+</tr>
 </table>
 
 <figcaption>

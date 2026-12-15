@@ -32,12 +32,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Iê!!!<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Iê!!!<br>
 Abre os olhos siri de mangue<br>
 Abre os olhos siri de mangue, ai meu bem,<br>
 Todo tempo não e um<br>
@@ -49,7 +49,7 @@ Não tem mestre nem discipulo<br>
 Hoje não escapa um, camará...<br><br>
 ie via meu mestre<br>
 Iê viva meu mestre camará</td>
-        <td>Iê!!!<br>
+<td>Iê!!!<br>
 Open your eyes mangrove crab<br>
 Open your eyes mangrove crab, oh my dear,<br>
 all the time is not a<br>
@@ -61,7 +61,7 @@ There is no mestre without disciples<br>
 Today, none escape, my friend<br><br>
 long live my mestre<br>
 long live my mestre my friend</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

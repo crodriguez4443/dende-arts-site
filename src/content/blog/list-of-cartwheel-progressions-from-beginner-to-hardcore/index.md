@@ -153,7 +153,7 @@ Difficulty: ⭐⭐⭐⭐
 
 This cartwheel breaks all the rules of what a cartwheel should look like. In summary, we're inverting a cartwheel without displacing. The cartwheel should start and end in about the same location. Some people do this cartwheel intentionally moving laterally, but this is pretty lame. At the highest level, your cartwheel should not move laterally at all. This depends greatly on your shoulder mobility, proprioception, and extend your body as seen in the previous section.
 
-[Au de Coluna Guide](https://dendearts.com/au-de-coluna-and-trancado-guide/)
+Au de Coluna Guide
 
 ### **Au Trançado**
 
@@ -165,7 +165,7 @@ You can think of this as the big brother to Au de Coluna. The principle is the s
 
 You can think of this as the big brother to Au de Coluna. The principle is the same. Move, break all the rules of a normal cartwheel, and do so without displacing. The main difference between this movement and Au de Coluna is that the take-off is different. Other than that, the moves are very similar. Make sure you can do Au de Coluna before attempting this move!
 
-[Au Trançado Guide](https://dendearts.com/au-de-coluna-and-trancado-guide/)
+Au Trançado Guide
 
 ### **Helicopter (Helicóptero)**
 

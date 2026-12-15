@@ -26,12 +26,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Olha o negro<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Olha o negro<br>
 Olha o negro<br>
 Olha o negro<br>
 Meu senhor<br>
@@ -100,7 +100,7 @@ Olha o negro<br>
 Olha o negro<br>
 Olha o negro<br>
 Meu senhor</td>
-        <td>Look the black man<br>
+<td>Look the black man<br>
 Look the black man<br>
 Look the black man<br>
 My lord<br>
@@ -169,7 +169,7 @@ Look the black man<br>
 Look the black man<br>
 Look the black man<br>
 My lord</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

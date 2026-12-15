@@ -109,7 +109,7 @@ If you want to get started with Capoeira then good for you! Just like any challe
 
 ### Train at home
 
-Train at home! Many people don’t know where to start with this. If you’re not sure where to get started, check out the movement section of my [blog](https://dendearts.com/blog/movement-guides/) and check out my [youtube channel](https://www.youtube.com/channel/UCxiwDy2xQUf_B5KkONrrzGg) for training inspiration. 
+Train at home! Many people don’t know where to start with this. If you’re not sure where to get started, check out the movement section of my [blog](/blog/) and check out my [youtube channel](https://www.youtube.com/channel/UCxiwDy2xQUf_B5KkONrrzGg) for training inspiration. 
 
 ### Write things down
 

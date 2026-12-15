@@ -1,9 +1,9 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import lunr from 'lunr';
 
 function getSlug(id: string) { return id.split('/')[0]; }
 
+// Lo usa /search/ (src/pages/search.astro) para buscar en el navegador.
 export const GET: APIRoute = async () => {
   // Fetch blog posts (non-songbook)
   const blogPosts = await getCollection('blog', ({ data }) =>
@@ -25,14 +25,6 @@ export const GET: APIRoute = async () => {
     coverImage: null as string | null,
   }));
 
-  const regularIndex = lunr(function () {
-    this.ref('id');
-    this.field('title', { boost: 10 });
-    this.field('excerpt');
-    this.field('categories');
-    regularPostDocs.forEach(doc => this.add(doc));
-  });
-
   // Build songs index
   const songDocs = songs.map((song, idx) => ({
     id: idx,
@@ -42,21 +34,11 @@ export const GET: APIRoute = async () => {
     url: `/songbook/${getSlug(song.id)}/`,
   }));
 
-  const songsIndex = lunr(function () {
-    this.ref('id');
-    this.field('title', { boost: 10 });
-    this.field('excerpt');
-    this.field('tags', { boost: 5 });
-    songDocs.forEach(doc => this.add(doc));
-  });
-
   const payload = {
     regular: {
-      index: regularIndex.toJSON(),
       posts: regularPostDocs,
     },
     songs: {
-      index: songsIndex.toJSON(),
       posts: songDocs,
     },
   };

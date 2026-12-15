@@ -107,7 +107,7 @@ Capoeira in Pop Culture:
 
 Remember Muay Thai? Well there is a pretty awesome fight between Tony Jaa and a Capoeirista in the movie [“The Protector”](https://www.youtube.com/watch?v=yM-OtCq2fQE). Other pop culture references are Tekken and very bad 90’s movies like [Only the Strong](https://www.youtube.com/watch?v=sXUeljR7aNU). Capoeira is probably the most underground of all these martial arts, but the high kicks,flow, balance, coordination has attracted many people in [MMA](https://youtu.be/1PTNnaEu8xo?t=31), [breakdancing](https://www.youtube.com/watch?v=gt90ANo8J8U), and other moving arts.
 
-If you’re interested in the history of Capoeira, last week I wrote a brief history of Capoeira, which you can find [here](https://dendearts.com/a-brief-history-of-capoeira/)! Have fun learning more about this beautiful art, which in my personal opinion is damn cool.
+If you’re interested in the history of Capoeira, last week I wrote a brief history of Capoeira, which you can find [here](/blog/a-brief-history-of-capoeira/)! Have fun learning more about this beautiful art, which in my personal opinion is damn cool.
 
 #mc\_embed\_signup{background:#fff; clear:left; font:14px Helvetica,Arial,sans-serif; } /\* Add your own MailChimp form style overrides in your site stylesheet or in this style block. We recommend moving this block and the preceding CSS link to the HEAD of your HTML file. \*/
 

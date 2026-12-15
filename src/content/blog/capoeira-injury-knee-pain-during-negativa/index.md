@@ -33,7 +33,7 @@ Training a joint is just like training a muscle. You can break down the tissue a
 
 Nobody knows your body as well as you do. **If you feel any instability or a feeling of insecurity in a position like negativa, then it might be worth it to get a knee sleeve.** These soft braces are used as a preventative measure against injury. They work by providing compression and a degree of support to the knee. Please don’t think that just because you have a knee brace that you’re invincible. However a knee sleeve will allow you to push you knee a little further and train in positions that you would not be able to otherwise. The advantage of this is that you can slowly train your body to take loads that it would not be able to do without the sleeve. The goal of a sleeve is of course to transition out of it - something that few people do. If you’re one of those people who has been using a sleeve for a year or more, then it is likely that you need to strengthen the knee so you no longer need the sleeve. **At the end of this article I give some exercises that physical therapists provide that will help bullet-proof your knee!** 
 
-If you are looking to buy a brace I did a review of a few braces and the ones I am most fond of. You can find my knee sleeve of choice [here](https://dendearts.com/resources/training-rehab-equipment/).
+If you are looking to buy a brace I did a review of a few braces and the ones I am most fond of. You can find my knee sleeve of choice here.
 
 ## How to modify your Capoeira to avoid further injury
 

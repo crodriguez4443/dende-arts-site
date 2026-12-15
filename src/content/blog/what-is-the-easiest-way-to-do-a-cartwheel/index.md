@@ -125,4 +125,4 @@ These cartwheel variations require a lot of control, coordination, and condition
 
 If you're curious about other cartwheel variations, here is another article that goes through many cartwheel variations. Many you probably didn't even know existed.
 
-https://dendearts.com/list-of-cartwheel-progressions-from-beginner-to-hardcore/
+https://dendearts.com/blog/list-of-cartwheel-progressions-from-beginner-to-hardcore/

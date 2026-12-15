@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Menina solta os cabelos<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Menina solta os cabelos<br>
 Por baixo do limoeiro<br>
 Se o limoeiro morrer, ô ô<br>
 Eu pago com meu dinheiro, ô ô<br>
@@ -59,7 +59,7 @@ No aconchego do meu lar<br>
 <br>
 <strong>Maranhão Maranhão, ô ô<br>
 Que saudades do meu Maranhão, ô ô</strong></td>
-        <td>Girl loose her hair<br>
+<td>Girl loose her hair<br>
 Under the lemon tree<br>
 If the lemon tree dies, ô ô<br>
 I pay with my money, hello<br>
@@ -99,7 +99,7 @@ In the warmth of my home<br>
 <br>
 <strong>Maranhão Maranhão, ô ô<br>
 I miss my Maranhão, ô ô</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

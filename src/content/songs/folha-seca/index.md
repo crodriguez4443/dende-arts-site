@@ -37,24 +37,24 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Mas eu pisei na folha seca<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Mas eu pisei na folha seca<br>
 Eu ouvi fazer xuê, xuâ<br>
 Xuê, xuê, xuê, xuá<br><br>
 <b>Eu ouvi fazer xuê, xuá</b><br><br>
 Xuê, xuê, xuê, xuá<br><br>
 <b>Eu ouvi fazer xuê, xuá</b></td>
-        <td>I stepped on the dry leaf<br>
+<td>I stepped on the dry leaf<br>
 I heard it go xuê, xuá<br>
 Xuê, xuê, xuê, xuá<br><br>
 I heard it go xuê, xuá<br><br>
 Xuê, xuê, xuê, xuá<br><br>
 I heard it go xuê, xuá</td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

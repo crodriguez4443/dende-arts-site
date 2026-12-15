@@ -33,12 +33,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Sou mandingueiro não carrego patuá<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Sou mandingueiro não carrego patuá<br>
 Sou Capoeira ninguem vai me segurar<br>
 Sou Brasileiro, com a mão bato no peito<br>
 Sou Capoeira Brasil, a ilhe devo respeito<br><br>
@@ -67,7 +67,7 @@ Sou mandingueiro não carrego patuá<br>
 Sou Capoeira ninguem vai me segurar<br>
 Sou Brasileiro, com a mão bato no peito<br>
 Sou Capoeira Brasil, a ilhe devo respeito</td>
-        <td>I'm mandingueiro I don't carry patuá<br>
+<td>I'm mandingueiro I don't carry patuá<br>
 I'm Capoeira no one will hold me [back]<br>
 I'm Brazilian, I hit my chest with my hand<br>
 I'm Capoeira Brasil, I owe you respect<br><br>
@@ -96,7 +96,7 @@ I'm mandingueiro I don't carry patuá<br>
 I'm Capoeira no one will hold me [back]<br>
 I'm Brazilian, I hit my chest with my hand<br>
 I'm Capoeira Brasil, I owe you respect</td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

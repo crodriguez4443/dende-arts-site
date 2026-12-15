@@ -115,4 +115,4 @@ Here’s one last pro tip. Be humble. If you can’t do a movement, then do a re
 
 If you're still interested in Capoeira, come try out a class, or feel free to browse our many articles. Good luck on your journey!
 
-[www.Dendearts.com/classes](http://www.dendearts.com/classes)
+www.Dendearts.com/classes

@@ -44,7 +44,7 @@ type: "blog-article"
 
 ## Dear those with doubts...
 
-This post is coming off the heels of [Red Bull Paranauê](https://dendearts.com/summary-red-bull-paranaue-2018/), a Capoeira competition held in Salvador, Bahia, a place many people feel is the holy grounds of Capoeira. Check the link to see a summary of the event.
+This post is coming off the heels of [Red Bull Paranauê](/blog/summary-red-bull-paranaue-2018/), a Capoeira competition held in Salvador, Bahia, a place many people feel is the holy grounds of Capoeira. Check the link to see a summary of the event.
 
 If you’re like most people, when you see Capoeira, you think, “Oh crap that was pretty insane…”. But like many people, the thought of actually doing Capoeira starts up a whole host of doubts and questions. Can I do this? Am I in good enough shape?
 

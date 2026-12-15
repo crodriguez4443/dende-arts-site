@@ -14,24 +14,24 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            No mercado Modelo, Tem acarajé<br>
-            <strong>No mercado Modelo, Tem acarajé</strong><br><br>
-            Ô io io Modelo, -Io io io Modelo<br>
-            <strong>Ô io io Modelo, -Io io io Modelo</strong>
-        </td>
-        <td>
-            [At the] Mercado Modelo [they] have acarajé<br>
-            <strong>[At the] Mercado Modelo [they] have acarajé</strong><br><br>
-            Ô io io Modelo, Io io io Modelo<br>
-            <strong>Ô io io Modelo, Io io io Modelo</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+No mercado Modelo, Tem acarajé<br>
+<strong>No mercado Modelo, Tem acarajé</strong><br><br>
+Ô io io Modelo, -Io io io Modelo<br>
+<strong>Ô io io Modelo, -Io io io Modelo</strong>
+</td>
+<td>
+[At the] Mercado Modelo [they] have acarajé<br>
+<strong>[At the] Mercado Modelo [they] have acarajé</strong><br><br>
+Ô io io Modelo, Io io io Modelo<br>
+<strong>Ô io io Modelo, Io io io Modelo</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

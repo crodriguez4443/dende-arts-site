@@ -45,7 +45,7 @@ Bernstein observed that these blacksmiths, renowned for their expertise, display
 
 <figure>
 
-[![](images/berstein-blacksmith-300x202.jpeg)](https://dendearts.com/wp-content/uploads/2023/12/berstein-blacksmith.jpeg)
+![](images/berstein-blacksmith-300x202.jpeg)
 
 <figcaption>
 

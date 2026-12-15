@@ -34,14 +34,14 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Vai você, vai você<br><br><strong>Dona Maria como vai você<br></strong><br>Joga bonito que eu quero aprender<br><br><strong>Dona Maria como vai você<br></strong><br>Vai você, como vai você<br><br><strong>Dona Maria como vai você<br></strong><br>Joga bonito que eu quero ver<br><br><strong>Dona Maria como vai você</strong></td>
-        <td>[how] are you, [how] are you<br><br>Miss Maria how are you?<br><br>Play nice I want to learn<br><br>Miss Maria how are you?<br><br>you go, how are you<br><br>Miss Maria how are you?<br><br>Play nice I want to see<br><br>Miss Maria how are you?</td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Vai você, vai você<br><br><strong>Dona Maria como vai você<br></strong><br>Joga bonito que eu quero aprender<br><br><strong>Dona Maria como vai você<br></strong><br>Vai você, como vai você<br><br><strong>Dona Maria como vai você<br></strong><br>Joga bonito que eu quero ver<br><br><strong>Dona Maria como vai você</strong></td>
+<td>[how] are you, [how] are you<br><br>Miss Maria how are you?<br><br>Play nice I want to learn<br><br>Miss Maria how are you?<br><br>you go, how are you<br><br>Miss Maria how are you?<br><br>Play nice I want to see<br><br>Miss Maria how are you?</td>
+</tr>
 </table>
 
 <figcaption>

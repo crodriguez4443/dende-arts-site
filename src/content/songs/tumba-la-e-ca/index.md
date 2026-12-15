@@ -34,12 +34,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Eu vi a luta, eu tava la<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Eu vi a luta, eu tava la<br>
 Eu vi a luta, eu tava la<br>
 Dois guerreiros se pegando dentro do canavial<br><br>
 <strong>Eu vi a luta, eu tava la<br>
@@ -57,7 +57,7 @@ E não me deixe só<br><br>
 <strong>Tumba la é ca<br></strong><br>
 Tumba e caboclo<br><br>
 <strong>Tumba la é ca</strong></td>
-        <td>I saw the fight, I was there<br>
+<td>I saw the fight, I was there<br>
 I saw the fight, I was there<br>
 Two warriors making out inside the cane field<br><br>
 I saw the fight, I was there<br>
@@ -75,7 +75,7 @@ And don't leave me alone<br><br>
 Tumba there is here<br><br>
 Tumba and caboclo<br><br>
 Tumba there is here</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

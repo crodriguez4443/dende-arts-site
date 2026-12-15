@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Bimba foi desafiado<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Bimba foi desafiado<br>
 Por um negro esquisito<br>
 De andar malandriado<br>
 Cujo nome é Benedito<br><br>
@@ -47,7 +47,7 @@ Camará<br><br>
 <strong>Iê, viva Seu Bimba</strong><br><br>
 <strong>Iê, é mandingueiro</strong><br>
 <strong>Iê, é mandingueiro</strong></td>
-        <td>Bimba was challenged<br>
+<td>Bimba was challenged<br>
 By a strange black man<br>
 That walked like a rascal<br>
 Whose name is Benedito<br><br>
@@ -74,7 +74,7 @@ Comrade<br><br>
 <strong>Iê, long live Seu Bimba</strong><br><br>
 <strong>Iê, he's a mandingueiro</strong><br>
 <strong>Iê, he's a mandingueiro</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

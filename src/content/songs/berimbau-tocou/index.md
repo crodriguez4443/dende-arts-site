@@ -17,12 +17,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Berimbau tocou<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Berimbau tocou<br>
 Chamando capoeira pra jogar<br>
 Dizendo que aquele que era bamba<br>
 Hoje já năo tem mais vez<br>
@@ -39,7 +39,7 @@ Na cadência do jogo năo quer mais parar<br>
 Compreendendo a magia<br>
 Que há numa roda lelelê<br>
 Ele só quer vadiar</td>
-        <td>Berimbau played<br>
+<td>Berimbau played<br>
 Calling capoeira to play<br>
 Saying that he who was bamba<br>
 Today there are no more turns<br>
@@ -56,7 +56,7 @@ In the cadence of the game you don't want to stop<br>
 Understanding the magic<br>
 That is in a roda lelelê<br>
 One just wants to hang around</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

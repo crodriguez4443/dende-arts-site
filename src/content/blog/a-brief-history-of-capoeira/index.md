@@ -70,7 +70,7 @@ Mestre Bimba made a lot of innovations to Capoeira and it would be worth writing
 
 Today Capoeira is practiced for many reasons. Fitness, self defense, artistic expression, etc. There have been many cases of [MMA fighters](https://www.youtube.com/watch?v=3V3bOyZzzSk), actors, and professional [Jiu Jitsu practitioners](https://youtu.be/BgMM2ygpItg?t=173) learning Capoeira to enhance their own practice. I think that’s the cool thing about Capoeira, there’s something in it for everyone. You can see it when you go to a class. A super diverse group of people come together to move, get fit, and learn a beautiful art.
 
-If you’re interesting in learning more, sign up for our newsletter below, check out other [blog posts](https://dendearts.com/blog/capoeira101/) or the [classes](https://dendearts.com/classes) section for Capoeira classes in the New Jersey/New York area. If you don’t live close to where I teach, you can always go to another Cordão de Ouro school. Here is a [list](https://dendearts.com/a-page-links/) of some in the USA, but feel free to google search a school near you!   
+If you’re interesting in learning more, sign up for our newsletter below, check out other [blog posts](/blog/) or the classes section for Capoeira classes in the New Jersey/New York area. If you don’t live close to where I teach, you can always go to another Cordão de Ouro school. Here is a list of some in the USA, but feel free to google search a school near you!   
 
 #mc\_embed\_signup{background:#fff; clear:left; font:14px Helvetica,Arial,sans-serif; } /\* Add your own MailChimp form style overrides in your site stylesheet or in this style block. We recommend moving this block and the preceding CSS link to the HEAD of your HTML file. \*/
 

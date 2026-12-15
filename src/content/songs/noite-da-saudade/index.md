@@ -33,12 +33,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Hoje a lua não brilhou la no céu<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Hoje a lua não brilhou la no céu<br>
 Hoje meu berimbau não tocou<br>
 Hoje meu pandeiro está mudo<br>
 Hoje meu atabaque não falou<br><br>
@@ -64,7 +64,7 @@ lê lê lê lê lê ôo<br><br>
 <b>lê lê lê lê lê lê<br>
 lê lê lê lê lê ôo</b>
 </td>
-        <td>Today the moon didn't shine there in the sky<br>
+<td>Today the moon didn't shine there in the sky<br>
 Today my berimbau didn't play<br>
 Today my tambourine is silent<br>
 Today my atabaque didn't speak<br><br>
@@ -89,7 +89,7 @@ lê lê lê lê lê lê<br>
 lê lê lê lê lê ôo<br><br>
 lê lê lê lê lê lê<br>
 lê lê lê lê lê ôo</td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

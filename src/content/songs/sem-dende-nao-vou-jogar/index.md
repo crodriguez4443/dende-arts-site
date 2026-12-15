@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Sem dendê não vou jogar<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Sem dendê não vou jogar<br>
 Sem dendê não vou jogar<br><br>
 <strong>Sem dendê não vou jogar<br>
 Sem dendê não vou jogar</strong><br><br>
@@ -41,7 +41,7 @@ De corpo e alma se entregou<br>
 E se tornou imortal<br><br>
 <strong>Sem dendê não vou jogar<br>
 Sem dendê não vou jogar</strong></td>
-        <td>Without dendê I will not play<br>
+<td>Without dendê I will not play<br>
 Without dendê I will not play<br><br>
 <strong>Without dendê I will not play<br>
 Without dendê I will not play</strong><br><br>
@@ -63,7 +63,7 @@ Body and soul he surrendered<br>
 And became immortal<br><br>
 <strong>Without dendê I will not play<br>
 Without dendê I will not play</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

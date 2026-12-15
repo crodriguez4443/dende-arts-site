@@ -14,14 +14,14 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Adeus Santo Amaro<br>Vou ver Lampião ja vou<br>vou ver Lampião ja vou<br>Eu vou ver Lampião ja vou<br><br><strong>Adeus Santo Amaro<br>Vou ver Lampião ja vou</strong><br><br>Vou ver Lampião ja vou<br>vou ver Lampião ja vou<br><br><strong>Adeus Santo Amaro<br>Vou ver Lampião ja vou</strong><br><br>Adeus Santo Amaro<br>Vou ver Lampião ja vou<br>vou ver Lampião ja vou<br>Eu vou ver Lampião ja vou<br><br><strong>Adeus Santo Amaro<br>Vou ver Lampião ja vou</strong></td>
-        <td>Goodbye Santo Amaro<br>I will see Lampião I (will) go<br>I will see Lampião I (will) go<br>I will see Lampião I (will) go<br><br><strong>Goodbye Santo Amaro<br>I will see Lampião I (will) go</strong><br><br>I will see Lampião I (will) go<br>I will see Lampião I (will) go<br><br><strong>Goodbye Santo Amaro<br>I will see Lampião I (will) go</strong><br><br>Goodbye Santo Amaro<br>I will see Lampião I (will) go<br>I will see Lampião I (will) go<br>I will see Lampião I (will) go<br><br><strong>Goodbye Santo Amaro<br>I will see Lampião I (will) go</strong></td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Adeus Santo Amaro<br>Vou ver Lampião ja vou<br>vou ver Lampião ja vou<br>Eu vou ver Lampião ja vou<br><br><strong>Adeus Santo Amaro<br>Vou ver Lampião ja vou</strong><br><br>Vou ver Lampião ja vou<br>vou ver Lampião ja vou<br><br><strong>Adeus Santo Amaro<br>Vou ver Lampião ja vou</strong><br><br>Adeus Santo Amaro<br>Vou ver Lampião ja vou<br>vou ver Lampião ja vou<br>Eu vou ver Lampião ja vou<br><br><strong>Adeus Santo Amaro<br>Vou ver Lampião ja vou</strong></td>
+<td>Goodbye Santo Amaro<br>I will see Lampião I (will) go<br>I will see Lampião I (will) go<br>I will see Lampião I (will) go<br><br><strong>Goodbye Santo Amaro<br>I will see Lampião I (will) go</strong><br><br>I will see Lampião I (will) go<br>I will see Lampião I (will) go<br><br><strong>Goodbye Santo Amaro<br>I will see Lampião I (will) go</strong><br><br>Goodbye Santo Amaro<br>I will see Lampião I (will) go<br>I will see Lampião I (will) go<br>I will see Lampião I (will) go<br><br><strong>Goodbye Santo Amaro<br>I will see Lampião I (will) go</strong></td>
+</tr>
 </table>
 <figcaption>
     Author: Unknown

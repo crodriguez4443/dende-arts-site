@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Beira mar ioiô<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Beira mar ioiô<br>
 Beira mar iaiá<br><br>
 <strong>Beira mar ioiô<br>
 Beira mar iaiá</strong><br><br>
@@ -28,7 +28,7 @@ Beira mar beira mar<br>
 <strong>É de ioiô</strong><br><br>
 Beira mar beira mar<br>
 <strong>É de iaiá</strong></td>
-        <td>Seaside ioiô<br>
+<td>Seaside ioiô<br>
 Seaside iaiá<br><br>
 <strong>Seaside ioiô<br>
 Seaside iaiá</strong><br><br>
@@ -36,7 +36,7 @@ Seaside seaside<br>
 It's ioiô's<br><br>
 Seaside seaside<br>
 It's iaiá's</td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

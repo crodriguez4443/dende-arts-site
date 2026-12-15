@@ -34,12 +34,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Aê Besouro<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Aê Besouro<br>
 Besouro Preto<br>
 Mangangá<br>
 Cordão de Ouro Magnagá<br><br>
@@ -72,7 +72,7 @@ Besouro Preto<br>
 Mangangá<br>
 Cordão de Ouro Magnagá</strong>
 </td>
-        <td>Aê Besouro<br>
+<td>Aê Besouro<br>
 Black Beetle<br>
 Manganga<br>
 Magnagá Gold Cord<br><br>
@@ -104,7 +104,7 @@ Aê Besouro<br>
 Black Beetle<br>
 Manganga<br>
 Magnagá Gold Cord</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

@@ -37,13 +37,13 @@ excerpt: "Discover the art of Capoeira and start your training journey at home w
 type: "blog-article"
 ---
 
-Capoeira is an incredible martial art to learn in part because of the wide range of elements that you can learn. [A great way to gets started is to check out this overview of Capoeira.](https://dendearts.com/what-is-capoeira-the-best-damn-online-explanation/)
+Capoeira is an incredible martial art to learn in part because of the wide range of elements that you can learn. [A great way to gets started is to check out this overview of Capoeira.](/blog/what-is-capoeira-the-best-damn-online-explanation/)
 
 If going to a Capoeira academy is not an option for you, there are several online instruction options available to you. Although they can not replace the lessons you receive from in person instruction, they are a great way to learn many Capoeira movements and can supplement any training you are already doing at an academy.
 
 **The best way to practice Capoeira at home is to create a schedule that you can easily fit into your schedule. For the best results you should also try to attend online provided by a teacher. In addition to online classes, there are many elements covered below, including strength training and how to improve your range of motion.**
 
-In Capoeira, there are three main styles: Regional, Angola, and Contemporânea. If you're not sure about which style to train, [check out our in depth explanation of each style here.](https://dendearts.com/the-different-styles-of-capoeira-full-explaination/)
+In Capoeira, there are three main styles: Regional, Angola, and Contemporânea. If you're not sure about which style to train, [check out our in depth explanation of each style here.](/blog/the-different-styles-of-capoeira-full-explaination/)
 
 ## What are the basic Capoeira movements
 
@@ -64,7 +64,7 @@ For someone completely new, it's useful to begin learning Capoeira by getting fa
 
 For a beginner, these are the first movements you want to become proficient in. For more in depth instruction on how to do each movement, check out our in depth guide on all 10 of these movements.
 
-https://dendearts.com/10-basic-capoeira-movements-for-beginners/
+https://dendearts.com/blog/10-basic-capoeira-movements-for-beginners/
 
 ### How to train the basics
 
@@ -113,7 +113,7 @@ Reps 5 per side
 
 Setting up a schedule like this will go a long way into structuring your workouts and developing your movement.
 
-For a large list of Capoeira floreios and how to do the movements, [check out our in depth review](https://dendearts.com/the-complete-list-of-capoeira-ground-movements-floreios/).
+For a large list of Capoeira floreios and how to do the movements, [check out our in depth review](/blog/the-complete-list-of-capoeira-ground-movements-floreios/).
 
 ## Develop mobility through Capoeira
 
@@ -229,7 +229,7 @@ There are many examples of people with many kinds of disabilities doing Capoeira
 
 As a teacher, I have taught many people at many different fitness levels. Across the board, everyone has improved according to the effort they have put in. Everyone really do Capoeira, broad range of physical fitness.
 
-https://dendearts.com/can-anyone-do-capoeira-answered-how-fit-do-you-need-to-be/
+https://dendearts.com/blog/can-anyone-do-capoeira-answered-how-fit-do-you-need-to-be/
 
 ## How often should you train Capoeira
 
@@ -237,4 +237,4 @@ Someone starting to practice Capoeira should try to practice in an academy at le
 
 Most people take for granted how important training at home is. And it doesn't matter if you decide to stretch, lift weights, or do Capoeira movements. Movement alone will do your body tremendous good and keep you from feeling stiff.
 
-Interested in [what training looks like for amateurs, intermediates, and pros? Click here.](https://dendearts.com/how-often-you-should-train-martial-arts-for-amateurs-and-professionals/)
+Interested in [what training looks like for amateurs, intermediates, and pros? Click here.](/blog/how-often-you-should-train-martial-arts-for-amateurs-and-professionals/)

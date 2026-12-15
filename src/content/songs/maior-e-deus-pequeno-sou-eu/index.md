@@ -33,12 +33,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Iê! <br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Iê! <br>
 Maior é Deus <br>
 Maior é Deus <br>
 Pequeno sou eu <br>
@@ -53,7 +53,7 @@ Camará! <br>
 Iê viva meu deus <br>
 Iê viva meu deus, camará
 </td>
-        <td>Iê! <br>
+<td>Iê! <br>
 God is Great <br>
 God is Great <br>
 Small I am <br>
@@ -68,7 +68,7 @@ Comrade! <br>
 Long live God, <br>
 Long live God, friend
 </td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

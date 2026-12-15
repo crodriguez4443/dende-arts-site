@@ -25,7 +25,7 @@ The test follows these steps:
 
 **Failing to keep the piece of paper under your toes is an indication that your toes and intrinsic foot muscles are not able to fire up and generate enough force to push down on the piece of paper.** If this is the case for you, then you absolutely want to begin strengthening your toes and strengthening your intrinsic foot muscles.
 
-[![](images/IMG_6881-768x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/10/IMG_6881-scaled.jpg)
+![](images/IMG_6881-768x1024.jpg)
 
 ## 2\. Testing foot muscles for athletes
 
@@ -40,7 +40,7 @@ This test is very simple, but very difficult. If you can not reach 90 degree hip
 
 The following exercises are meant to improve your big toe and overall foot strength regardless of your current level. These exercises are scalable and easily done with equipment around the house. So they are accessible!
 
-[![](images/IMG_6883.png)](https://dendearts.com/wp-content/uploads/2021/10/IMG_6883.png)
+![](images/IMG_6883.png)
 
 ### Alternative methods of measuring foot and toe strength
 
@@ -78,7 +78,7 @@ It's very common to feel some cramping in the inner foot. In some cases, the cra
 
 One way to increase the difficulty of the exercise is to put a weight or something heavy on the other end of the towel. This is one way you can scale the exercise to your needs and abilities. Although we are building strength, working smaller muscles in our toes requires us to work with higher repetitions, rather than heavy weight. Regardless of the weight you add, you should be able to perform 15 reps per foot, per set.
 
-[![](images/IMG_3499-768x1024.jpg)](https://dendearts.com/wp-content/uploads/2021/01/IMG_3499-scaled.jpg)
+![](images/IMG_3499-768x1024.jpg)
 
 ### Calf raises (toe emphasis)
 
@@ -126,7 +126,7 @@ This exercise is great because Toe push downs are a good entry-level exercise. T
 
 For those with strong feet and strong toes, this exercise will be less useful. That being said, this is a great way to measure your toe strength!
 
-[![](images/scale-1024x1024.jpeg)](https://dendearts.com/wp-content/uploads/2021/10/scale.jpeg)
+![](images/scale-1024x1024.jpeg)
 
 ## Why building big toe strength is important
 

@@ -15,26 +15,26 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td><strong>A canoa virou marinheiro</strong><br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td><strong>A canoa virou marinheiro</strong><br>
 No fundo do mar tem dinheiro<br>
 <strong>A canoa virou marinheiro</strong><br>
 No fundo do mar tem segredo<br>
 <strong>A canoa virou marinheiro</strong><br>
 Oi no fundo do mar tem dinheiro<br>
 <strong>A canoa virou marinheiro</strong></td>
-        <td><strong>The canoe turned sailor</strong><br>
+<td><strong>The canoe turned sailor</strong><br>
 on the seafloor there is money<br>
 <strong>The canoe turned sailor</strong><br>
 on the seafloor there is secret<br>
 <strong>The canoe turned sailor</strong><br>
 on the seafloor there is money<br>
 <strong>The canoe turned sailor</strong></td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

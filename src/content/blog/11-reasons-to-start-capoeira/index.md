@@ -51,7 +51,7 @@ The game of Capoeira can transform into anything - a beautiful dance or a violen
 
 ### **Learn self-defense**
 
-In the early and mid 1900’s there were many bouts between Capoeiristas and other martial artists. Mestre Bimba was a famous fighter who created his own system of Capoeira known today as Capoeira Regional. Regional focused on creating an effective form of self defense and found success in organized bouts. Today, the emphasis on self defense is less than what it was 100 years ago. But the foundation of a martial art is there and Capoeira has many fight applications [used by many top level MMA fighter](https://dendearts.com/the-most-dangerous-kicks-in-capoeira/)s.
+In the early and mid 1900’s there were many bouts between Capoeiristas and other martial artists. Mestre Bimba was a famous fighter who created his own system of Capoeira known today as Capoeira Regional. Regional focused on creating an effective form of self defense and found success in organized bouts. Today, the emphasis on self defense is less than what it was 100 years ago. But the foundation of a martial art is there and Capoeira has many fight applications [used by many top level MMA fighter](/blog/the-most-dangerous-kicks-in-capoeira/)s.
 
 ### **You’ll get into awesome shape**
 

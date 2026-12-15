@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Povo de Aruanda<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Povo de Aruanda<br>
 Povo de Aruanda<br>
 Berimbau me dê liçença<br>
 A nossa roda vai começar<br>
@@ -75,7 +75,7 @@ Berimbau me dê liçença<br>
 A roda vai começar<br>
 Meu berimbau me dê liçença<br>
 A roda vai começar</strong></td>
-        <td>People of Aruanda<br>
+<td>People of Aruanda<br>
 People of Aruanda<br>
 Berimbau give me permission<br>
 Our roda will start<br>
@@ -131,7 +131,7 @@ Berimbau give me permission<br>
 The roda will start<br>
 My berimbau give me permission<br>
 The roda will start</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

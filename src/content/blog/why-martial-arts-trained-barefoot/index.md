@@ -86,13 +86,13 @@ Another effect of going barefoot is that it can dramatically improve your overal
 
 [A study of over 800 kids](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5996942/) showed that children who grow up barefoot perform significantly better than their shoe-wearing (shod) counterparts in sprinting, jumping, and balance.
 
-[![](images/Untitled.png)](https://dendearts.com/wp-content/uploads/2021/08/Untitled.png)
+![](images/Untitled.png)
 
 ## Should I go barefoot during my first martial arts class?
 
 For new people, you should not feel obligated to wear shoes during the first class as you attend Adam martial arts Academy. **Although it is highly recommended to train without shoes, it is not necessary**. If you are somebody who has never gone barefoot regularly before, then I do suggest you purchase some barefoot-style shoes to practice at home or outside with. Even the best martial artists wear some kind of shoe when training outside on the pavement.
 
-https://dendearts.com/the-best-shoes-for-capoeira/
+https://dendearts.com/blog/the-best-shoes-for-capoeira/
 
 If you feel very uncomfortable going barefoot, then your first goal should be to slowly acclimate yourself to going barefoot at home and then eventually at class. You can do this by taking off your shoes as soon as you get home. Spend as much time as you can barefoot.
 

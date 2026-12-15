@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Foi meu avô que me disse<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Foi meu avô que me disse<br>
 Que foi na Bahia ele viu na ribeira<br>
 O moleque de uma perna só<br>
 Que pulava e gingava e dava rasteira<br>
@@ -36,7 +36,7 @@ Meu avô que me disse, e ele não diz besteira<br>
 <strong>Pererê, Pererê, Pererê</strong><br><br>
 Mas eu vi o Saci jogando capoeira<br>
 <strong>Pererê, Pererê, Pererê</strong></td>
-        <td>It was my grandfather who told me<br>
+<td>It was my grandfather who told me<br>
 That in Bahia he saw on the riverside<br>
 The one-legged kid<br>
 Who jumped and ginga'd and gave rasteira<br>
@@ -53,7 +53,7 @@ My grandfather who told me, and he doesn't say bullshit<br>
 Pererê, Pererê, Pererê<br><br>
 But I saw Saci playing capoeira<br>
 Pererê, Pererê, Pererê</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

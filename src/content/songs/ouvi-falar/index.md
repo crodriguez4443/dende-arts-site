@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Escutei alguém falar<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Escutei alguém falar<br>
 Que jogava capoeira<br>
 Era forte, era valente<br>
 Não era de brincadeira<br><br>
@@ -46,7 +46,7 @@ E com amor no coração<br><br>
 <strong>Ai, ai, ouvi falar</strong><br><br>
 <strong>Ouvi falar, ouvi falar<br>
 Ai, ai, ouvi falar</strong></td>
-        <td>I heard someone say<br>
+<td>I heard someone say<br>
 That they played capoeira<br>
 They were strong, they were brave<br>
 It wasn't as a joke<br><br>
@@ -72,7 +72,7 @@ And with love in the heart<br><br>
 <strong>Oh, oh, I heard</strong><br><br>
 <strong>I heard, I heard<br>
 Oh, oh, I heard</strong></td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

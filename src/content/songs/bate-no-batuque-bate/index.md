@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Olha aí meia-lua por cima do corpo<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Olha aí meia-lua por cima do corpo<br>
 Navalha no bolso<br>
 A calça engomada não toca no chão<br>
 <br>
@@ -72,7 +72,7 @@ Pandeiro<br>
 <strong>Bate no batuque, bate</strong><br>
 Mandinga<br>
 <strong>Bate no batuque, bate</strong></td>
-        <td>Look at the meia-lua over the body<br>
+<td>Look at the meia-lua over the body<br>
 Pocket razor<br>
 Starched pants don't touch the floor<br>
 <br>
@@ -124,7 +124,7 @@ Tambourine<br>
 <strong>Drum to the rhythm, drum</strong><br>
 Mandingo<br>
 <strong>Drum to the rhythm, drum</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown 

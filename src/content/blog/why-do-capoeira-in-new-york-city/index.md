@@ -63,4 +63,4 @@ Today, Capoeira is found all over the world and that’s one of the things that 
 
 Fun, Friends, and Fitness… What else could you ask for in a group fitness class?
 
-For information on classes in New York city reach out to [dende.arts@gmail.com](mailto:dende.arts@gmail.com) or check out class times at [dendearts.com/classes](https://dendearts.com/classes)
+For information on classes in New York city reach out to [dende.arts@gmail.com](mailto:dende.arts@gmail.com) or check out class times at dendearts.com/classes

@@ -12,21 +12,21 @@ Passive flexibility refers to an external force moving you into a stretch. This 
 
 For athletes, stretching should never be 100% passive. Athletes like a first baseman will need to work on their front splits actively to ensure they do not injure their hamstrings or hip-flexors as they quickly enter that position. The only people who benefit from 100% passive stretching are those who are trying to be flexible for show. For example, if you want to do a split, but have no intention of using it in any athletic pursuit can use passive stretching to achieve their goals. This does not mean that first baseman do not passively stretch, however the majority of their practice will consist of active exercises to increase flexibility.
 
-[![](images/split-1st-baseman-1024x576.png)](https://dendearts.com/wp-content/uploads/2021/04/split-1st-baseman.png)
+![](images/split-1st-baseman-1024x576.png)
 
 ## How to make a stretch "Active"
 
 A forward fold is a good example of how to change a stretch from passive, to active. Traditionally a forward fold is done with the butt on the floor and the hands reaching towards the feet. Many inflexible people have difficulty tilting their hips, meaning that when they sit in an "L" shape, they fall backwards. The other problem is that when people reach for their feet, they do so by bending their backs. When we do a forward fold, we want to target the hamstrings, not the back.
 
-[![](images/IMG_4876-1-1024x768.jpg)](https://dendearts.com/wp-content/uploads/2021/04/IMG_4876-1-scaled.jpg)
+![](images/IMG_4876-1-1024x768.jpg)
 
 **1.** If you can not sit at 90 degrees comfortably, then the first thing we do is place a yoga block or stack of books under the butt so that you can at least sit comfortably in 90 degrees. If you can't do that, then there won't be a way for us to make the stretch active. For some people this may require 1 or even 2 yoga blocks.
 
-[![](images/IMG_4868-1-1024x768.jpg)](https://dendearts.com/wp-content/uploads/2021/04/IMG_4868-1-scaled.jpg)
+![](images/IMG_4868-1-1024x768.jpg)
 
 **2.** The second step is to place another yoga block or book between our chest and our thighs and squeezing the block with 30-70% effort. While we activate the hip-flexors to compress, our hamstrings react to this exertion of force by releasing neurological inhibition and increasing our range of motion. This allows us to sink deeper into the stretch!
 
-[![](images/IMG_4848-1-1024x768.jpg)](https://dendearts.com/wp-content/uploads/2021/04/IMG_4848-1-scaled.jpg)
+![](images/IMG_4848-1-1024x768.jpg)
 
 ### What you should avoid
 
@@ -52,7 +52,7 @@ Flexibility
 
 <figure>
 
-[![](images/active-flexible.png)](https://dendearts.com/wp-content/uploads/2021/04/active-flexible.png)
+![](images/active-flexible.png)
 
 <figcaption>
 
@@ -86,11 +86,11 @@ Active stretching not only increases range of motion, but also increases strengt
 
 In a movement like a like a bicep curl, you start with the arm straight and the bicep lengthened. As you lift the weight, the bicep shortens until you reach the top position, where the bicep is at its shortest. Your muscles will always be stronger in the middle area of this range and weakest at the end ranges. The end ranges are when the muscles is at its longest and shortest.
 
-[![Bicep Curl Cartoon Instruction (Page 1) - Line.17QQ.com](images/image.png)](https://dendearts.com/wp-content/uploads/2021/04/image.png)
+![Bicep Curl Cartoon Instruction (Page 1) - Line.17QQ.com](images/image.png)
 
 ### Flatten the strength curve
 
-[![](images/strength-curve-1.png)](https://dendearts.com/wp-content/uploads/2021/04/strength-curve-1.png)
+![](images/strength-curve-1.png)
 
 Flattening the strength curve means getting stronger at your end ranges, so there is less of a disparity between where you are strongest and where you are weakest. This means we can exert more force and absorb more impact at our end ranges with less fear of injury.
 
@@ -115,15 +115,15 @@ Yoga blocks have three uses.
 
 The first is to elevate our hips and other body parts as explained with the seated forward fold example. Some people are so restricted, that they can not properly perform the exercise unless their hips are elevated. Other exercises are enhanced by the use of yoga blocks.
 
-[![](images/IMG_4868-3-1024x768.jpg)](https://dendearts.com/wp-content/uploads/2021/04/IMG_4868-3-scaled.jpg)
+![](images/IMG_4868-3-1024x768.jpg)
 
 The second way to use yoga blocks is to use it as something to resist against. In the case of a seated forward fold, we place a yoga block between the chest and thigh and squeeze it. The yoga block provides resistance and makes it easier for us to make our stretches as active as possible.
 
-[![](images/IMG_4848-3-1024x768.jpg)](https://dendearts.com/wp-content/uploads/2021/04/IMG_4848-3-scaled.jpg)
+![](images/IMG_4848-3-1024x768.jpg)
 
 The last use of yoga blocks is to orient the direction of our stretches. In the case of a pancake, we can place a yoga block in front of us, promoting a forward moving stretch. Most people when they stretch, they aim for the floor or their feet, but this might not be the best way to direct your stretches. Having a reference point is very helpful at more advanced stretching levels.
 
-[![](images/IMG_4850-1-1024x768.jpg)](https://dendearts.com/wp-content/uploads/2021/04/IMG_4850-1-scaled.jpg)
+![](images/IMG_4850-1-1024x768.jpg)
 
 ### How to use Resistance bands for stretching
 

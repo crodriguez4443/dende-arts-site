@@ -24,12 +24,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Ave Maria, Pai Nosso<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Ave Maria, Pai Nosso<br>
 Que está no céu<br>
 Abençoa capoeiras<br>
 Que vão jogar<br><br>
@@ -83,7 +83,7 @@ E a força do sentimento<br><br>
 É hora de se benzer<br>
 É hora de se benzer<br>
 Ê camará</strong></td>
-        <td>Hail Mary, Our Father<br>
+<td>Hail Mary, Our Father<br>
 That is in heaven<br>
 Bless the capoeiras<br>
 Who will play<br><br>
@@ -137,7 +137,7 @@ And the strength of feeling<br><br>
 It's time to bless yourself<br>
 It's time to bless yourself<br>
 Ê comrade</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Feijão

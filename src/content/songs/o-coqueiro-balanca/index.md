@@ -15,14 +15,14 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Êe ea<br>Eu quero ver o coqueiro balançar<br><br><strong>Êe ea<br>Eu quero ver o coqueiro balançar</strong><br><br>Balança ê balança<br><strong>O coqueiro balança</strong></td>
-        <td>Êe ea<br>I want to see the coconut tree sway<br><br>Êe ea<br>I want to see the coconut tree sway<br><br>Sway ê sway<br>The coconut tree sways</td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Êe ea<br>Eu quero ver o coqueiro balançar<br><br><strong>Êe ea<br>Eu quero ver o coqueiro balançar</strong><br><br>Balança ê balança<br><strong>O coqueiro balança</strong></td>
+<td>Êe ea<br>I want to see the coconut tree sway<br><br>Êe ea<br>I want to see the coconut tree sway<br><br>Sway ê sway<br>The coconut tree sways</td>
+</tr>
 </table>
 <figcaption>
     Author: Unknown

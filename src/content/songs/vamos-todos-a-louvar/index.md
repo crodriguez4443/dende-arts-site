@@ -34,12 +34,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Vamos todos à louvar<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Vamos todos à louvar<br>
 a nossa nação brasileira<br>
 salve zumbi dos palmares ora meu deus<br>
 que nos livrou do cativeiro<br><br>
@@ -47,8 +47,8 @@ que nos livrou do cativeiro<br><br>
 a nossa nação brasileira<br>
 salve zumbi dos palmares ora meu deus<br>
 que nos livrou do cativeiro</strong>
-        </td>
-        <td>Let's all praise<br>
+</td>
+<td>Let's all praise<br>
 Our Brazilian nation<br>
 Hail Zumbi Dos Palmares pray my god<br>
 Who delivered us from captivity<br><br>
@@ -56,8 +56,8 @@ let's all praise<br>
 Our Brazilian nation<br>
 Hail Zumbi Dos Palmares pray my god<br>
 Who delivered us from captivity
-        </td>
-    </tr>
+</td>
+</tr>
 </table>
 <figcaption>
 

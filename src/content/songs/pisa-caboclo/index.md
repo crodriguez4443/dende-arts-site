@@ -9,50 +9,50 @@ layout: "blog-post-layout.njk"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Pisa caboclo quero ver você pisar<br>
-            <br>
-            Pisa lá que eu piso cá<br>
-            Quero ver você pisar<br>
-            <strong>Pisa caboclo quero ver você pisar</strong><br>
-            <br>
-            Na batido do meu gunga<br>
-            Quero ver você pisar<br>
-            <strong>Pisa caboclo quero ver você pisar</strong><br>
-            <br>
-            Pisa lá que eu piso cá<br>
-            Quero ver você pisar<br>
-            <strong>Pisa caboclo quero ver você pisar</strong><br>
-            <br>
-            Na batida do meu samba<br>
-            Quero ver você dançar<br>
-            <strong>Pisa caboclo quero ver você pisar</strong>
-        </td>
-        <td>
-            Step caboclo I want to see you step<br>
-            <br>
-            Step there and I'll step here<br>
-            I want to see you step<br>
-            Step caboclo I want to see you step<br>
-            <br>
-            To the beat of my gunga<br>
-            I want to see you step<br>
-            Step caboclo I want to see you step<br>
-            <br>
-            Step there and I'll step here<br>
-            I want to see you step<br>
-            Step caboclo I want to see you step<br>
-            <br>
-            To the beat of my samba<br>
-            I want to see you dance<br>
-            Step caboclo I want to see you step
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Pisa caboclo quero ver você pisar<br>
+<br>
+Pisa lá que eu piso cá<br>
+Quero ver você pisar<br>
+<strong>Pisa caboclo quero ver você pisar</strong><br>
+<br>
+Na batido do meu gunga<br>
+Quero ver você pisar<br>
+<strong>Pisa caboclo quero ver você pisar</strong><br>
+<br>
+Pisa lá que eu piso cá<br>
+Quero ver você pisar<br>
+<strong>Pisa caboclo quero ver você pisar</strong><br>
+<br>
+Na batida do meu samba<br>
+Quero ver você dançar<br>
+<strong>Pisa caboclo quero ver você pisar</strong>
+</td>
+<td>
+Step caboclo I want to see you step<br>
+<br>
+Step there and I'll step here<br>
+I want to see you step<br>
+Step caboclo I want to see you step<br>
+<br>
+To the beat of my gunga<br>
+I want to see you step<br>
+Step caboclo I want to see you step<br>
+<br>
+Step there and I'll step here<br>
+I want to see you step<br>
+Step caboclo I want to see you step<br>
+<br>
+To the beat of my samba<br>
+I want to see you dance<br>
+Step caboclo I want to see you step
+</td>
+</tr>
 </table>
 
 <figcaption>

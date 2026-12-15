@@ -41,7 +41,7 @@ If you're thinking about trying Capoeira, or are just interested in learning mor
 
 ## What is Capoeira
 
-[![](images/what-is-capoeira-1024x576.png)](https://dendearts.com/wp-content/uploads/2021/04/what-is-capoeira.png)
+![](images/what-is-capoeira-1024x576.png)
 
 To someone looking at Capoeira for the first time in a performance or demonstration, the art will look like some sort of choreographed dance. However, this is far from the truth.
 
@@ -75,7 +75,7 @@ It should be noted that there are no official "points" to be gained in a Capoeir
 
 ## How to play in the roda
 
-[![](images/Screen-Shot-2021-04-27-at-9.46.52-AM-1024x578.png)](https://dendearts.com/wp-content/uploads/2021/04/Screen-Shot-2021-04-27-at-9.46.52-AM.png)
+![](images/Screen-Shot-2021-04-27-at-9.46.52-AM-1024x578.png)
 
 The roda has several rituals attached to it include respect payed to those playing the instruments and leading the roda.
 
@@ -114,11 +114,11 @@ The most important instrument in the bateria (orchestra) of Capoeira is the Beri
 
 The second most important instrument in the bateria and one of the easiest to learn is the pandeiro (tambourine). This instrument is very common in Brazil and is often seen in Samba bands. This is a great instrument for beginners to to begin learning about Capoeira music.
 
-https://dendearts.com/how-to-play-the-pandeiro-for-capoeira/
+https://dendearts.com/blog/how-to-play-the-pandeiro-for-capoeira/
 
 ## Is Capoeira hard to learn
 
-[![](images/Capoeira-06-27-19-WB-190-1024x683.jpg)](https://dendearts.com/wp-content/uploads/2021/04/Capoeira-06-27-19-WB-190-scaled.jpg)
+![](images/Capoeira-06-27-19-WB-190-1024x683.jpg)
 
 Seeing Capoeira for the first time can be intimidating, and trick you into thinking that you can't do it.
 
@@ -138,7 +138,7 @@ Mastering Capoeira movements can be challenging, and this is why practicing at h
 
 For more clarity, you can follow the table below as a guide. Feel free to change the number of sets and reps to match your needs. The movements included are 10 basic Capoeira movements for beginners.
 
-https://dendearts.com/10-basic-capoeira-movements-for-beginners/
+https://dendearts.com/blog/10-basic-capoeira-movements-for-beginners/
 
 Another tip to practicing at home is to ask your teachers what to work on. Many of them have lots of experience and can provide some feedback regarding what to practice at home.
 
@@ -158,7 +158,7 @@ If you've done Capoeira for a few months, I encourage you to visit a school the 
 
 ## How a beginner can start training Capoeira
 
-[![](images/Screen-Shot-2021-04-27-at-9.10.29-AM-1-1024x317.png)](https://dendearts.com/wp-content/uploads/2021/04/Screen-Shot-2021-04-27-at-9.10.29-AM-1.png)
+![](images/Screen-Shot-2021-04-27-at-9.10.29-AM-1-1024x317.png)
 
 If you're interested in starting Capoeira, then you should follow these steps.
 
@@ -166,7 +166,7 @@ If you're interested in starting Capoeira, then you should follow these steps.
 2. Google search the nearest 3 Capoeira school near you and pay them a visit
 3. Decide on who you want to train with and stick with it!
 
-[Free Beginners Capoeira Guide](https://dendearts.com/intropack/)
+Free Beginners Capoeira Guide
 
 There's nothing fancy about trying Capoeira. Attend the class and keep an open mind. Even if you're the only beginner in a class, but don't let that get you down. In a few weeks, you'll be moving and grooving along with the rest of the class.
 

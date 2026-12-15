@@ -33,12 +33,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>É caminhador, É caminhador<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>É caminhador, É caminhador<br>
 É caminhador, capoeira, É caminhador<br><br>
 <b>É caminhador, É caminhador<br>
 É caminhador, capoeira, É caminhador</b><br><br>
@@ -60,7 +60,7 @@ A água rodou lá na pedreira<br>
 Eu sou filho de Xangô<br><br>
 <b>É caminhador, É caminhador<br>
 É caminhador, capoeira, É caminhador</b></td>
-        <td>It's a walker, It's a walker<br>
+<td>It's a walker, It's a walker<br>
 It's a walker, capoeira, It's a walker<br><br>
 <b>It's a walker, It's a walker<br>
 It's a walker, capoeira, It's a walker</b><br><br>
@@ -82,7 +82,7 @@ The water swirled there in the quarry<br>
 I'm Xangô's son<br><br>
 <b>It's a walker, It's a walker<br>
 It's a walker, capoeira, It's a walker</b></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Mestre Ramos

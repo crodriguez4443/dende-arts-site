@@ -16,12 +16,12 @@ socialImage: # Use coverImage value, not provided in the original.  Needs an act
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Mas hoje é dia de festa<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Mas hoje é dia de festa<br>
 Eu jurei que não vou me importar<br>
 Se o batuque não sai como eu gosto<br>
 Se a morena não vai me olhar<br><br>
@@ -35,7 +35,7 @@ No molejo do corpo vai molejar<br>
 Brincadeira<br>
 <strong>Brincadeira, mandinga</strong>
 </td>
-        <td>But today is a day of celebration<br>
+<td>But today is a day of celebration<br>
 I swore I wouldn't care<br>
 If the drumming doesn't come out the way I like it<br>
 If the woman won't look at me<br><br>
@@ -49,7 +49,7 @@ In the body's softness it will soften<br>
 Playing<br>
 <strong>Play, mandinga</strong>
 </td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Mestre Fanho

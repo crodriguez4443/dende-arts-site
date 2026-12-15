@@ -25,32 +25,32 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Não maltrate este menino<br>
-            Que ele e bom até demais<br>
-            Escorrega na mandinga<br>
-            Tropeça mas não cai<br><br>
-            <strong>O menino é bom</strong><br>
-            <strong>Bate palmas pra ele</strong><br><br>
-            <strong>Ê, menino é bom</strong><br>
-            <strong>Bate palmas pra ele</strong>
-        </td>
-        <td>
-            Don't mistreat this boy<br>
-            Cause he's good, too good even<br>
-            He slips on the mandinga<br>
-            He trips, but doesn't fall<br><br>
-            <strong>The boy is good</strong><br>
-            <strong>Clap for him</strong><br><br>
-            <strong>The boy is good</strong><br>
-            <strong>Clap for him</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Não maltrate este menino<br>
+Que ele e bom até demais<br>
+Escorrega na mandinga<br>
+Tropeça mas não cai<br><br>
+<strong>O menino é bom</strong><br>
+<strong>Bate palmas pra ele</strong><br><br>
+<strong>Ê, menino é bom</strong><br>
+<strong>Bate palmas pra ele</strong>
+</td>
+<td>
+Don't mistreat this boy<br>
+Cause he's good, too good even<br>
+He slips on the mandinga<br>
+He trips, but doesn't fall<br><br>
+<strong>The boy is good</strong><br>
+<strong>Clap for him</strong><br><br>
+<strong>The boy is good</strong><br>
+<strong>Clap for him</strong>
+</td>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

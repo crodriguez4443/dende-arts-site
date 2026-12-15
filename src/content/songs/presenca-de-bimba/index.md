@@ -24,12 +24,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Vejo o balanço do mar<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Vejo o balanço do mar<br>
 Na praia de Amaralina<br>
 Ouço o berimbau tocar<br>
 Sinto a presença de Bimba<br><br>
@@ -88,8 +88,8 @@ Onde tocar o berimbau<br><br>
 <strong>Na praia de Amaralina</strong><br>
 <strong>Ouço o berimbau tocar</strong><br>
 <strong>Sinto a presença de Bimba</strong>
-        </td>
-        <td>I see the swing of the sea<br>
+</td>
+<td>I see the swing of the sea<br>
 On the beach of Amaralina<br>
 I hear the berimbau play<br>
 I feel the presence of Bimba<br><br>
@@ -148,8 +148,8 @@ Wherever the berimbau plays<br><br>
 <strong>On the beach of Amaralina</strong><br>
 <strong>I hear the berimbau play</strong><br>
 <strong>I feel the presence of Bimba</strong>
-        </td>
-    </tr>
+</td>
+</tr>
 </table>
 <figcaption>Author: Unknown</figcaption>
 

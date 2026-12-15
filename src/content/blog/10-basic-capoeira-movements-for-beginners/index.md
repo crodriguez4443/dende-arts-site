@@ -124,7 +124,7 @@ Au is a cartwheel, like the kind you did as a kid. In Capoeira, different cartwh
 
 Here is a list of cartwheel progressions you can start learning.
 
-https://dendearts.com/list-of-cartwheel-progressions-from-beginner-to-hardcore/
+https://dendearts.com/blog/list-of-cartwheel-progressions-from-beginner-to-hardcore/
 
 ### How to Aú
 

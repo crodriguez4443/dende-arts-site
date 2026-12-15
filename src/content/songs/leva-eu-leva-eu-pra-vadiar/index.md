@@ -24,12 +24,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Uma sintonia boa<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Uma sintonia boa<br>
 Não pode nos separar<br>
 Berimbau é quem me leva<br>
 E me guia em tudo lugar<br><br>
@@ -88,7 +88,7 @@ Mas se ando pelo mundo<br>
 Toca aê, o berimbau com dendê<br>
 Leva eu pra vadiar<br>
 Toca o berimbau aê</strong></td>
-        <td>A good tune<br>
+<td>A good tune<br>
 You can't separate us<br>
 Berimbau is the one who takes me<br>
 And guides me everywhere<br><br>
@@ -147,7 +147,7 @@ It's playing capoeira<br><br>
 Play the berimbau with dendê<br>
 Take me to play<br>
 Play berimbau aê</strong></td>
-    </tr>
+</tr>
 </table>
 
 <figcaption>

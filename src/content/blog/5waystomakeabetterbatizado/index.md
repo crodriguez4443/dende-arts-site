@@ -35,7 +35,7 @@ excerpt: "Discover 5 actionable strategies to create a more engaging and memorab
 type: "blog-article"
 ---
 
-[![Capoeira Batizado, roda, capoeira, brazil](images/Chris-136-1024x683.jpg)](https://dendearts.com/wp-content/uploads/2017/04/Chris-136.jpg)
+![Capoeira Batizado, roda, capoeira, brazil](images/Chris-136-1024x683.jpg)
 
 ## SOME BACKGROUND
 

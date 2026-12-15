@@ -14,7 +14,7 @@ Wrist pain or discomfort during a handstand is very common. In general, if you f
 
 The first reason you feel pain in your wrists is that you're loading the wrists with more than they wrists can handle. This could be over-training the wrist until it's too fatigued to work without pain. Or you are working in a range of motion that you are weak in, causing inflammation and pain.
 
-[![](images/IMG_4954-1-1024x768.jpg)](https://dendearts.com/wp-content/uploads/2021/05/IMG_4954-1-scaled.jpg)
+![](images/IMG_4954-1-1024x768.jpg)
 
 ### Excessive amount of pressure on the wrists
 
@@ -22,19 +22,19 @@ The main way to avoid overexertion is to set a limit on the amount of practice y
 
 Avoid overexerting your wrists by doing handstands in a way that limits the load on your wrists. You can do that by doing handstands against the wall with your chest to the wall. Another great alternative for beginners is to do handstands with your feet on a chair (or other elevated surface). This dramatically reduces the weight you are putting on your wrist, allowing you to comfortably train. The lower your place your feet, the less weight you put onto your wrists.
 
-[![](images/IMG_4990-1024x473.png)](https://dendearts.com/wp-content/uploads/2021/05/IMG_4990.png)
+![](images/IMG_4990-1024x473.png)
 
 ### Poor Range of motion
 
 Handstands requires at least 90 degrees in wrist extension and near 180 degrees of shoulder flexion.
 
-[![](images/IMG_4989-1024x473.png)](https://dendearts.com/wp-content/uploads/2021/05/IMG_4989.png)
+![](images/IMG_4989-1024x473.png)
 
 If you have poor shoulder mobility, the wrists will in most cases go beyond 90 degrees to compensate for the stiff shoulders. This commonly creates the "banana handstand", where the spine extends to compensate for the poor shoulder range of motion.
 
-[![](images/IMG_4987-1024x473.png)](https://dendearts.com/wp-content/uploads/2021/05/IMG_4987.png)
+![](images/IMG_4987-1024x473.png)
 
-[![](images/IMG_5001-1024x473.png)](https://dendearts.com/wp-content/uploads/2021/05/IMG_5001.png)
+![](images/IMG_5001-1024x473.png)
 
 Examples of banana handstand position, and correct handstand position.
 
@@ -72,7 +72,7 @@ Although it might be scarier to handstand on a hard surface, it is safer for you
 
 Handstands depend so much on having near 180 degrees of shoulder flexion! Like we mentioned, if you have poor shoulder flexion, then the handstand will not be straight, and your wrists will compensate by extending into more extreme extension. The more we extend at the wrists, the higher the chance of injury. this is why it's so important to improve our shoulder overhead flexion.
 
-[![](images/4BA3A12A-4DC9-4B3B-AA66-B284E76B32EC-1024x1024.png)](https://dendearts.com/wp-content/uploads/2021/05/4BA3A12A-4DC9-4B3B-AA66-B284E76B32EC.png)
+![](images/4BA3A12A-4DC9-4B3B-AA66-B284E76B32EC-1024x1024.png)
 
 ### Butchers block to stretch the lats
 
@@ -127,7 +127,7 @@ The variations below are meant to accomplish one main goal. Increase the amount 
 
 One of the most beginner friendly handstand regressions is to elevate the feet on a surface. This variation decreases the amount of weight on your wrists. Sometimes we can have sufficient flexibility in the wrists to get into 90 degree, but the weight of our bodies is more than our wrists can handle. This can causes pain.
 
-[![](images/IMG_4990-1-1024x473.png)](https://dendearts.com/wp-content/uploads/2021/05/IMG_4990-1.png)
+![](images/IMG_4990-1-1024x473.png)
 
 By lowering the weight on our wrists we can make it easier to do our handstands comfortably. If you feel more than 1 or 2 (on a pain scale of 1 - 10), then this position might still be too advanced for you. Instead, lower your feet down onto a lower surface. The lower the surface, the less pressure you will be placing on your wrists. As your wrists get stronger, place your feet up on higher surfaces.
 
@@ -135,7 +135,7 @@ By lowering the weight on our wrists we can make it easier to do our handstands 
 
 Sometimes I joke with my students by calling this the hypotenous. This is because of your position relative to the wall. You will be doing a handstand on the wall, with a minor change. You want to be 1 or 2 feet away from the wall. This will do two things.
 
-[![](images/IMG_4991-1024x473.png)](https://dendearts.com/wp-content/uploads/2021/05/IMG_4991.png)
+![](images/IMG_4991-1024x473.png)
 
 The first is that you will decrease the amount of extension in your wrists. For some people this is enough to eliminate all pain in their wrists. The next reason is that we can practice our handstand posture and maintain a straight posture while leaning on the wall. This will be difficult to see so grab a friend to help you or record yourself. You can check out the recording and see if your body is not straight.
 

@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Quando o Céu fica escuro<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Quando o Céu fica escuro<br>
 E a vida diz não<br>
 Quando tudo parece sem solução<br>
 Escute o tambor no seu coração<br>
@@ -54,7 +54,7 @@ Escute o tambor<br>
 <strong>Êee ôoo</strong><br>
 <br>
 Escute o tambor</td>
-        <td>When the sky gets dark<br>
+<td>When the sky gets dark<br>
 And life says no<br>
 When it seems there is no solution<br>
 Listen to the drum in your heart<br>
@@ -88,7 +88,7 @@ Listen to the drum<br>
 <strong>Êee ôoo</strong><br>
 <br>
 Listen to the drum</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Mestre Toni Vargas

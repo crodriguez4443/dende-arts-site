@@ -10,74 +10,74 @@ layout: "blog-post-layout.njk"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Meu berimbau<br>
-            Instrumento genial<br>
-            Meu berimbau<br>
-            Você é fenomenal<br>
-            <br>
-            <strong>Meu berimbau<br>
-            Instrumento genial<br>
-            Meu berimbau<br>
-            Você é fenomenal</strong><br>
-            <br>
-            Berimbau<br>
-            Instrumento que tem som<br>
-            Toca a paz e toca a guerra<br>
-            E também chula de amor<br>
-            <br>
-            Entro na roda<br>
-            Logo vou me encaminhando<br>
-            Com a baqueta e arruela<br>
-            A minha chula eu vou cantando<br>
-            <br>
-            Meu berimbau<br>
-            Instrumento genial<br>
-            Meu berimbau<br>
-            Você é fenomenal<br>
-            <br>
-            <strong>Meu berimbau<br>
-            Instrumento genial<br>
-            Meu berimbau<br>
-            Você é fenomenal</strong>
-        </td>
-        <td>
-            My berimbau<br>
-            Brilliant instrument<br>
-            My berimbau<br>
-            You are phenomenal<br>
-            <br>
-            <strong>My berimbau<br>
-            Brilliant instrument<br>
-            My berimbau<br>
-            You are phenomenal</strong><br>
-            <br>
-            Berimbau<br>
-            Instrument that has sound<br>
-            Plays peace and plays war<br>
-            And also chulas of love<br>
-            <br>
-            I get in the wheel<br>
-            Soon I am going<br>
-            With my drumstick and washer<br>
-            My chula I'm singing<br>
-            <br>
-            My berimbau<br>
-            Brilliant instrument<br>
-            My berimbau<br>
-            You are phenomenal<br>
-            <br>
-            <strong>My berimbau<br>
-            Brilliant instrument<br>
-            My berimbau<br>
-            You are phenomenal</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Meu berimbau<br>
+Instrumento genial<br>
+Meu berimbau<br>
+Você é fenomenal<br>
+<br>
+<strong>Meu berimbau<br>
+Instrumento genial<br>
+Meu berimbau<br>
+Você é fenomenal</strong><br>
+<br>
+Berimbau<br>
+Instrumento que tem som<br>
+Toca a paz e toca a guerra<br>
+E também chula de amor<br>
+<br>
+Entro na roda<br>
+Logo vou me encaminhando<br>
+Com a baqueta e arruela<br>
+A minha chula eu vou cantando<br>
+<br>
+Meu berimbau<br>
+Instrumento genial<br>
+Meu berimbau<br>
+Você é fenomenal<br>
+<br>
+<strong>Meu berimbau<br>
+Instrumento genial<br>
+Meu berimbau<br>
+Você é fenomenal</strong>
+</td>
+<td>
+My berimbau<br>
+Brilliant instrument<br>
+My berimbau<br>
+You are phenomenal<br>
+<br>
+<strong>My berimbau<br>
+Brilliant instrument<br>
+My berimbau<br>
+You are phenomenal</strong><br>
+<br>
+Berimbau<br>
+Instrument that has sound<br>
+Plays peace and plays war<br>
+And also chulas of love<br>
+<br>
+I get in the wheel<br>
+Soon I am going<br>
+With my drumstick and washer<br>
+My chula I'm singing<br>
+<br>
+My berimbau<br>
+Brilliant instrument<br>
+My berimbau<br>
+You are phenomenal<br>
+<br>
+<strong>My berimbau<br>
+Brilliant instrument<br>
+My berimbau<br>
+You are phenomenal</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

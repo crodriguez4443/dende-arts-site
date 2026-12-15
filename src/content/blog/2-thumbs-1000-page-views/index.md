@@ -45,7 +45,7 @@ type: "blog-article"
 
 yes... this guy =)
 
-About one year ago I created a blog section for my website and started creating articles relating to Capoeira. This year long effort has been focused on bringing light to some questions that I had about Capoeira. What is the [history](https://dendearts.com/a-brief-history-of-capoeira/) of Capoeira? What is it like being a [newbie](https://dendearts.com/i-cant-even-do-a-cartwheel/) doing Capoeira? How can we deal with issues of sexual [harassment](https://dendearts.com/sexual-misconduct/) in our sport? What are the origins of [Mestre Suassuna](https://dendearts.com/video-the-biography-of-mestre-suassuna/)? And more.
+About one year ago I created a blog section for my website and started creating articles relating to Capoeira. This year long effort has been focused on bringing light to some questions that I had about Capoeira. What is the [history](/blog/a-brief-history-of-capoeira/) of Capoeira? What is it like being a [newbie](/blog/i-cant-even-do-a-cartwheel/) doing Capoeira? How can we deal with issues of sexual [harassment](/blog/sexual-misconduct/) in our sport? What are the origins of [Mestre Suassuna](/blog/video-the-biography-of-mestre-suassuna/)? And more.
 
 I installed Google Analytics to my page shortly after creating my blog to keep track of progress and the numbers at the beginning were pretty sad. Nobody seemed to know I existed and i was worried this effort was for nothing. Now after dozens of posts I can safely say that it wasn’t for nothing. The Capoeira 101 Blog is ranked #10 on Google for Capoeira blogs, and last month the blog received 1000 views!
 

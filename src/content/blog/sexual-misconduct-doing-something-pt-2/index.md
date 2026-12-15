@@ -40,7 +40,7 @@ excerpt: "This article delves into the ongoing issue of sexual misconduct within
 type: "blog-article"
 ---
 
-2017 was undoubtedly the year when the house of cards came crashing down on all sorts of sexual misconduct. Cosby and Weinstein are just a few of the names brought up in the discussion. I made an earlier [post](https://dendearts.com/sexual-misconduct/) at the end of 2017 talking about some of the efforts being made in the world of Capoeira.
+2017 was undoubtedly the year when the house of cards came crashing down on all sorts of sexual misconduct. Cosby and Weinstein are just a few of the names brought up in the discussion. I made an earlier [post](/blog/sexual-misconduct/) at the end of 2017 talking about some of the efforts being made in the world of Capoeira.
 
 A few friends put together a survey and some of their initial findings have been compiled in a very easy to read [infographic](https://arodaunida.wordpress.com/). The surveys asked question to both men and women all over the world about the topic of sexual harassment that they have witnessed or encountered. The findings I think are very interesting and I wanted to highlight some things.
 

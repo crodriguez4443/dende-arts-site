@@ -25,12 +25,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Vim de ilha de Maré<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Vim de ilha de Maré<br>
 No saveiro de mestre João<br>
 Fui morar lá na Preguiça<br>
 Me criei na Conceição<br>
@@ -56,7 +56,7 @@ Eu aprendi capoeira<br><br>
 <strong>Lá na rampa e no cais da Bahia</strong><br><br>
 Eu aprendi capoeira<br><br>
 <strong>Lá na rampa e no cais da Bahia</strong></td>
-        <td>I came from Ilha de Maré<br>
+<td>I came from Ilha de Maré<br>
 In master João's sloop<br>
 I went to live there in Preguiça<br>
 I grew up in Conceição<br>
@@ -82,7 +82,7 @@ I learned capoeira<br><br>
 <strong>There on the ramp and on the pier in Bahia</strong><br><br>
 I learned capoeira<br><br>
 <strong>There on the ramp and on the pier in Bahia</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

@@ -27,7 +27,7 @@ These lessons were spontaneous - well described by M. Leopoldina, who met a loca
 
 <figure>
 
-[![](images/M.-Leopoldina.jpg)](https://dendearts.com/wp-content/uploads/2020/12/M.-Leopoldina.jpg)
+![](images/M.-Leopoldina.jpg)
 
 <figcaption>
 

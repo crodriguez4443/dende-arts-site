@@ -45,7 +45,7 @@ Soooooo....
 
 There is a hierarchy of things to consider when asking what your Capoeira class will look like. First is the genre of Capoeira you're interested in, second groups available in your region, and the last is the teacher.
 
-[![](images/huge-removebg-preview.png)](https://dendearts.com/wp-content/uploads/2021/04/huge-removebg-preview.png)
+![](images/huge-removebg-preview.png)
 
 ### Picking a Genre or Style
 
@@ -77,7 +77,7 @@ Most groups will say on their website if they have a dress code. If you can't fi
 
 Where you do have some flexibility is whether you wear shoes or not. Except in Angola schools. The vast majority do require shoes. In a Contemporânea or Regional school, you are free to go barefoot, or wear some kind of athletic shoes. If you're not sure about what shoe to wear, I did write an article about the best shoes for Capoeira.
 
-https://dendearts.com/the-best-shoes-for-capoeira/
+https://dendearts.com/blog/the-best-shoes-for-capoeira/
 
 I**n case you're curious, barefoot is best.** Unless you're outside on a very rough surface that will tear up your feet, I recommend going barefoot. If you have sensitive feet, then shoes might be good to start out. Over time, you want to strengthen the muscles in your feet, and an easy way to do this is by walking around the house barefoot. This has tons of benefits, such as improved proprioception and coordination.
 
@@ -87,7 +87,7 @@ Capoeira uses chords instead of belts. Chords are made of yarn, but can also be 
 
 If you're unfamiliar with the Capoeira graduation system, below is a link to another article that explains the system in full detail.
 
-https://dendearts.com/the-capoeira-belt-system-explained-by-a-capoeira-teacher/
+https://dendearts.com/blog/the-capoeira-belt-system-explained-by-a-capoeira-teacher/
 
 It's not uncommon for graduated students to lead the warmup or teach some classes. Graduated students is a term used for more advanced students. What defines a graduated student will vary from school to school. But in general this means that the teacher trusts the student enough to have a leadership role.
 

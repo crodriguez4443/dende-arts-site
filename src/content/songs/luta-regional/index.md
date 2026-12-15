@@ -16,12 +16,12 @@ type: "song-post"
 
 <figure>
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Quando seu Bimba criou a regional<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Quando seu Bimba criou a regional<br>
 Com dois pandeiros e um só berimbau<br>
 Subiu no ringue e fez acontecer<br>
 A regional do seu Bimba é pra valer<br>
@@ -59,7 +59,7 @@ Cuidado moço com o tombo da ladeira<br><br>
 <strong>Cabra caiu na capoeira</strong><br><br>
 O mestre Bimba foi bamba na capoeira<br><br>
 <strong>Cabra caiu na capoeira</strong></td>
-        <td>When Mr. Bimba created the regional<br>
+<td>When Mr. Bimba created the regional<br>
 With two tambourines and a single berimbau<br>
 He got in the ring and made it happen<br>
 Mr. Bimba's regional is for real<br>
@@ -97,7 +97,7 @@ Take care of the tumble of the slope<br><br>
 <strong>Tough guy fell in capoeira</strong><br><br>
 Mestre Bimba was great at capoeira<br><br>
 <strong>Tough guy fell in capoeira</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Marquinho Coreba

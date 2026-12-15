@@ -82,11 +82,11 @@ The intensity is very important because 20 kicks at 100% your power will gas you
 
 Learn to throw kicks and esquiva directly after. And learn to kick out of esquivas. For example, Armada + esquiva baixa. As soon as you throw the kick, you duck down into esquiva baixa. This is a very simple sequence that will build your legs, improve your coordination, and it will be directly applicable in the roda. Every day do 40-60 kicks with an esquiva at the end. Do this at a low to moderate intensity. This will take you about 10 minutes and will keep your body moving smoothly. 
 
-> **[If you don’t know the names of all the basic movements, Here is an article about the most fundamental Capoeira movements](https://dendearts.com/list-of-fundamental-capoeira-movements/)**[.](https://dendearts.com/list-of-fundamental-capoeira-movements/)
+> **[If you don’t know the names of all the basic movements, Here is an article about the most fundamental Capoeira movements](/blog/list-of-fundamental-capoeira-movements/)**[.](/blog/list-of-fundamental-capoeira-movements/)
 
-[CLICK HERE!](https://dendearts.com/list-of-fundamental-capoeira-movements/)
+[CLICK HERE!](/blog/list-of-fundamental-capoeira-movements/)
 
-[](https://dendearts.com/list-of-fundamental-capoeira-movements/)
+[](/blog/list-of-fundamental-capoeira-movements/)
 
 Lastly, don’t forget to warm up before a training session and to stretch after training. These two small details take some time to do, but do a great deal in terms of your overall health. Warming up will reduce risk of injury and allow you to play for years to come. Stretching after class will help improve the ranges of motion you just worked in, improving your technique.
 

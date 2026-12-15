@@ -954,3 +954,41 @@ main#main { display: block; }
 .pg-song__tag[data-tag="advanced"] { background: var(--ink-900); color: var(--amber-500); }
 @media (max-width: 900px) { .pg-songs { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { .pg-song { grid-template-columns: 36px 1fr; } .pg-song__n { width: 36px; height: 36px; } .pg-song__tags { grid-column: 2; justify-content: flex-start; } }
+
+/* Revisión dic 2026 */
+.pg-song__tag { font-size: 12px; }
+/* Tarjeta grande del pantalón (home): la foto va debajo del texto y nunca lo tapa */
+.hm-big { min-height: 0; padding-bottom: 0; }
+.hm-big > :not(img):not(svg) { position: relative; z-index: 2; }
+.hm-big img { position: relative; right: auto; bottom: auto; display: block; align-self: flex-end; width: 84%; max-width: 420px; margin: auto -4% -40px auto; padding-top: 16px; }
+@media (max-width: 640px) { .hm-big img { width: 90%; margin: 8px auto -32px; align-self: center; } }
+@media (max-width: 640px) { .hm-stage .hm-chip { display: none; } }
+.hm-foot h2.hm-foot__h { margin: 0 0 16px; font: 700 14px/20px var(--font-sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-strong); }
+#cart-sidebar .cart-header .cart-title { font: 800 24px/30px var(--font-sans); color: var(--ink-900); margin: 0; }
+/* Home en tablet/móvil: banda del blog apilada, Playbook después del texto, precios de grupos legibles */
+@media (max-width: 900px) {
+  .hm-blog { grid-template-columns: 1fr; justify-items: start; gap: 24px; }
+  .hm-guide > .hm-playbook { order: 2; position: static; justify-items: stretch; }
+  .hm-playbook .dd-tilt { width: 100%; max-width: 420px; justify-self: center; }
+  .hm-playbook .hm-waitlist { width: 100%; max-width: 420px; justify-self: center; }
+}
+@media (max-width: 640px) {
+  .hm-playbook__stage { padding: 20px; }
+  .hm-price:nth-child(2), .hm-price:nth-child(3) { margin-left: 0; }
+  .hm-price { padding: 20px 22px; }
+  .hm-price span { max-width: 60%; }
+  .hm-foot { padding-top: 64px; }
+}
+.pg-featured__img { object-position: center 30%; }
+@media (max-width: 1080px) {
+  .pg-ben { grid-template-columns: 1fr 1fr; }
+  .pg-ben__c, .pg-ben__c--wide { grid-column: auto; }
+  .pg-ben__c:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 900px) {
+  .pg-collage { min-height: 0; }
+  .pg-collage img { position: relative; }
+  .pg-collage__b, .pg-collage__c, .pg-collage .hm-chip { display: none !important; }
+  .pg-collage__a { left: auto; top: auto; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; rotate: 0deg; translate: none; }
+}
+@media (max-width: 640px) { .pg-ben { grid-template-columns: 1fr; } }

@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>A onda rolou na praia<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>A onda rolou na praia<br>
 E voltou correndo ao mar<br><br>
 <strong>A onda rolou na praia<br>
 E voltou correndo ao mar</strong><br><br>
@@ -48,7 +48,7 @@ No rolê voltou a jogar<br><br>
 <strong>Capoeira balançou<br>
 No rolê voltou a jogar</strong>
 </td>
-        <td>The wave rolled on the beach<br>
+<td>The wave rolled on the beach<br>
 And ran back to the sea<br><br>
 <strong>The wave rolled on the beach<br>
 And ran back to the sea</strong><br><br>
@@ -77,7 +77,7 @@ With role returns to play<br><br>
 <strong>Capoeira swings<br>
 With role returns to play</strong>
 </td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

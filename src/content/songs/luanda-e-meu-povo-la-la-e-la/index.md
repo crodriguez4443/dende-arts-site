@@ -14,12 +14,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Luanda ê, meu povo<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Luanda ê, meu povo<br>
 Luanda em Pará<br>
 Teresa samba deitada<br>
 Marina samba de pé<br>
@@ -85,7 +85,7 @@ Oh, laê<br>
 
 Oh, laê<br>
 <strong>La la ê la</strong></td>
-        <td>Luanda, my people<br>
+<td>Luanda, my people<br>
 Luanda in Pará<br>
 Teresa sambas lying down<br>
 Marina sambas standing<br>
@@ -151,7 +151,7 @@ La la ê la<br><br>
 
 Oh, laê<br>
 La la ê la</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Unknown

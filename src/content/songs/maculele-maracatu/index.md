@@ -24,12 +24,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Quando meu filho nascer<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Quando meu filho nascer<br>
 Vou perguntar pra parteira<br>
 O que é que meu filho vai ser<br>
 Meu filho vai ser capoeira<br><br>
@@ -41,7 +41,7 @@ Fui na Bahia comer caruru<br>
 <strong>Maculelé, maracatu</strong><br><br>
 Vim comer caru e não como angu<br>
 <strong>Maculelé, maracatu</strong></td>
-        <td>When my son is born<br>
+<td>When my son is born<br>
 I'll ask the midwife<br>
 What will my son be<br>
 My son will be capoeira<br><br>
@@ -53,7 +53,7 @@ I went to Bahia to eat caruru<br>
 <strong>Maculelé, maracatu</strong><br><br>
 I came to eat caru and I don't eat angu<br>
 <strong>Maculelé, maracatu</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
     Author: Unknown

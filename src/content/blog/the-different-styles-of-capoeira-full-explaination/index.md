@@ -40,11 +40,11 @@ type: "blog-article"
 
 The three main styles of Capoeira that are available today for people to learn are Angola, Regional, and Contemporânea. The largest of three is Contemporânea which borrows elements from Angola and Regional, and is the newest of the three. Regional is the second youngest starting in the 1920's by Mestre Bimba. And Capoeira Angola is an older and more traditional form of Capoeira, most strongly associated with the Capoeira from Salvador, Bahia.
 
-[For a look at the origin of Capoeira pre 1900 all the way to before the African diaspora, check out my post here.](https://dendearts.com/what-is-the-origin-of-capoeira/)
+[For a look at the origin of Capoeira pre 1900 all the way to before the African diaspora, check out my post here.](/blog/what-is-the-origin-of-capoeira/)
 
 ### Capoeira Angola - Codified in the early 1900's
 
-[![](images/capo-angola-1-1024x414.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/capo-angola-1-scaled.jpeg)
+![](images/capo-angola-1-1024x414.jpeg)
 
 Capoeira Angola is played low to the ground. The movements are generally more theatrical and players rely on their wit and trickery to outdo their opponents. Angola emphasizes tradition, African heritage, and music far more than the other two styles. Most Angoleiros attempt to maintain the traditions of Capoeira and take pride in preserving the Afro-Brazilian art.
 
@@ -68,7 +68,7 @@ The goal of preserving the style of Capoeira does not mean that there is no grow
 
 ### Capoeira Regional - Created 1920-30's
 
-[![](images/Regional.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/Regional.jpeg)
+![](images/Regional.jpeg)
 
 Regional is the first widespread systemization of Capoeira as a martial art in an academic setting. The game of regional is more powerful, martial, and upright than Angola. There is much less of the theatricality you might see in Angola, and all these differences stem from the system developed by Mestre Bimba.
 
@@ -92,7 +92,7 @@ Today, Mestre Nenel preserves the legacy of Capoeira Regional. There are few "Re
 
 ### Capoeira Contemporânea - 1950's to today
 
-[![](images/capoeira-contemporanea-copy-1024x678.png)](https://dendearts.com/wp-content/uploads/2021/04/capoeira-contemporanea-copy.png)
+![](images/capoeira-contemporanea-copy-1024x678.png)
 
 Contemporânea schools are defined by their evolution on the art of Capoeira. They take elements of Angola and Regional, and incorporate them into their unique style. Acrobatics, grappling, and advanced floreios are some concepts that have been added by various Contemporânea school. Unlike Judo, where a centralized body controls every school through certifications and curriculum, Capoeira schools operate almost completely independently. This means that most schools have the freedom to experiment and grow in a way that is unique.
 
@@ -104,7 +104,7 @@ Some larger contemporânea schools like Capoeira Brasil and Cordão de Ouro main
 
 ### Contemporânea is a contemporary take on Capoeira
 
-[My full explanation of Capoeira provides a broad overview of the art for people interested in learning more.](https://dendearts.com/what-is-capoeira-the-best-damn-online-explanation/)
+[My full explanation of Capoeira provides a broad overview of the art for people interested in learning more.](/blog/what-is-capoeira-the-best-damn-online-explanation/)
 
 Contemporânea is exactly what it sounds like; A more contemporary take on the art of Capoeira. It's a wide bucket that encompasses close to all the schools available to train with today. If you search for a Capoeira school today, there is a 90% chance that the first one you see is contemporanea and not Angola or Regional.
 
@@ -138,9 +138,9 @@ The best thing you can do when looking into Capoeira styles is to search on yout
 
 ## Capoeira in Slavery 1500 - 1800's - No Clearly Defined Style
 
-[![](images/old-capoeira-1024x709.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/old-capoeira.jpeg)
+![](images/old-capoeira-1024x709.jpeg)
 
-If Capoeira was created by African slaves in Brazil (this is the most common hypothesis on [the origin of Capoeira](https://dendearts.com/what-is-the-origin-of-capoeira/)), then what did it look like?
+If Capoeira was created by African slaves in Brazil (this is the most common hypothesis on [the origin of Capoeira](/blog/what-is-the-origin-of-capoeira/)), then what did it look like?
 
 This is the million dollar question for Capoeira and there are few records on the topic. The Portuguese government burned all documents they could regarding slavery, meaning there is little left to reference. With the references we do have, it seems likely that Capoeira was a type of African N'golo. A ritual battle where two men would settle a dispute (or fight) over marriage rights. For example, in some West African cultures, the winner of an N'golo can choose a bride of his choosing without paying a dowry.
 
@@ -158,7 +158,7 @@ Mestre Bimba (creator of the Regional style) comments that the Capoeira of this 
 
 ## Capoeira used by the Gangs of Rio 1800's - Armed Street Combat
 
-[![](images/capoeira-maltas.jpeg)](https://dendearts.com/wp-content/uploads/2021/04/capoeira-maltas.jpeg)
+![](images/capoeira-maltas.jpeg)
 
 The Capoeira found in Rio de Janeiro was closely connected with the many maltas (gangs) that existed in the late 1800s to the early 1900s. Capoeiristas were people who could be used as armed enforcers, with many of them keeping knives, switchblades, and other weapons on their person. This Capoeira was a martial art for the streets. The violence became so brutal, the Brazilian government decided to crack down on these maltas and extinguished them.
 
@@ -178,7 +178,7 @@ The stigma with Capoeira de Rua is that it's less refined and more violent than 
 
 ## The Growth of Academies and Styles
 
-[An invention of Mestre Bimba that changed the Capoeira world, was the Capoeira academy. Up until that pointe were no schools for Capoeira and training was a very informal things. Y](https://dendearts.com/how-capoeira-classes-have-changed-1900-2020/)ou might receive lessons from a teacher, but on a schedule of any kind.
+[An invention of Mestre Bimba that changed the Capoeira world, was the Capoeira academy. Up until that pointe were no schools for Capoeira and training was a very informal things. Y](/blog/how-capoeira-classes-have-changed-1900-2020/)ou might receive lessons from a teacher, but on a schedule of any kind.
 
 With the creation of academies, teachers from the same group began developing their own unique styles. A good example is Abada and Movimento Novo. Both grew from Senzala, a mostly Regional group. But ABADA and Movimento Novo have completely different styles that any novice can notice. Mestre Bimba and the Angola Mestres of the early 20th century created much of the foundation for these movements, teachings, and rituals, however it was the teacher that came after them that made them into the styles we see today.
 
@@ -192,7 +192,7 @@ ABADA Capoeira
 
 ### The basic Capoeira movements for beginners
 
-Every school and every styles has for the most part a foundation of similar movements. There will be of course some differences, but if you are new it's very important to know the basics. There are 10 basic movements you should know as a beginner that you should know. For video tutorials and tips on how to do these kicks, check out my in deep dive into [Capoeira movements for beginners](https://dendearts.com/10-basic-capoeira-movements-for-beginners/).
+Every school and every styles has for the most part a foundation of similar movements. There will be of course some differences, but if you are new it's very important to know the basics. There are 10 basic movements you should know as a beginner that you should know. For video tutorials and tips on how to do these kicks, check out my in deep dive into [Capoeira movements for beginners](/blog/10-basic-capoeira-movements-for-beginners/).
 
 The basic Capoeria movements include:
 

@@ -13,25 +13,25 @@ excerpt: "Mãe Amanha eu vou Mãe amanha chego lá"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>
-            Mãe Amanha eu vou<br>
-            Mãe amanha chego lá<br><br>
-            <strong>Mãe Amanha eu vou<br>
-            Mãe amanha chego lá</strong><br><br>
-            There is lots of room for improvisation as seen in the video below.
-        </td>
-        <td>
-            Mom tomorrow I'm going<br>
-            Mom, I'll be there tomorrow<br><br>
-            <strong>Mom tomorrow I'm going<br>
-            Mom, I'll be there tomorrow</strong>
-        </td>
-    </tr>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>
+Mãe Amanha eu vou<br>
+Mãe amanha chego lá<br><br>
+<strong>Mãe Amanha eu vou<br>
+Mãe amanha chego lá</strong><br><br>
+There is lots of room for improvisation as seen in the video below.
+</td>
+<td>
+Mom tomorrow I'm going<br>
+Mom, I'll be there tomorrow<br><br>
+<strong>Mom tomorrow I'm going<br>
+Mom, I'll be there tomorrow</strong>
+</td>
+</tr>
 </table>
 
 <figcaption>

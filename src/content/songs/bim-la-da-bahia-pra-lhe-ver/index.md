@@ -15,12 +15,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Tava la no alto da ribeira,<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Tava la no alto da ribeira,<br>
 Na Bahia que e terra de muito axe,<br>
 Minha mãe e uma grande lavadeira,<br>
 O meu pai usa perneira,<br>
@@ -64,7 +64,7 @@ mas eu vim<br><br>
 Vim la da Bahia pra lhe ver<br>
 Vim la da Bahia pra lhe ver<br>
 Pra lhe ver, pra lhe ver, pra lhe ver, pra lhe ver</strong></td>
-        <td>I was there at the top of the river,<br>
+<td>I was there at the top of the river,<br>
 In Bahia, which is a land of great axe (energy),<br>
 My mother is a great laundress,<br>
 My father wears gaiters,<br>
@@ -108,7 +108,7 @@ but I came<br><br>
 I came from Bahia to see you<br>
 I came from Bahia to see you<br>
 To see you, to see you, to see you, to see you</strong></td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 

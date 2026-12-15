@@ -65,7 +65,7 @@ A possible downside is of course that Capoeira will become more commercial with 
 
 One fear I have of Red Bull Paranaue is that it will make Capoeira vanilla. What do I mean? I wonder how Capoeira games will change as a result of this competition. Will people play more defensive? Will they be encouraged to do more or less takedowns? The point is that once people know how the judges evaluate their games, they will no doubt start molding their games in a way that will increase their chances of winning. This might have the effect of making the games more homogeneous (ie. vanilla). I’m not saying this will definitely happen, but for anything you do there are ups and downs, and this is a potential downside we should watch out for.
 
-All in all, I’m very excited for Red Bull Paranaue! This competition looks so awesome and I would love to go see it next year. Watch for coverage about Red Bull Paranaue on my [blog](https://dendearts.com/blog/capoeira101), and you can also look at the official page on Red Bull’s [website](https://www.redbull.com/br-pt/events/red-bull-paranaue).
+All in all, I’m very excited for Red Bull Paranaue! This competition looks so awesome and I would love to go see it next year. Watch for coverage about Red Bull Paranaue on my [blog](/blog/), and you can also look at the official page on Red Bull’s [website](https://www.redbull.com/br-pt/events/red-bull-paranaue).
 
 #mc\_embed\_signup{background:#fff; clear:left; font:14px Helvetica,Arial,sans-serif; } /\* Add your own MailChimp form style overrides in your site stylesheet or in this style block. We recommend moving this block and the preceding CSS link to the HEAD of your HTML file. \*/
 

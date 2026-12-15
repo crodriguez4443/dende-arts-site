@@ -25,12 +25,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Iê!!!<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Iê!!!<br>
 Menino quem foi seu mestre<br>
 Meu mestre foi Salomão<br>
 Andava de pé pra cima, ai meu deus<br>
@@ -42,7 +42,7 @@ o segredo de Sao Cosme<br>
 só quem sabe e São Damião, camará...<br><br>
 ie via meu mestre<br>
 Iê viva meu mestre camará</td>
-        <td>Iê!!!<br>
+<td>Iê!!!<br>
 Boy who was your master<br>
 My master was Solomon<br>
 He walked with his feet in the air (implying a handstand), oh my god<br>
@@ -54,7 +54,7 @@ the secret of san cosme<br>
 only those who know and São Damião, comrade…<br><br>
 long live my mestre<br>
 long live my mestre my friend</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: unknown

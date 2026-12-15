@@ -34,12 +34,12 @@ type: "song-post"
 
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>O meu berimbau de ouro, minha mãe, eu deixei no Gantois<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>O meu berimbau de ouro, minha mãe, eu deixei no Gantois<br>
 O meu berimbau de ouro, minha mãe, eu deixei no Gantois<br>
 É um gunga bem falante que dá gosto de tocar<br>
 Eu deixei com Menininha para ela abençoar<br>
@@ -50,7 +50,7 @@ Vou buscar meu berimbau que deixei no Gantois, ha ha!<br><br>
 Ê a capoeira<br>
 <b>Ê a capoeira, camará</b>
 </td>
-        <td>My gold berimbau, my mother, I left at Gantois<br>
+<td>My gold berimbau, my mother, I left at Gantois<br>
 My gold berimbau, my mother, I left at Gantois<br>
 It's a very talkative gunga that's a pleasure to play<br>
 I left it with Menininha for her to bless<br>
@@ -60,7 +60,7 @@ Long live my God<br>
 Hey, my God, comrade<br><br>
 Eh capoeira<br>
 Iê capoeira, comrade</td>
-    </tr>
+</tr>
 </table>
 <figcaption>
 Author: Mestre Acordeon

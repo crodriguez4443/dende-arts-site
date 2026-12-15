@@ -16,12 +16,12 @@ type: "song-post"
 ---
 
 <table class="capoeira-table">
-    <tr class="header-row">
-        <th>Portuguese</th>
-        <th>English</th>
-    </tr>
-    <tr>
-        <td>Eu fui na mata pegar<br>
+<tr class="header-row">
+<th>Portuguese</th>
+<th>English</th>
+</tr>
+<tr>
+<td>Eu fui na mata pegar<br>
 Madeira pro meu gunga fazer<br>
 Esperei quinze dias secar<br>
 Pra depois preparar<br>
@@ -31,8 +31,8 @@ Madeira pro meu gunga fazer<br>
 Esperei quinze dias secar<br>
 Pra depois preparar<br>
 Berimbau pra você</strong>
-        </td>
-        <td>I went to the woods to get<br>
+</td>
+<td>I went to the woods to get<br>
 Wood to make my gunga<br>
 I waited fifteen days for it to dry<br>
 To then prepare<br>
@@ -42,8 +42,8 @@ Wood to make my gunga<br>
 I waited fifteen days for it to dry<br>
 To then prepare<br>
 A berimbau for you</strong>
-        </td>
-    </tr>
+</td>
+</tr>
 </table>
 <figcaption>
 Author: Unknown
