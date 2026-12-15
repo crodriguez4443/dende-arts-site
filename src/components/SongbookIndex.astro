@@ -1,0 +1,192 @@
+---
+// Índice del songbook (rediseño 2026), compartido por /songbook/ y /songbook/page-N/.
+// Todas las canciones quedan en el HTML (las de otras páginas, ocultas) para que
+// los filtros de nivel, la búsqueda y la paginación funcionen sin recargar.
+import Rings from './Rings.astro';
+
+interface Props {
+  sorted: any[];
+  currentPage: number;
+  totalPages: number;
+  pageSize: number;
+}
+const { sorted, currentPage, totalPages, pageSize } = Astro.props;
+const BASE_URL = '/songbook/';
+const getSlug = (id: string) => id.split('/')[0];
+const pageUrl = (p: number) => (p === 1 ? BASE_URL : `${BASE_URL}page-${p}/`);
+const sliceStart = (currentPage - 1) * pageSize;
+const sliceEnd = sliceStart + pageSize;
+const VISIBLE_TAGS = ['beginner', 'intermediate', 'advanced', 'ladainha'];
+const filterTabs = ['All', 'Beginner', 'Intermediate', 'Advanced', 'Ladainha'];
+const count = (tag: string) => sorted.filter((s: any) => (s.data.tags || []).some((t: string) => t.toLowerCase() === tag)).length;
+---
+<div class="hm-page" data-theme="light">
+  <section class="pg-hero-sm" data-parallax>
+    <Rings class="hm-rings" />
+    <div class="hm-wrap">
+      <p class="hm-eyebrow hm-rise" style="--d:0">Capoeira songbook{currentPage > 1 && ` · Page ${currentPage}`}</p>
+      <h1 class="hm-hero__title hm-rise" style="--d:1">Find songs, learn the meaning and practice on your own.</h1>
+      <p class="hm-hero__sub hm-rise" style="--d:2">{sorted.length} corridos, ladainhas and quadras with Portuguese lyrics, English translations and videos.</p>
+      <form class="pg-search hm-rise" style="--d:3" role="search" id="songSearch">
+        <label class="hm-sr" for="songQ">Search songs</label>
+        <svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>
+        <input id="songQ" class="pg-search__in" type="search" placeholder="Search by title, e.g. paranauê, Bimba, maré" autocomplete="off" />
+      </form>
+    </div>
+  </section>
+
+  <section class="hm-section" id="songs">
+    <div class="hm-wrap">
+      <div class="pg-allhead">
+        <h2 class="hm-h2" style="margin:0">All songs</h2>
+        <div class="pg-filters" role="group" aria-label="Filter songs by level">
+          {filterTabs.map((tab, i) => (
+            <button type="button" class="pg-chipbtn cat-tab" data-category={tab.toLowerCase()} data-on={i === 0 ? '1' : '0'} aria-pressed={i === 0 ? 'true' : 'false'}>
+              {tab}{i > 0 && <small>{count(tab.toLowerCase())}</small>}
+            </button>
+          ))}
+        </div>
+      </div>
+      <p class="hm-quiet" role="status" id="songStatus"></p>
+      <div class="pg-songs" id="songs-grid" data-page-size={pageSize} data-initial-page={currentPage} data-base-url={BASE_URL}>
+        {sorted.map((song: any, i: number) => {
+          const visibleTags = (song.data.tags || []).filter((t: string) => VISIBLE_TAGS.includes(t.toLowerCase()));
+          const onThisPage = i >= sliceStart && i < sliceEnd;
+          return (
+            <a
+              href={`/songbook/${getSlug(song.id)}/`}
+              class="pg-song song-list-item"
+              data-tags={visibleTags.map((t: string) => t.toLowerCase()).join(',')}
+              data-search={song.data.title.toLowerCase()}
+              hidden={!onThisPage}
+            >
+              <span class="pg-song__n song-number">{onThisPage ? i + 1 : ''}</span>
+              <span class="pg-song__t">{song.data.title}</span>
+              {visibleTags.length > 0 && (
+                <span class="pg-song__tags">
+                  {visibleTags.map((tag: string) => <span class="pg-song__tag" data-tag={tag.toLowerCase()}>{tag}</span>)}
+                </span>
+              )}
+            </a>
+          );
+        })}
+      </div>
+      <div class="pg-empty" id="songEmpty" hidden><strong>No songs match your search.</strong><span>Try a shorter word, or clear the search to see every song.</span></div>
+      <nav class="pg-morerow pg-pagination" aria-label="Pagination" id="pagination">
+        {totalPages > 1 && (
+          <>
+            {currentPage > 1 && <a href={pageUrl(currentPage - 1)} class="pg-chipbtn" data-page={currentPage - 1}>← Previous</a>}
+            {Array.from({ length: totalPages }).map((_, idx) => {
+              const p = idx + 1;
+              return p === currentPage
+                ? <span class="pg-chipbtn" data-on="1" aria-current="page">{p}</span>
+                : <a href={pageUrl(p)} class="pg-chipbtn" data-page={p}>{p}</a>;
+            })}
+            {currentPage < totalPages && <a href={pageUrl(currentPage + 1)} class="pg-chipbtn" data-page={currentPage + 1}>Next →</a>}
+          </>
+        )}
+      </nav>
+    </div>
+  </section>
+</div>
+
+<style is:global>
+  .pg-pagination { gap: 8px; }
+  .pg-pagination a { text-decoration: none; }
+  .pg-pagination [aria-current="page"] { cursor: default; }
+</style>
+
+<script>
+  const grid = document.getElementById('songs-grid') as HTMLElement | null;
+  if (grid) {
+    const PAGE_SIZE = Number(grid.dataset.pageSize) || 60;
+    const INITIAL_PAGE = Number(grid.dataset.initialPage) || 1;
+    const BASE_URL = grid.dataset.baseUrl || '/songbook/';
+    const DEFAULT_FILTER = 'all';
+    const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>('.cat-tab'));
+    const items = Array.from(grid.querySelectorAll<HTMLElement>('.song-list-item'));
+    const pagination = document.getElementById('pagination') as HTMLElement;
+    const status = document.getElementById('songStatus');
+    const empty = document.getElementById('songEmpty');
+    const search = document.getElementById('songQ') as HTMLInputElement | null;
+    const norm = (t: string) => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+
+    let activeFilter = DEFAULT_FILTER;
+    let query = '';
+    let currentPage = INITIAL_PAGE;
+
+    const isFiltered = () => activeFilter !== DEFAULT_FILTER || query !== '';
+    const getFiltered = () => items.filter((it) =>
+      (activeFilter === DEFAULT_FILTER || (it.dataset.tags || '').split(',').includes(activeFilter)) &&
+      (!query || norm(it.dataset.search || '').includes(query)));
+    const urlForPage = (page: number) => (isFiltered() ? `#page=${page}` : page === 1 ? BASE_URL : `${BASE_URL}page-${page}/`);
+
+    function renderPagination(totalPages: number) {
+      if (totalPages <= 1) { pagination.innerHTML = ''; return; }
+      const parts: string[] = [];
+      if (currentPage > 1) parts.push(`<a href="${urlForPage(currentPage - 1)}" class="pg-chipbtn" data-page="${currentPage - 1}">← Previous</a>`);
+      for (let p = 1; p <= totalPages; p++) {
+        parts.push(p === currentPage
+          ? `<span class="pg-chipbtn" data-on="1" aria-current="page">${p}</span>`
+          : `<a href="${urlForPage(p)}" class="pg-chipbtn" data-page="${p}">${p}</a>`);
+      }
+      if (currentPage < totalPages) parts.push(`<a href="${urlForPage(currentPage + 1)}" class="pg-chipbtn" data-page="${currentPage + 1}">Next →</a>`);
+      pagination.innerHTML = parts.join('');
+      if (isFiltered()) {
+        pagination.querySelectorAll<HTMLAnchorElement>('a[data-page]').forEach((a) => {
+          a.addEventListener('click', (e) => {
+            e.preventDefault();
+            currentPage = Number(a.dataset.page);
+            history.replaceState(null, '', window.location.pathname + (currentPage === 1 ? '' : `#page=${currentPage}`));
+            render();
+            document.getElementById('songs')?.scrollIntoView({ behavior: 'smooth' });
+          });
+        });
+      }
+    }
+
+    function render() {
+      const filtered = getFiltered();
+      const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+      currentPage = Math.min(Math.max(1, currentPage), totalPages);
+      items.forEach((it) => { it.hidden = true; });
+      const start = (currentPage - 1) * PAGE_SIZE;
+      const slice = filtered.slice(start, start + PAGE_SIZE);
+      slice.forEach((it, i) => {
+        it.hidden = false;
+        const num = it.querySelector('.song-number');
+        if (num) num.textContent = String(start + i + 1);
+      });
+      if (empty) empty.hidden = filtered.length > 0;
+      if (status) {
+        status.textContent = isFiltered()
+          ? `${filtered.length} song${filtered.length === 1 ? '' : 's'}${query ? ` matching “${search?.value.trim()}”` : ''}.`
+          : `Showing ${start + 1}–${start + slice.length} of ${items.length} songs.`;
+      }
+      renderPagination(totalPages);
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        tabs.forEach((t) => { t.dataset.on = t === tab ? '1' : '0'; t.setAttribute('aria-pressed', t === tab ? 'true' : 'false'); });
+        activeFilter = (tab.dataset.category || DEFAULT_FILTER).toLowerCase();
+        currentPage = isFiltered() ? 1 : INITIAL_PAGE;
+        history.replaceState(null, '', window.location.pathname);
+        render();
+      });
+    });
+    document.getElementById('songSearch')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('songs')?.scrollIntoView({ behavior: 'smooth' });
+    });
+    search?.addEventListener('input', () => {
+      query = norm(search.value.trim());
+      currentPage = isFiltered() ? 1 : INITIAL_PAGE;
+      render();
+    });
+
+    const hashMatch = window.location.hash.match(/page=(\d+)/);
+    if (hashMatch) currentPage = Number(hashMatch[1]);
+    render();
+  }
+</script>

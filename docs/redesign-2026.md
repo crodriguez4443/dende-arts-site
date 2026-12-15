@@ -7,6 +7,7 @@ Rediseño visual del sitio sobre el mismo Astro. Diseño de referencia: canvas "
 - **Estilos**: `public/css/dd.css` (tokens, componentes `dd-*`, páginas `hm-*`/`pg-*`). Se carga después de los CSS antiguos. Las reglas base solo aplican dentro de `.hm-page`, así el blog, el songbook y el checkout mantienen sus estilos.
 - **Microinteracciones**: `src/scripts/motion.ts` (entrada al hacer scroll, parallax, inclinación 3D, botones magnéticos). Se apagan con `prefers-reduced-motion` y en pantallas táctiles.
 - **Páginas rehechas**: home, `/abada-joggers/` (producto + landing unificados), `/bulk-orders/`, `/blog/` y `/blog/page-N/` (`src/components/BlogIndex.astro`), `/about/`, `/return-policy/`.
+- **Alineadas al sistema**: songbook (`src/components/SongbookIndex.astro`, con búsqueda por título), páginas de cada canción, artículos del blog (`src/pages/blog/[...slug].astro`) y los banners del Abadá (`AbadaBanner*.astro`). Mismas URLs, contenido, schema e índice.
 - **Landing**: `/abada-joggers-landing/` se eliminó y redirige con 301 a `/abada-joggers/` (`public/_redirects`; Netlify conserva el `?aff=` de Partnero).
 
 ## Conexiones que se mantienen (no cambiar sin revisar)
