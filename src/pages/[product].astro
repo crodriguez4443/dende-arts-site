@@ -7,6 +7,7 @@
 //  - Eventos GA4 + Meta: view_item / ViewContent y add_to_cart / AddToCart.
 //  - Formulario de Netlify "review-form" (lo procesa netlify/functions/add-review.js).
 //  - Buscador de talla: evento GA4 fit_finder_complete y localStorage dendeFitResult.
+import FitFinder from '../components/FitFinder.astro';
 import Layout from '../layouts/Layout.astro';
 import { Image } from 'astro:assets';
 import abadaReviewsData from '../data/abada-reviews.json';
@@ -117,14 +118,6 @@ const productSchema = {
     })),
   }),
 };
-
-const SIZE_CHART = [
-  ['XS', '26–28.5', '35.5', '11.5', '10', '4.5', '26.5'],
-  ['S', '26.5–30', '37.5', '12', '10.5', '5', '27.5'],
-  ['M', '30–33', '40', '13', '11', '5.5', '28.5'],
-  ['L', '33–36', '42.5', '13.5', '11', '5.5', '29'],
-  ['XL', '36–39.5', '45.5', '14.5', '11.5', '6', '30.5'],
-];
 
 const CLIPS = [
   { video: marquinhaVideo, poster: marquinhaPoster, handle: '@Danielimarquinha', url: 'https://www.instagram.com/danielimarquinha/', alt: 'Capoeirista in white Abadá Joggers mid-flip in a studio' },
@@ -316,54 +309,7 @@ const rings = (cls: string) => '<svg class="' + cls + '" viewBox="0 0 400 400" f
       </section>
     )}
 
-    {isAbada && (
-      <section class="hm-section" id="fit">
-        <div class="hm-wrap pg-fit">
-          <div class="pg-finder dd-reveal">
-            <p class="hm-eyebrow">Find your perfect fit</p>
-            <h2 class="hm-h2" style="margin:16px 0 12px">Two questions, one size.</h2>
-            <p class="hm-lede" style="margin-bottom:32px">Tell us your waist and how you like your pants to sit, and we’ll recommend a size.</p>
-            <div class="pg-step">
-              <label class="pg-label" for="ffWaist">1. What is your waist size? <b class="pg-waist" id="ffWaistLabel">32″</b></label>
-              <input class="pg-range" id="ffWaist" type="range" min="26" max="40" step="0.5" value="32" />
-              <div class="pg-range__ends" aria-hidden="true"><span>26″</span><span>40″</span></div>
-              <p class="hm-quiet">Wrap a measuring tape around your natural waistline, the narrowest part of your torso, usually just above the belly button. Keep it snug but not tight.</p>
-            </div>
-            <div class="pg-step" role="radiogroup" aria-labelledby="ffPrefLabel">
-              <p class="pg-label" id="ffPrefLabel">2. How do you like your fit?</p>
-              <div class="dd-size pg-prefs">
-                {[
-                  ['snug', 'Snug', 'Close to the body, athletic feel'],
-                  ['just-right', 'Just right', 'Balanced comfort and movement'],
-                  ['relaxed', 'Relaxed', 'Loose and flowy, extra room'],
-                ].map(([v, label, note]) => (
-                  <label><input type="radio" name="ff-pref" value={v} checked={v === 'just-right'} /><span><strong>{label}</strong><small>{note}</small></span></label>
-                ))}
-              </div>
-            </div>
-            <div class="pg-result">
-              <div class="pg-result__size" aria-live="polite"><span class="hm-sr">Recommended size: </span><span id="ffRec">M</span></div>
-              <div class="pg-result__txt"><strong>Your recommended size</strong><span>The waistband is elastic, so there is some flexibility in each range.</span></div>
-              <button type="button" class="dd-btn dd-btn--lg hm-mag" id="ffUse" data-state="idle"><span class="dd-btn__label">Use size M</span></button>
-            </div>
-          </div>
-          <div class="pg-chart dd-reveal" style="--i:1">
-            <h3 class="pg-chart__h">Full size chart <small>inches</small></h3>
-            <div class="pg-chart__scroll" tabindex="0" role="region" aria-label="Size chart, scrolls sideways">
-              <table class="pg-table">
-                <thead><tr><th scope="col">Size</th><th scope="col">Waist</th><th scope="col">Hip width</th><th scope="col">Thigh</th><th scope="col">Rising length</th><th scope="col">Bottom width</th><th scope="col">Inseam</th></tr></thead>
-                <tbody>
-                  {SIZE_CHART.map((r) => (
-                    <tr data-size={r[0]} data-hl={r[0] === 'M' ? '1' : '0'}><th scope="row">{r[0]}</th>{r.slice(1).map((c) => <td>{c}</td>)}</tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <p class="hm-quiet" style="margin-top:16px">Unisex cut. Not sure? Size exchanges are always accepted; return shipping is paid by the buyer.</p>
-          </div>
-        </div>
-      </section>
-    )}
+    {isAbada && <FitFinder mode="product" />}
 
     <section class="hm-reviews" id="reviews" data-theme="ink">
       <Fragment set:html={rings('hm-reviews__ring')} />
@@ -579,68 +525,18 @@ const rings = (cls: string) => '<svg class="' + cls + '" viewBox="0 0 400 400" f
     }).observe(buyRow);
   }
 
-  // ── Buscador de talla (misma lógica y evento que el FitFinder original) ──
-  const SIZES = [
-    { name: 'XS', waistMin: 26, waistMax: 28.5 },
-    { name: 'S', waistMin: 26.5, waistMax: 30 },
-    { name: 'M', waistMin: 30, waistMax: 33 },
-    { name: 'L', waistMin: 33, waistMax: 36 },
-    { name: 'XL', waistMin: 36, waistMax: 39.5 },
-  ];
-  const STORAGE_KEY = 'dendeFitResult';
-  function calculateSize(waist: number, preference: string) {
-    const matches = SIZES.filter((s) => waist >= s.waistMin && waist <= s.waistMax);
-    if (matches.length === 0) {
-      if (waist < SIZES[0].waistMin) return SIZES[0].name;
-      return SIZES[SIZES.length - 1].name;
-    }
-    if (matches.length === 1) return matches[0].name;
-    if (preference === 'relaxed') return matches[matches.length - 1].name;
-    return matches[0].name;
-  }
-  const waistEl = document.getElementById('ffWaist') as HTMLInputElement | null;
-  if (waistEl) {
-    const waistLabel = document.getElementById('ffWaistLabel');
-    const recEl = document.getElementById('ffRec');
-    const useBtn = document.getElementById('ffUse') as HTMLButtonElement | null;
-    const useLabel = useBtn?.querySelector('.dd-btn__label');
-    const prefs = Array.from(document.querySelectorAll<HTMLInputElement>('input[name="ff-pref"]'));
-    let rec = 'M';
-    let tracked = '';
-    const update = () => {
-      const waist = parseFloat(waistEl.value);
-      const pref = prefs.find((p) => p.checked)?.value || 'just-right';
-      rec = calculateSize(waist, pref);
-      waistEl.style.setProperty('--p', (((waist - 26) / 14) * 100).toFixed(1) + '%');
-      if (waistLabel) waistLabel.textContent = `${waist}″`;
-      if (recEl) recEl.textContent = rec;
-      if (useBtn) useBtn.dataset.state = 'idle';
-      if (useLabel) useLabel.textContent = `Use size ${rec}`;
-      document.querySelectorAll<HTMLElement>('.pg-table tbody tr').forEach((tr) => {
-        tr.dataset.hl = tr.dataset.size === rec ? '1' : '0';
-      });
-      return { waist, pref };
-    };
-    waistEl.addEventListener('input', update);
-    prefs.forEach((p) => p.addEventListener('change', update));
-    update();
-    useBtn?.addEventListener('click', () => {
-      const { waist, pref } = update();
-      pickSize(rec);
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ size: rec, waist, preference: pref })); } catch (e) { /* silent */ }
-      const key = `${rec}|${waist}|${pref}`;
-      if (key !== tracked) {
-        tracked = key;
-        w.gtag?.('event', 'fit_finder_complete', { recommended_size: rec, waist_measurement: waist, fit_preference: pref });
-      }
-      useBtn.dataset.state = 'done';
-      if (useLabel) useLabel.textContent = `Size ${rec} selected`;
-      document.querySelector('.pg-sizes')?.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'center' });
-    });
-  }
+  // ── Buscador de talla (componente FitFinder): elige la talla recomendada en la caja de compra ──
+  window.addEventListener('dende:fit-use', (e) => {
+    const { size, button } = (e as CustomEvent).detail;
+    pickSize(size);
+    button.dataset.state = 'done';
+    const lbl = button.querySelector('.dd-btn__label');
+    if (lbl) lbl.textContent = `Size ${size} selected`;
+    document.querySelector('.pg-sizes')?.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'center' });
+  });
   // Talla recomendada guardada en una visita anterior
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+    const saved = JSON.parse(localStorage.getItem('dendeFitResult') || 'null');
     if (saved?.size) pickSize(saved.size);
   } catch (e) { /* silent */ }
   refreshLabels();

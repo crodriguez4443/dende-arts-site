@@ -2,6 +2,7 @@
 // Home (rediseño 2026). Conexiones: formulario de Netlify "contact" (mismos
 // campos de siempre + "topic"), lista de espera = Google Form existente, y
 // agregar al carrito con Swell (src/scripts/cart-add.ts).
+import FitFinder from '../components/FitFinder.astro';
 import Layout from '../layouts/Layout.astro';
 import Rings from '../components/Rings.astro';
 import { Image } from 'astro:assets';
@@ -208,41 +209,7 @@ const price = typeof product?.price === 'number' ? product.price.toFixed(2) : '6
 </div>
 </section>
 
-<section class="hm-section hm-section--sunken" id="sizing">
-<div class="hm-wrap hm-fit">
-<div class="dd-reveal">
-<p class="hm-eyebrow">Sizing</p>
-<h2 class="hm-h2" style="margin:16px 0 20px">Find your size without the guesswork.</h2>
-<p class="hm-lede" style="margin-bottom:32px">Unisex mid-rise cut in XS to XL. If it doesn’t fit, we always accept size exchanges. Return shipping is paid by the buyer.</p>
-<fieldset class="dd-size" style="border:0;margin:0;padding:0">
-<legend class="hm-sr">Choose your size</legend>
-{sizes.map((v) => (
-<label><input type="radio" name="fit-size" class="js-size" value={v.id} data-size={v.name} /><span>{v.name}</span></label>
-))}
-</fieldset>
-<div style="margin-top:28px">
-<button type="button" class="dd-btn dd-btn--accent dd-btn--lg hm-mag js-add js-fitbtn" data-state="idle"><span class="dd-btn__label">Pick a size to add it</span></button>
-</div>
-<p class="hm-fit__note">Your pick here carries over to the product card at the top.</p>
-</div>
-<div class="hm-fit__cards">
-<div class="hm-fitcard dd-reveal" style="--i:1">
-<span class="hm-fitcard__h">5′4″</span>
-<div><strong>Yehram</strong><small>Wears an S. Roomy in the crotch, and there are pockets.</small></div>
-<span class="hm-fitcard__s" aria-label="Size S">S</span>
-</div>
-<div class="hm-fitcard dd-reveal" style="--i:2">
-<span class="hm-fitcard__h">5′5″</span>
-<div><strong>Farra</strong><small>Wears an XL for the length. Elastic ankles keep the pants off her heels.</small></div>
-<span class="hm-fitcard__s" aria-label="Size XL">XL</span>
-</div>
-<div class="hm-fitcard dd-reveal" style="--i:3">
-<span class="hm-fitcard__s" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l4 4-4 4M21 7H8a4 4 0 0 0-4 4M7 21l-4-4 4-4M3 17h13a4 4 0 0 0 4-4"/></svg></span>
-<div><strong>Wrong size? Exchange it.</strong><small>Always accepted. The buyer covers return shipping.</small></div>
-</div>
-</div>
-</div>
-</section>
+<FitFinder mode="home" id="sizing" sunken />
 
 <section class="hm-section" id="story">
 <div class="hm-wrap hm-founder">
@@ -341,7 +308,7 @@ const price = typeof product?.price === 'number' ? product.price.toFixed(2) : '6
 <div class="hm-faq dd-reveal" style="--i:1">
 <details open><summary>How much is shipping?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Shipping within the US is $3.97. International shipping depends on your destination and is calculated at checkout.</p></details>
 <details><summary>Can I exchange for a different size?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. Size exchanges are always accepted. Return shipping is paid by the buyer.</p></details>
-<details><summary>Which sizes do you offer?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>The Abadá Jogger is a unisex, mid-rise cut in XS, S, M, L and XL. See the sizing section above for what reviewers wear.</p></details>
+<details><summary>Which sizes do you offer?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>The Abadá Jogger is a unisex, mid-rise cut in XS, S, M, L and XL. The size finder above recommends a size from your waist measurement.</p></details>
 <details><summary>Is the fabric see-through?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>No. It’s a premium, durable fabric that won’t see through or wear out, and buyers say so in their reviews.</p></details>
 <details><summary>Do you do orders for schools and groups?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. There are no minimums, shipping is included in your quote, and you can add your school’s logo. Typical fulfillment is 6–8 weeks.</p></details>
 </div>
@@ -380,14 +347,12 @@ const price = typeof product?.price === 'number' ? product.price.toFixed(2) : '6
   const optionName = root?.dataset.optionName || 'Size';
   const inputs = Array.from(document.querySelectorAll<HTMLInputElement>('.js-size'));
   const hints = Array.from(document.querySelectorAll<HTMLElement>('.js-hint'));
-  const fitBtnLabel = document.querySelector('.js-fitbtn .dd-btn__label');
   let size = '';
   let sizeId = '';
 
   function sync() {
     inputs.forEach((i) => { i.checked = i.dataset.size === size; });
     hints.forEach((h) => { h.hidden = true; });
-    if (fitBtnLabel) fitBtnLabel.textContent = size ? `Add size ${size} to cart` : 'Pick a size to add it';
   }
   inputs.forEach((i) => i.addEventListener('change', () => {
     if (!i.checked) return;
@@ -401,12 +366,27 @@ const price = typeof product?.price === 'number' ? product.price.toFixed(2) : '6
     if (match) { size = saved.size; sizeId = match.value; sync(); }
   } catch (e) { /* silent */ }
 
+  // Buscador de talla (componente FitFinder): agrega la talla recomendada al carrito
+  // y la deja elegida también en la tarjeta del producto de arriba.
+  window.addEventListener('dende:fit-use', (e) => {
+    const { size: rec, button } = (e as CustomEvent).detail;
+    const match = inputs.find((i) => i.dataset.size === rec);
+    if (!productId || !match) { window.location.href = '/abada-joggers/#fit'; return; }
+    size = rec; sizeId = match.value; sync();
+    button.dataset.state = 'loading';
+    runAddButton(button, () => addProductToCart({
+      productId,
+      quantity: 1,
+      options: { [optionName]: sizeId },
+      itemName: 'Abada Joggers',
+    }), () => button.dispatchEvent(new Event('dende:fit-reset')));
+  });
+
   document.querySelectorAll<HTMLButtonElement>('.js-add').forEach((btn) => {
     btn.addEventListener('click', () => {
       if (!productId) { window.location.href = '/abada-joggers/'; return; }
       if (!sizeId) {
         hints.forEach((h) => { h.hidden = false; });
-        if (btn.classList.contains('js-fitbtn') && fitBtnLabel) fitBtnLabel.textContent = 'Pick a size first';
         return;
       }
       runAddButton(btn, () => addProductToCart({

@@ -1,226 +1,133 @@
 ---
+// Buscador de talla + tabla completa. Se usa en la página del producto y en la home.
+//  - mode "product": el botón elige la talla en la caja de compra (lo maneja la página).
+//  - mode "home": el botón agrega la talla al carrito (lo maneja la página).
+// El componente calcula la talla, resalta la fila, guarda dendeFitResult en localStorage,
+// manda el evento GA4 fit_finder_complete y avisa con el evento "dende:fit-use".
+interface Props {
+  mode?: 'product' | 'home';
+  id?: string;
+  sunken?: boolean;
+}
+const { mode = 'product', id = 'fit', sunken = false } = Astro.props;
+
+const SIZE_CHART = [
+  ['XS', '26–28.5', '35.5', '11.5', '10', '4.5', '26.5'],
+  ['S', '26.5–30', '37.5', '12', '10.5', '5', '27.5'],
+  ['M', '30–33', '40', '13', '11', '5.5', '28.5'],
+  ['L', '33–36', '42.5', '13.5', '11', '5.5', '29'],
+  ['XL', '36–39.5', '45.5', '14.5', '11.5', '6', '30.5'],
+];
+const btnLabel = mode === 'home' ? 'Add size M to cart' : 'Use size M';
 ---
-<section class="fit-finder-section main-grid" id="fit-finder">
-  <div class="ff-container">
-    <div class="ff-intro">
-      <h2 class="section-title">Find Your Perfect Fit</h2>
-      <p class="ff-subtitle">Answer 2 quick questions and we'll recommend your size</p>
-    </div>
-
-    <div class="ff-screen active" id="ff-screen-waist">
-      <div class="ff-card">
-        <div class="ff-slider-group">
-          <label for="ff-waist-slider" class="ff-slider-label">
-            What is your waist size?
-          </label>
-          <div class="ff-slider-value-display">
-            <span id="ff-waist-value">30</span>"
-          </div>
-          <input
-            type="range"
-            id="ff-waist-slider"
-            min="26"
-            max="40"
-            step="0.5"
-            value="30"
-            class="ff-range-slider"
-          />
-          <div class="ff-slider-labels">
-            <span>26"</span>
-            <span>40"</span>
-          </div>
+<section class:list={['hm-section', { 'hm-section--sunken': sunken }]} id={id}>
+  <div class="hm-wrap pg-fit">
+    <div class="pg-finder dd-reveal">
+      <p class="hm-eyebrow">Find your perfect fit</p>
+      <h2 class="hm-h2" style="margin:16px 0 12px">Two questions, one size.</h2>
+      <p class="hm-lede" style="margin-bottom:32px">Tell us your waist and how you like your pants to sit, and we’ll recommend a size.</p>
+      <div class="pg-step">
+        <label class="pg-label" for="ffWaist">1. What is your waist size? <b class="pg-waist" id="ffWaistLabel">32″</b></label>
+        <input class="pg-range" id="ffWaist" type="range" min="26" max="40" step="0.5" value="32" />
+        <div class="pg-range__ends" aria-hidden="true"><span>26″</span><span>40″</span></div>
+        <p class="hm-quiet">Wrap a measuring tape around your natural waistline, the narrowest part of your torso, usually just above the belly button. Keep it snug but not tight.</p>
+      </div>
+      <div class="pg-step" role="radiogroup" aria-labelledby="ffPrefLabel">
+        <p class="pg-label" id="ffPrefLabel">2. How do you like your fit?</p>
+        <div class="dd-size pg-prefs">
+          {[
+            ['snug', 'Snug', 'Close to the body, athletic feel'],
+            ['just-right', 'Just right', 'Balanced comfort and movement'],
+            ['relaxed', 'Relaxed', 'Loose and flowy, extra room'],
+          ].map(([v, label, note]) => (
+            <label><input type="radio" name="ff-pref" value={v} checked={v === 'just-right'} /><span><strong>{label}</strong><small>{note}</small></span></label>
+          ))}
         </div>
-
-        <details class="ff-tip">
-          <summary>I don't know my waist size</summary>
-          <p>Wrap a measuring tape around your natural waistline (the narrowest part of your torso, usually just above the belly button). Keep the tape snug but not tight. The number where the tape meets is your waist measurement in inches.</p>
-        </details>
-
-        <button class="ff-btn ff-btn-next" id="ff-next-btn">Next</button>
+      </div>
+      <div class="pg-result">
+        <div class="pg-result__size" aria-live="polite"><span class="hm-sr">Recommended size: </span><span id="ffRec">M</span></div>
+        <div class="pg-result__txt"><strong>Your recommended size</strong><span>The waistband is elastic, so there is some flexibility in each range.</span></div>
+        <button type="button" class:list={['dd-btn', 'dd-btn--lg', 'hm-mag', { 'dd-btn--accent': mode === 'home' }]} id="ffUse" data-mode={mode} data-state="idle"><span class="dd-btn__label">{btnLabel}</span></button>
       </div>
     </div>
-
-    <div class="ff-screen" id="ff-screen-preference">
-      <div class="ff-card">
-        <p class="ff-step-label">How do you like your fit?</p>
-        <div class="ff-preference-cards">
-          <button class="ff-pref-card" data-preference="snug">
-            <span class="ff-pref-icon">&#9650;</span>
-            <div>
-              <span class="ff-pref-name">Snug</span>
-              <span class="ff-pref-desc">Close to the body, athletic feel</span>
-            </div>
-          </button>
-          <button class="ff-pref-card" data-preference="just-right">
-            <span class="ff-pref-icon">&#9644;</span>
-            <div>
-              <span class="ff-pref-name">Just Right</span>
-              <span class="ff-pref-desc">Balanced comfort and movement</span>
-            </div>
-          </button>
-          <button class="ff-pref-card" data-preference="relaxed">
-            <span class="ff-pref-icon">&#9660;</span>
-            <div>
-              <span class="ff-pref-name">Relaxed</span>
-              <span class="ff-pref-desc">Loose and flowy, extra room</span>
-            </div>
-          </button>
-        </div>
-        <button class="ff-btn-back" id="ff-back-btn">&larr; Back</button>
-      </div>
-    </div>
-
-    <div class="ff-screen" id="ff-screen-result">
-      <div class="ff-card ff-result-card">
-        <p class="ff-result-label">Your Recommended Size</p>
-        <div class="ff-result-size" id="ff-result-size">M</div>
-        <p class="ff-result-proof">Most customers with a similar waist choose this size</p>
-        <a href="/abada-joggers" class="btn btn-dark ff-shop-btn">Shop Abadas</a>
-        <button class="ff-btn-back" id="ff-start-over">Start Over</button>
-      </div>
-    </div>
-
-    <div class="ff-size-chart">
-      <h3 class="ff-size-chart-title">Full Size Chart</h3>
-      <div class="ff-size-chart-table-wrap">
-        <table class="ff-size-chart-table">
-          <thead>
-            <tr>
-              <th>Size</th>
-              <th>Waist (in)</th>
-              <th>Hip Width</th>
-              <th>Thigh</th>
-              <th>Rising</th>
-              <th>Bottom</th>
-              <th>Inseam</th>
-            </tr>
-          </thead>
+    <div class="pg-chart dd-reveal" style="--i:1">
+      <h3 class="pg-chart__h">Full size chart <small>inches</small></h3>
+      <div class="pg-chart__scroll" tabindex="0" role="region" aria-label="Size chart">
+        <table class="pg-table">
+          <thead><tr><th scope="col">Size</th><th scope="col">Waist</th><th scope="col">Hip width</th><th scope="col">Thigh</th><th scope="col">Rising length</th><th scope="col">Bottom width</th><th scope="col">Inseam</th></tr></thead>
           <tbody>
-            <tr><td>XS</td><td>26–28.5</td><td>35.5</td><td>11.5</td><td>10</td><td>4.5</td><td>26.5</td></tr>
-            <tr><td>S</td><td>26.5–30</td><td>37.5</td><td>12</td><td>10.5</td><td>5</td><td>27.5</td></tr>
-            <tr><td>M</td><td>30–33</td><td>40</td><td>13</td><td>11</td><td>5.5</td><td>28.5</td></tr>
-            <tr><td>L</td><td>33–36</td><td>42.5</td><td>13.5</td><td>11</td><td>5.5</td><td>29</td></tr>
-            <tr><td>XL</td><td>36–39.5</td><td>45.5</td><td>14.5</td><td>11.5</td><td>6</td><td>30.5</td></tr>
+            {SIZE_CHART.map((r) => (
+              <tr data-size={r[0]} data-hl={r[0] === 'M' ? '1' : '0'}><th scope="row">{r[0]}</th>{r.slice(1).map((c) => <td>{c}</td>)}</tr>
+            ))}
           </tbody>
         </table>
       </div>
+      <p class="hm-quiet" style="margin-top:16px">Unisex mid-rise cut. Not sure? Size exchanges are always accepted; return shipping is paid by the buyer.</p>
     </div>
   </div>
 </section>
 
 <script>
-(function () {
-  var SIZES = [
-    { name: 'XS', waistMin: 26,   waistMax: 28.5 },
-    { name: 'S',  waistMin: 26.5, waistMax: 30   },
-    { name: 'M',  waistMin: 30,   waistMax: 33   },
-    { name: 'L',  waistMin: 33,   waistMax: 36   },
-    { name: 'XL', waistMin: 36,   waistMax: 39.5 }
+  const SIZES = [
+    { name: 'XS', waistMin: 26, waistMax: 28.5 },
+    { name: 'S', waistMin: 26.5, waistMax: 30 },
+    { name: 'M', waistMin: 30, waistMax: 33 },
+    { name: 'L', waistMin: 33, waistMax: 36 },
+    { name: 'XL', waistMin: 36, waistMax: 39.5 },
   ];
-
-  var STORAGE_KEY = 'dendeFitResult';
-
+  const STORAGE_KEY = 'dendeFitResult';
   function calculateSize(waist: number, preference: string) {
-    var matches = SIZES.filter(function (s) {
-      return waist >= s.waistMin && waist <= s.waistMax;
-    });
-
+    const matches = SIZES.filter((s) => waist >= s.waistMin && waist <= s.waistMax);
     if (matches.length === 0) {
       if (waist < SIZES[0].waistMin) return SIZES[0].name;
-      if (waist > SIZES[SIZES.length - 1].waistMax) return SIZES[SIZES.length - 1].name;
-      var closest = SIZES[0];
-      var closestDist = Infinity;
-      SIZES.forEach(function (s) {
-        var dist = Math.min(Math.abs(waist - s.waistMin), Math.abs(waist - s.waistMax));
-        if (dist < closestDist) { closestDist = dist; closest = s; }
-      });
-      return closest.name;
+      return SIZES[SIZES.length - 1].name;
     }
     if (matches.length === 1) return matches[0].name;
     if (preference === 'relaxed') return matches[matches.length - 1].name;
     return matches[0].name;
   }
-
-  function saveResult(size: string, waist: number, preference: string) {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify({ size, waist, preference }));
-    } catch (e) { /* silent */ }
-  }
-
-  document.addEventListener('DOMContentLoaded', function () {
-    var screenWaist  = document.getElementById('ff-screen-waist') as HTMLElement;
-    var screenPref   = document.getElementById('ff-screen-preference') as HTMLElement;
-    var screenResult = document.getElementById('ff-screen-result') as HTMLElement;
-    var waistSlider  = document.getElementById('ff-waist-slider') as HTMLInputElement;
-    var waistValue   = document.getElementById('ff-waist-value') as HTMLElement;
-    var resultSize   = document.getElementById('ff-result-size') as HTMLElement;
-
-    if (!screenWaist) return;
-
-    function showScreen(screen: HTMLElement) {
-      screenWaist.classList.remove('active');
-      screenPref.classList.remove('active');
-      screenResult.classList.remove('active');
-      screen.classList.add('active');
-      document.getElementById('fit-finder')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-
-    waistSlider.addEventListener('input', function () {
-      waistValue.textContent = (this as HTMLInputElement).value;
-    });
-
-    document.getElementById('ff-next-btn')?.addEventListener('click', function () {
-      showScreen(screenPref);
-    });
-
-    document.getElementById('ff-back-btn')?.addEventListener('click', function () {
-      showScreen(screenWaist);
-    });
-
-    document.querySelectorAll('.ff-pref-card').forEach(function (card) {
-      card.addEventListener('click', function () {
-        var waist = parseFloat(waistSlider.value);
-        var preference = (this as HTMLElement).dataset.preference || 'just-right';
-        var size = calculateSize(waist, preference);
-        resultSize.textContent = size;
-        showScreen(screenResult);
-        saveResult(size, waist, preference);
-
-        if (typeof (window as any).gtag !== 'undefined') {
-          (window as any).gtag('event', 'fit_finder_complete', {
-            recommended_size: size,
-            waist_measurement: waist,
-            fit_preference: preference
-          });
-        }
-      });
-    });
-
-    document.getElementById('ff-start-over')?.addEventListener('click', function () {
-      showScreen(screenWaist);
-    });
-
-    try {
-      var saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
-      if (saved) {
-        var sizeBoxes = document.querySelectorAll('.size-box');
-        if (sizeBoxes.length > 0) {
-          var container = document.querySelector('.size-boxes-container');
-          if (container && !document.getElementById('ff-recommendation-text')) {
-            var rec = document.createElement('div');
-            rec.id = 'ff-recommendation-text';
-            rec.className = 'ff-product-recommendation';
-            rec.textContent = 'Recommended for you: ' + saved.size;
-            container.parentNode?.insertBefore(rec, container);
-          }
-          sizeBoxes.forEach(function (box) {
-            if ((box as HTMLElement).dataset.size === saved.size && !box.classList.contains('out-of-stock')) {
-              box.classList.add('ff-recommended');
-            }
-          });
-        }
+  const waistEl = document.getElementById('ffWaist') as HTMLInputElement | null;
+  const useBtn = document.getElementById('ffUse') as HTMLButtonElement | null;
+  if (waistEl && useBtn) {
+    const w = window as any;
+    const isHome = useBtn.dataset.mode === 'home';
+    const waistLabel = document.getElementById('ffWaistLabel');
+    const recEl = document.getElementById('ffRec');
+    const useLabel = useBtn.querySelector('.dd-btn__label');
+    const prefs = Array.from(document.querySelectorAll<HTMLInputElement>('input[name="ff-pref"]'));
+    const idleLabel = (s: string) => (isHome ? `Add size ${s} to cart` : `Use size ${s}`);
+    let rec = 'M';
+    let tracked = '';
+    const update = () => {
+      const waist = parseFloat(waistEl.value);
+      const pref = prefs.find((p) => p.checked)?.value || 'just-right';
+      rec = calculateSize(waist, pref);
+      waistEl.style.setProperty('--p', (((waist - 26) / 14) * 100).toFixed(1) + '%');
+      if (waistLabel) waistLabel.textContent = `${waist}″`;
+      if (recEl) recEl.textContent = rec;
+      if (useBtn.dataset.state !== 'loading') {
+        useBtn.dataset.state = 'idle';
+        if (useLabel) useLabel.textContent = idleLabel(rec);
       }
-    } catch (e) { /* silent */ }
-  });
-})();
+      document.querySelectorAll<HTMLElement>('.pg-table tbody tr').forEach((tr) => {
+        tr.dataset.hl = tr.dataset.size === rec ? '1' : '0';
+      });
+      return { waist, pref };
+    };
+    waistEl.addEventListener('input', update);
+    prefs.forEach((p) => p.addEventListener('change', update));
+    update();
+    // La página puede pedir que vuelva la etiqueta normal (por ejemplo después de agregar al carrito)
+    useBtn.addEventListener('dende:fit-reset', () => { useBtn.dataset.state = 'idle'; if (useLabel) useLabel.textContent = idleLabel(rec); });
+    useBtn.addEventListener('click', () => {
+      const { waist, pref } = update();
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ size: rec, waist, preference: pref })); } catch (e) { /* silent */ }
+      const key = `${rec}|${waist}|${pref}`;
+      if (key !== tracked) {
+        tracked = key;
+        w.gtag?.('event', 'fit_finder_complete', { recommended_size: rec, waist_measurement: waist, fit_preference: pref });
+      }
+      window.dispatchEvent(new CustomEvent('dende:fit-use', { detail: { size: rec, waist, preference: pref, button: useBtn } }));
+    });
+  }
 </script>
