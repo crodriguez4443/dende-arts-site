@@ -1,12 +1,9 @@
 ---
 import '../styles/global.css';
-import { Image } from 'astro:assets';
-import Nav from '../components/Nav.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
 import CartSidebar from '../components/CartSidebar.astro';
 import CartToast from '../components/CartToast.astro';
-import logoWhite from '../assets/img/dende-logo-white.png';
-import instagramWhite from '../assets/img/homepage/instagram-icon-white.png';
-import youtubeWhite from '../assets/img/homepage/youtube-icon-white.png';
 
 interface Props {
   title: string;
@@ -70,6 +67,8 @@ const organizationSchema = {
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="stylesheet" href="/css/contact.css" />
   <link rel="stylesheet" href="/css/pages.css" />
+  <!-- Rediseño 2026: sistema de diseño (tokens, componentes, páginas). Va después de los CSS antiguos. -->
+  <link rel="stylesheet" href="/css/dd.css" />
 
   <!-- Open Graph -->
   <meta property="og:title" content={finalTitle} />
@@ -209,52 +208,17 @@ const organizationSchema = {
   </script>
 </head>
 <body>
+  <SiteHeader />
   <CartSidebar />
   <CartToast />
-  <main>
+  <main id="main">
     <slot />
   </main>
-
-  <footer class="footer">
-    <div class="footer-top-content">
-      <div class="footer-logo-link-container">
-        <a href="/">
-          <Image src={logoWhite} alt="dende arts logo" class="footer-logo-link-lg" loading="eager" />
-        </a>
-      </div>
-      <div class="footer-social-large">
-        <a href="https://www.instagram.com/dende_arts/" target="_blank" class="social-icon">
-          <Image src={instagramWhite} alt="instagram logo" class="instagram-logo" />
-        </a>
-        <a href="https://www.youtube.com/@Dendearts/videos" target="_blank" class="social-icon">
-          <Image src={youtubeWhite} alt="youtube logo" class="youtube-logo" />
-        </a>
-      </div>
-    </div>
-    <div class="footer-bottom-content">
-      <nav class="footer-nav">
-        <a href="/">Home</a>
-        <a href="/abada-joggers-landing/">Abadas</a>
-        <a href="/songbook/">Songbook</a>
-        <a href="/blog/">Blog</a>
-        <a href="/bulk-orders/">Bulk Orders</a>
-      </nav>
-      <div class="footer-social-small">
-        <a href="https://www.instagram.com/dende_arts/" target="_blank" class="social-icon">
-          <Image src={instagramWhite} alt="instagram logo" class="instagram-logo" />
-        </a>
-        <a href="https://www.youtube.com/@Dendearts/videos" target="_blank" class="social-icon">
-          <Image src={youtubeWhite} alt="youtube logo" class="youtube-logo" />
-        </a>
-      </div>
-      <div class="footer-copyright" style="display: flex-wrap">
-        <p>Copyright © <span id="current-year"></span> Dendê Arts LLC | <a href="https://solsticewebstudio.com" style="color:white;">by Solstice Web Studio</a></p>
-      </div>
-    </div>
-  </footer>
+  <SiteFooter />
 
   <script src="/js/nav.js" defer></script>
   <script>document.getElementById('current-year').textContent = String(new Date().getFullYear());</script>
+  <script>import '../scripts/motion.ts';</script>
   <script src="https://unpkg.com/lunr/lunr.js" defer></script>
   <script src="/js/search.js" defer></script>
   <script src="/js/product-quantity.js" defer></script>

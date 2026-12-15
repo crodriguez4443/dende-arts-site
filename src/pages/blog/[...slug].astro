@@ -1,6 +1,5 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import Nav from '../../components/Nav.astro';
 import { Image } from 'astro:assets';
 import { getCollection, render } from 'astro:content';
 import AbadaBanner from '../../components/AbadaBanner.astro';
@@ -86,9 +85,6 @@ const breadcrumbSchema = {
     <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbSchema)} />
   </Fragment>
   <div class="blog-post-page">
-    <div class="blog-post-nav main-grid">
-      <Nav />
-    </div>
 
     <div class="blog-post-body">
       <main class="blog-post-main">

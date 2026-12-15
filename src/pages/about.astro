@@ -1,8 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Nav from '../components/Nav.astro';
+import Rings from '../components/Rings.astro';
 import { Image } from 'astro:assets';
-import heroImg from '../assets/img/about/hero-capoeira.jpg';
+import caladoAbout from '../assets/img/homepage/calado-about.webp';
 ---
 
 <Layout
@@ -31,230 +31,112 @@ import heroImg from '../assets/img/about/hero-capoeira.jpg';
       },
     })} />
   </Fragment>
-  <div class="about-page">
-    <div class="main-grid">
-      <Nav />
-    </div>
+<div class="hm-page" data-theme="light">
+<section class="pg-hero-sm pg-abouthero" data-parallax>
+<Rings class="hm-rings" />
+<div class="hm-wrap pg-split">
+<div>
+<p class="hm-eyebrow hm-rise" style="--d:0">About Dendê Arts</p>
+<h1 class="hm-hero__title hm-rise" style="--d:1">Capoeira is more than flips and kicks.</h1>
+<p class="hm-hero__sub hm-rise" style="--d:2">It’s about connection, creativity and self-expression. We’re breaking down barriers to make this art form accessible to all ages, all skill levels and all walks of life.</p>
+<div class="hm-cta hm-rise" style="--d:3">
+<a class="dd-btn dd-btn--accent dd-btn--lg hm-mag" href="/abada-joggers/"><span class="dd-btn__label">Shop abadás</span></a>
+<a class="dd-btn dd-btn--ghost dd-btn--lg hm-mag" href="#story"><span class="dd-btn__label">Meet Calado</span></a>
+</div>
+</div>
+<div class="pg-portrait hm-rise" style="--d:2">
+<div class="dd-tilt">
+<div class="pg-portrait__frame dd-tilt__body">
+<Image src={caladoAbout} alt="Chris “Calado” Rodriguez, founder of Dendê Arts" width={337} loading="eager" />
+<div class="dd-pcard__glare"></div>
+</div>
+</div>
+<span class="hm-chip hm-chip--a" style="--depth:20">Training since 2007</span>
+<span class="hm-chip hm-chip--c" style="--depth:-16">Founded in New Jersey</span>
+</div>
+</div>
+</section>
 
-    <div class="about-hero-wrapper">
-      <Image
-        src={heroImg}
-        alt="A group of capoeira practitioners performing a synchronized movement in a vibrant outdoor setting"
-        class="about-hero-img"
-        width={1087}
-        height={505}
-      />
-    </div>
+<section class="hm-section">
+<div class="hm-wrap pg-vm">
+<article class="pg-vm__card pg-vm__card--vision dd-reveal" data-theme="ink">
+<Rings class="pg-vm__ring" />
+<p class="hm-eyebrow">The vision</p>
+<h2>Capoeira that’s open to everyone.</h2>
+<p>Capoeira is more than flips and kicks: it’s about connection, creativity and self-expression. At Dendê Arts we’re breaking down barriers to make this incredible art form accessible to all ages, all skill levels and all walks of life.</p>
+</article>
+<article class="pg-vm__card dd-reveal" style="--i:1">
+<p class="hm-eyebrow">The mission</p>
+<h2>Grow the community. Share better information.</h2>
+<p>Our mission is to grow the capoeira community and increase the amount of high-quality information available to students. Capoeira is a movement art that brings joy through physical fitness, mental strength, community building and cultural appreciation.</p>
+</article>
+</div>
+</section>
 
-    <section class="about-content-section">
-      <div class="about-inner">
-        <h1 class="about-heading">About Dendê Arts</h1>
+<section class="hm-section hm-section--sunken" id="story">
+<div class="hm-wrap pg-story">
+<div class="pg-story__head dd-reveal">
+<p class="hm-eyebrow">Meet Calado</p>
+<h2 class="hm-h2">Your guide to capoeira.</h2>
+<p class="hm-lede">Dendê Arts was founded in New Jersey by Chris “Calado” Rodriguez. Since 2007, Calado has dedicated himself to capoeira while balancing work as a website developer, an engineer and, at times, a capoeira teacher.</p>
+<p class="hm-lede">Calado knows what it’s like to juggle work, life and passion. That’s why he built Dendê Arts: a way to bring the joy of learning and doing capoeira into your daily routine.</p>
+</div>
+<ol class="pg-timeline">
+<li class="pg-tl dd-reveal" style="--i:0"><span class="pg-tl__year">2007</span><div><h3>First class</h3><p>Calado’s training started in high school, when his cousin invited him to his first class.</p></div></li>
+<li class="pg-tl dd-reveal" style="--i:1"><span class="pg-tl__year">2012</span><div><h3>Training with Mestre Cebolinha</h3><p>Calado started training with Mestre Cebolinha, formerly of Cordão de Ouro. He had always wanted to train with CDO because of its creative and dynamic style. When Mestre Cebolinha set up shop in Newark, Calado was the first one through the door.</p></div></li>
+<li class="pg-tl dd-reveal" style="--i:2"><span class="pg-tl__year">2016</span><div><h3>Teaching in California</h3><p>Calado started teaching at the Google complex in Mountain View, California.</p></div></li>
+<li class="pg-tl dd-reveal" style="--i:3"><span class="pg-tl__year">2017</span><div><h3>Back East, in New York City</h3><p>A year later he moved back to the East Coast and started teaching in New York City.</p></div></li>
+<li class="pg-tl dd-reveal" style="--i:4"><span class="pg-tl__year">Now</span><div><h3>Newark, New Jersey</h3><p>After moving to New Jersey again, he began teaching classes in downtown Newark.</p></div></li>
+</ol>
+</div>
+</section>
 
-        <div class="about-vision-mission">
-          <!-- <div class="about-col">
-            <h2 class="about-col-title">The vision</h2>
-            <p>Capoeira is more than flips and kicks – it's about connection, creativity, and self-expression. At Calado A Dende Arts, we're breaking down barriers to make this incredible art form accessible to all ages, all skill levels, and all walks of life.</p>
-          </div> -->
-          <!-- <div class="about-col"> -->
-            <h2 class="about-col-title">The mission</h2>
-            <p>The mission of Dendê Arts is to grow the Capoeira community and increase the amount of high quality information available to students. Capoeira is a movement art that brings joy through physical fitness, mental strength, community building, and cultural appreciation.</p>
-          <!-- </div> -->
-        </div>
-      </div>
-    </section>
+<section class="hm-section">
+<div class="hm-wrap pg-method">
+<div class="pg-method__txt dd-reveal">
+<p class="hm-eyebrow">How he teaches</p>
+<h2 class="hm-h2">Tradition and modern movement science.</h2>
+<p class="hm-lede">Calado’s teaching combines traditional capoeira methods with modern ecological dynamics. The traditions come from incredible talents such as Mestre Cueca, Mestre João Grande, Mestre Cebolinha, Mestre Cabelo and Mestre Caivota, among many more.</p>
+<p class="hm-lede">He is also a lifelong learner: reading voraciously about capoeira, ecological dynamics, motor learning and business, and taking courses whenever the opportunity comes up.</p>
+</div>
+<div class="pg-teachers dd-reveal" style="--i:1">
+<h3>Teachers he has learned from</h3>
+<ul>
+<li>Mestre Cebolinha</li><li>Professor Rob Grey</li><li>Dr. Andrea Spina</li><li>Mestre Cueca</li>
+</ul>
+<h3>Traditions he draws on</h3>
+<ul>
+<li>Mestre João Grande</li><li>Mestre Cabelo</li><li>Mestre Caivota</li><li>and many more</li>
+</ul>
+</div>
+</div>
+</section>
 
-    <section class="about-calado-section">
-      <div class="about-inner">
-        <h3 class="about-calado-title">Meet Calado: Your Guide to Capoeira</h3>
+<section class="hm-reviews pg-inc" data-theme="ink">
+<Rings class="hm-reviews__ring" />
+<div class="hm-wrap">
+<div class="hm-head dd-reveal">
+<p class="hm-eyebrow">Dendê Arts includes</p>
+<h2 class="hm-h2">Four ways to train with us.</h2>
+</div>
+<div class="pg-inc__grid">
+<article class="pg-inc__c dd-reveal" style="--i:0"><span class="hm-feat__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M10 8.5v4l3.5-2zM8 21h8"/></svg></span><h3>Online resources</h3><p>A wealth of tutorials, tips and insights through the blog, the YouTube channel and social media.</p></article>
+<article class="pg-inc__c dd-reveal" style="--i:1"><span class="hm-feat__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6" r="2.5"/><path d="M12 9v6l-3 6M12 15l3 6M7 11l5-2 5 2"/></svg></span><h3>In-person classes</h3><p>Hands-on training sessions designed to help students master the art in a supportive environment.</p></article>
+<article class="pg-inc__c dd-reveal" style="--i:2"><span class="hm-feat__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14l-3 18H8z"/></svg></span><h3>Capoeira gear</h3><p>High-quality equipment to enhance your practice and performance.</p></article>
+<article class="pg-inc__c dd-reveal" style="--i:3"><span class="hm-feat__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 6 1.5 6 5.5"/></svg></span><h3>Community building</h3><p>A commitment to fostering connections among capoeira enthusiasts, creating a global network of like-minded people.</p></article>
+</div>
+</div>
+</section>
 
-        <div class="about-bio">
-          <p>Dendê Arts was founded in New Jersey by Chris "Calado" Rodriguez. Since 2007, Calado has dedicated himself to the art of Capoeira, while balancing work as a website developer, engineer, and at times a Capoeira teacher.
-          </p>
-          <p>Calado's training started in High School when his cousin invited him to his first class. In 2012 Calado started training with Mestre Cebolinha former of Cordão de Ouro. In 2008, it was many people's dream to train with CDO because of the creative and dynamic style it had. When M. Cebolinha set up shop in Newark, Calado was the first one through the door. 
-</p>
-          <p>He also learned from great teachers like Professor Rob Grey, Dr. Andrea Spina, and Mestre Cueca. Calado is a lifetime learner, which means reading voraciously about Capoeira, ecological dynamics, motor learning, business, and taking courses to further develop his skills whenever the opportunity presents itself.
-</p>
-          <p>In 2016, Calado started teaching in California at the Google Complex in Mountain View, California. A year later, he moved back to the East Coast and started teaching in New York City. After moving to New Jersey again, he began teaching classes in the downtown of Newark, New Jersey. 
-</p>
-          <p>Calado's teaching methodology is a combination of traditional capoeira methods and modern ecological dynamics. the traditions are preserved from incredible talents like Mestre de Cueca Mestre João Grande, Mestre Cebolinha, Mestre Cabelo, Mestre Caivota, and many more. 
-</p>  
-          <p>Calado knows what it's like to juggle work, life and passion. That's why he built Dente Arts. It's a way to integrate the joy of learning and doing capoeira into your daily routine.
-</p> 
-          <p>Dendê Arts includes:</p>
+<section class="hm-section">
+<div class="hm-wrap">
+<div class="pg-cta dd-reveal">
+<h2>Ready to start a new chapter in your capoeira journey?</h2>
+<p>Calado’s vision is to share the joy of capoeira: moving your body, learning to control it, and benefiting from a global community that loves to come together and do it.</p>
+<a class="dd-btn dd-btn--lg hm-mag" href="/abada-joggers/"><span class="dd-btn__label">Shop abadás today</span></a>
+</div>
+</div>
+</section>
 
-          <ul class="about-list">
-            <li><strong>Online Resources:</strong> A wealth of tutorials, tips, and insights available through his blog, YouTube channel, and social media platforms.</li>
-            <li><strong>In-Person Classes:</strong> Hands-on training sessions designed to help students master the art of Capoeira in a supportive environment.</li>
-            <li><strong>Capoeira Gear:</strong> High-quality, handcrafted equipment to enhance your practice and performance.</li>
-            <li><strong>Community Building:</strong> A commitment to fostering connections among Capoeira enthusiasts, creating a global network of like-minded individuals.</li>
-          </ul>
-
-          <p>Calado's vision is to share the joy of capoeira, moving one's body, learning to control it, and benefiting from a global community that enjoys convening to do something they all love together.
-</p>
-      </div>
-      </div>
-    </section>
-
-    <section class="about-cta-section">
-      <div class="about-cta-inner">
-        <h2 class="about-cta-heading">Ready to start a new chapter in your capoeira journey?</h2>
-        <a href="/abada-joggers" class="btn about-cta-btn">Shop Abadas Today!</a>
-      </div>
-    </section>
-  </div>
+</div>
 </Layout>
-
-<style>
-  .about-page {
-    background-color: #d2eaef;
-    min-height: 100vh;
-  }
-
-  .about-hero-wrapper {
-    max-width: 1087px;
-    margin: 3rem auto 0;
-    padding: 0 1.5rem;
-    border-radius: 8px;
-    overflow: hidden;
-  }
-
-  .about-hero-img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    border-radius: 8px;
-    display: block;
-    aspect-ratio: 1087 / 505;
-  }
-
-  .about-content-section {
-    padding: 3rem 1.5rem;
-  }
-
-  .about-inner {
-    max-width: 956px;
-    margin: 0 auto;
-  }
-
-  .about-heading {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 3.625rem;
-    font-weight: 700;
-    line-height: 1.21;
-    letter-spacing: -0.06rem;
-    color: #1d221b;
-    margin-bottom: 2rem;
-  }
-
-  .about-vision-mission {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 2rem;
-    padding: 2rem 0;
-  }
-
-  @media (min-width: 700px) {
-    .about-vision-mission {
-      grid-template-columns: 1fr 1fr;
-      gap: 3rem;
-    }
-  }
-
-  .about-col-title {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.375rem;
-    font-weight: 700;
-    line-height: 2rem;
-    color: #1d221b;
-    margin-bottom: 0.75rem;
-  }
-
-  .about-col p {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.125rem;
-    font-weight: 500;
-    line-height: 1.75rem;
-    color: #1d221b;
-    margin: 0;
-  }
-
-  .about-calado-section {
-    padding: 0 1.5rem 4rem;
-  }
-
-  .about-calado-title {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 2rem;
-    font-weight: 700;
-    line-height: 2.625rem;
-    color: #1d221b;
-    margin-bottom: 1.5rem;
-  }
-
-  .about-bio p {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.125rem;
-    font-weight: 500;
-    line-height: 1.75rem;
-    color: #1d221b;
-    margin-bottom: 1rem;
-  }
-
-  .about-list {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.125rem;
-    font-weight: 500;
-    line-height: 1.75rem;
-    color: #1d221b;
-    padding-left: 1.5rem;
-    margin-bottom: 1rem;
-  }
-
-  .about-list li {
-    margin-bottom: 0.5rem;
-  }
-
-  .about-cta-section {
-    background-color: white;
-    padding: 5rem 1.5rem;
-  }
-
-  .about-cta-inner {
-    max-width: 1090px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 2rem;
-    flex-wrap: wrap;
-  }
-
-  .about-cta-heading {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 2.625rem;
-    font-weight: 700;
-    line-height: 3.25rem;
-    letter-spacing: -0.025rem;
-    color: #434343;
-    max-width: 580px;
-    margin: 0;
-  }
-
-  .about-cta-btn {
-    background-color: #0f8095;
-    color: white;
-    border-radius: 30px;
-    padding: 1rem 2rem;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.25rem;
-    font-weight: 500;
-    text-decoration: none;
-    white-space: nowrap;
-    display: inline-block;
-    transition: background-color 0.2s ease;
-  }
-
-  .about-cta-btn:hover {
-    background-color: #0a6b7d;
-  }
-</style>

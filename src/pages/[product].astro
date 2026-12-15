@@ -1,12 +1,23 @@
 ---
+// Página de producto (rediseño 2026). Unifica la antigua landing
+// /abada-joggers-landing/ con la ficha de Swell.
+// Conexiones que NO deben romperse:
+//  - getStaticPaths lee los productos de Swell en el build.
+//  - addToCart usa window.initializeSwell / swell.cachedCart (Layout.astro).
+//  - Eventos GA4 + Meta: view_item / ViewContent y add_to_cart / AddToCart.
+//  - Formulario de Netlify "review-form" (lo procesa netlify/functions/add-review.js).
+//  - Buscador de talla: evento GA4 fit_finder_complete y localStorage dendeFitResult.
 import Layout from '../layouts/Layout.astro';
-import Nav from '../components/Nav.astro';
 import { Image } from 'astro:assets';
-import fabricIcon from '../assets/img/homepage/fabric-icon.svg';
-import taperIcon from '../assets/img/homepage/taper.svg';
-import waistbandIcon from '../assets/img/homepage/waistband.svg';
-import zipperIcon from '../assets/img/homepage/zipper.svg';
 import abadaReviewsData from '../data/abada-reviews.json';
+import marquinhaVideo from '../assets/img/abadas-landing/marquinha-abadas-1.1.webm?url';
+import malandroVideo from '../assets/img/abadas-landing/malandro-abadas-1.1.webm?url';
+import dendeVideo from '../assets/img/abadas-landing/dende-abadas-1.1.webm?url';
+import muitoVideo from '../assets/img/abadas-landing/muito-abadas-1.1.webm?url';
+import marquinhaPoster from '../assets/img/abadas-landing/marquinha-poster.webp';
+import malandroPoster from '../assets/img/abadas-landing/malandro-poster.webp';
+import dendePoster from '../assets/img/abadas-landing/dende-poster.webp';
+import muitoPoster from '../assets/img/abadas-landing/muito-poster.webp';
 
 export async function getStaticPaths() {
   try {
@@ -28,22 +39,43 @@ export async function getStaticPaths() {
 }
 
 const { product } = Astro.props;
+const isAbada = product?.slug === 'abada-joggers' || product?.name === 'Abada Joggers';
+
 const reviews = abadaReviewsData['abada-reviews'] || [];
 const totalReviews = reviews.length;
 const averageRating = totalReviews > 0
   ? Math.round((reviews.reduce((sum: number, r: any) => sum + r.review_score, 0) / totalReviews) * 10) / 10
   : 0;
+const fiveStar = reviews.filter((r: any) => r.review_score === 5).length;
 
-const ratingCounts = [5, 4, 3, 2, 1].map(star => ({
-  star,
-  count: reviews.filter((r: any) => r.review_score === star).length,
+// Etiquetas para filtrar reseñas, a partir de su texto.
+const TAGS: [string, RegExp][] = [
+  ['fit', /\b(fit|fits|size|sized|length|waist|tall|short|roomy|crotch|tapered)\b/i],
+  ['pockets', /pocket/i],
+  ['see', /(see[- ]?through|transparen|sheer)/i],
+  ['ship', /(ship|arriv|deliver|fast)/i],
+];
+const reviewItems = reviews.map((r: any) => ({
+  ...r,
+  tags: TAGS.filter(([, re]) => re.test(`${r.review_title} ${r.review_content}`)).map(([t]) => t).join(' '),
 }));
+const FILTERS = [
+  ['all', 'All'],
+  ['fit', 'Fit'],
+  ['pockets', 'Pockets'],
+  ['see', 'Not see-through'],
+  ['ship', 'Shipping'],
+] as const;
 
-const productPlainDescription = (product?.description || '').replace(/<[^>]*>/g, '').trim() || `Shop ${product?.name || 'Capoeira gear'} from Dendê Arts — premium Capoeira training apparel built for performance and comfort.`;
+const productPlainDescription = (product?.description || '').replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').trim() || `Shop ${product?.name || 'Capoeira gear'} from Dendê Arts — premium Capoeira training apparel built for performance and comfort.`;
 
 const productImageUrl = product?.images?.[0]?.file?.url
   ? new URL(product.images[0].file.url, Astro.site).href
   : 'https://dendearts.com/img/dende%20arts%20intro.webp';
+
+const priceLabel = typeof product?.price === 'number' ? product.price.toFixed(2) : String(product?.price ?? '');
+const images = (product?.images || []).slice(0, 4);
+const subtext = product?.content?.subtext || (isAbada ? 'Unisex · Mid-rise 2.0' : '');
 
 const productSchema = {
   '@context': 'https://schema.org',
@@ -85,10 +117,42 @@ const productSchema = {
     })),
   }),
 };
+
+const SIZE_CHART = [
+  ['XS', '26–28.5', '35.5', '11.5', '10', '4.5', '26.5'],
+  ['S', '26.5–30', '37.5', '12', '10.5', '5', '27.5'],
+  ['M', '30–33', '40', '13', '11', '5.5', '28.5'],
+  ['L', '33–36', '42.5', '13.5', '11', '5.5', '29'],
+  ['XL', '36–39.5', '45.5', '14.5', '11.5', '6', '30.5'],
+];
+
+const CLIPS = [
+  { video: marquinhaVideo, poster: marquinhaPoster, handle: '@Danielimarquinha', url: 'https://www.instagram.com/danielimarquinha/', alt: 'Capoeirista in white Abadá Joggers mid-flip in a studio' },
+  { video: malandroVideo, poster: malandroPoster, handle: '@Malandro_da_lua', url: 'https://www.instagram.com/malandro_da_lua/', alt: 'Capoeirista in white Abadá Joggers in a handstand transition' },
+  { video: dendeVideo, poster: dendePoster, handle: '@Dendearteeraca', url: 'https://www.instagram.com/dendearteeraca/', alt: 'Capoeirista in white Abadá Joggers playing in a roda' },
+  { video: muitoVideo, poster: muitoPoster, handle: '@Mmuitotempo', url: 'https://www.instagram.com/mmuitotempo/', alt: 'Capoeirista in white Abadá Joggers kicking in a crowded roda' },
+];
+
+const FAQ = [
+  ['Shipping & delivery', 'We process and ship all orders within 1–3 business days. Standard ground shipping takes 4–7 business days in the US ($3.97) and 7–21 business days internationally, with the international cost calculated at checkout for your destination. See <a class="dd-link" href="/return-policy/">Shipping &amp; returns</a> for details.'],
+  ['Are these pants see-through?', 'This is a common concern with white abadás. We specifically chose a thicker, high-quality material so you can move, kick and train knowing your abadás are not see-through.'],
+  ['Can I wear my cordão with these pants?', 'Yes, absolutely. These abadás are designed to be a better alternative to ill-fitting uniforms, and you can wear your cordão with them comfortably. They are also stylish enough for street rodas or casual training.'],
+  ['My Mestre says these are not “traditional” abadás.', 'The “traditional” style is often just a specific style from the 60s and 70s, not something tied to the origin of the art. We believe in evolving to improve the student’s experience. We don’t advise defying your group’s uniform policy, but we hope these pants offer a better training option.'],
+  ['How do I choose my size?', 'Use the <a class="dd-link" href="#fit">size finder</a> above. The waistband is elastic, so each size has a flexible range. If it doesn’t fit, size exchanges are always accepted.'],
+  ['Are these pants unisex?', 'Yes. The Abadá Joggers are designed to look great on all body types, and they are worn by both men and women across the capoeira community.'],
+  ['How do I wash and care for them?', '<strong>Do not use bleach:</strong> it reacts with the material and leaves permanent yellow stains. Otherwise, wash and dry them like any other athletic pants.'],
+  ['Can you supply our capoeira school?', 'Yes. We work with schools to provide comfortable uniforms customized with your group’s logo, with transparent bulk pricing. <a class="dd-link" href="/bulk-orders/">See the bulk order calculator</a>.'],
+];
+
+const chevron = '<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+const check = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+const rings = (cls: string) => '<svg class="' + cls + '" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="140"/><circle cx="200" cy="200" r="90"/><circle cx="200" cy="200" r="40" fill="currentColor" stroke="none"/></svg>';
 ---
 <Layout
-  title={product?.name || 'Product'}
-  description={productPlainDescription.slice(0, 160)}
+  title={isAbada ? 'Capoeira Abada Joggers — Premium Training' : (product?.name || 'Product')}
+  description={isAbada
+    ? 'Shop premium Capoeira abadas online — 4-way stretch fabric, tapered jogger fit, elastic waistband, and zippered pocket. Fast shipping and lasting comfort.'
+    : productPlainDescription.slice(0, 160)}
   ogImage={productImageUrl}
 >
   <Fragment slot="head">
@@ -113,238 +177,276 @@ const productSchema = {
       currency: 'USD',
     });
   </script>
-  <section class="product-sale-page">
-    <div class="product-page-nav main-grid">
-      <Nav />
-    </div>
 
-    <div class="product-main-layout">
-      <!-- Thumbnail strip -->
-      <div class="thumbnail-strip" id="thumbnailContainer">
-        {product?.images && product.images.slice(0, 4).map((img: any, idx: number) => (
-          <button
-            class={`thumbnail-btn${idx === 0 ? ' active' : ''}`}
-            data-index={idx}
-            onclick="swapImages(this)"
-            type="button"
-            aria-label={`View image ${idx + 1}`}
-          >
-            <img
-              src={img.file.url}
-              alt={`${product.name} - image ${idx + 1}`}
-              loading="lazy"
-              width="85"
-              height="85"
-            />
-          </button>
-        ))}
-      </div>
-
-      <!-- Main product image -->
-      <div class="product-main-image-wrap">
-        {product?.images && product.images[0] && (
-          <img
-            src={product.images[0].file.url}
-            alt={product.name}
-            class="main-product-image"
-            id="mainImage"
-            width="442"
-            height="449"
-          />
-        )}
-      </div>
-
-      <!-- Product details -->
-      <div class="product-details-col">
-        {product && (
-          <>
-            <h1 class="product-name">{product.name}</h1>
-            {product.content?.subtext && <p class="product-subline">{product.content.subtext}</p>}
-            {!product.content?.subtext && product.name === 'Abada Joggers' && (
-              <p class="product-subline"><em>Unisex Mid-rise 2.0</em></p>
-            )}
-
-            <p class="product-price-tag">${product.price} USD</p>
-
-            {totalReviews > 0 && (
-              <div class="product-stars-row">
-                <div class="stars-inline">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <span class={`star ${i < Math.round(averageRating) ? 'filled' : 'empty'}`}>
-                      {i < Math.round(averageRating) ? '★' : '☆'}
-                    </span>
-                  ))}
-                </div>
-                <span class="stars-count">({totalReviews})</span>
-              </div>
-            )}
-
-            {product.description && (
-              <div class="product-description" set:html={product.description} />
-            )}
-
-            {product.name === 'Abada Joggers' && (
-              <div class="product-features-row">
-                <div class="product-feature-item">
-                  <Image src={fabricIcon} alt="4-way stretch" class="product-feature-icon" />
-                  <span>4-Way Stretch</span>
-                </div>
-                <div class="product-feature-item">
-                  <Image src={waistbandIcon} alt="elastic waistband" class="product-feature-icon" />
-                  <span>Elastic Waistband</span>
-                </div>
-                <div class="product-feature-item">
-                  <Image src={taperIcon} alt="tapered fit" class="product-feature-icon" />
-                  <span>Tapered Fit</span>
-                </div>
-                <div class="product-feature-item">
-                  <Image src={zipperIcon} alt="zippered pocket" class="product-feature-icon" />
-                  <span>Zippered Pocket</span>
-                </div>
-              </div>
-            )}
-
-            {product.options && (
-              <div class="product-options">
-                {product.options.map((option: any) => (
-                  <div class="option-group">
-                    <div class="size-selector-header">
-                      <label class="size-label">Select your Size</label>
-                      <a href="/abada-joggers-landing/#fit-finder" class="size-guide-link">Size guide</a>
-                    </div>
-                    <div class="size-boxes" role="radiogroup" aria-label={option.name}>
-                      {option.values && option.values.map((value: any) => (
-                        <button
-                          type="button"
-                          class="size-box"
-                          data-size={value.name}
-                          data-option-id={value.id}
-                          data-option-name={option.name}
-                          role="radio"
-                          aria-checked="false"
-                          onclick="selectSize(this)"
-                        >
-                          {value.name}
-                        </button>
-                      ))}
-                    </div>
-                    <input type="hidden" id={option.name} name={option.name} value="" />
-                  </div>
-                ))}
-
-                <div class="quantity-row">
-                  <span class="quantity-label">Quantity:</span>
-                  <div class="quantity-selector">
-                    <button type="button" class="qty-btn" onclick="changeQty(-1)">−</button>
-                    <span class="qty-value" id="qtyValue">1</span>
-                    <button type="button" class="qty-btn" onclick="changeQty(1)">+</button>
-                  </div>
-                </div>
-              </div>
-            )}
-
-            <div id="stockAlert" class="stock-alert-banner" style="display: none;">
-              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                <path d="M10 0C4.48 0 0 4.48 0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0ZM11 15H9V13H11V15ZM11 11H9V5H11V11Z" fill="currentColor"/>
-              </svg>
-              <span>Only <strong id="stockCount">0</strong> left in stock - Order soon!</span>
+  <div class="hm-page" data-theme="light">
+    <section class="pg-buy">
+      <nav class="hm-wrap pg-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Abadás</span></nav>
+      <div class="hm-wrap pg-buy__grid">
+        <div class="pg-gallery">
+          <div class="dd-tilt">
+            <div class="pg-stage dd-tilt__body">
+              <Fragment set:html={rings('pg-stage__ring')} />
+              {images.map((img: any, idx: number) => (
+                <img
+                  class="pg-slide pg-slide--swell"
+                  data-on={idx === 0 ? '1' : '0'}
+                  data-slide={idx}
+                  src={img.file.url}
+                  alt={idx === 0 ? product.name : `${product.name} - image ${idx + 1}`}
+                  width="600"
+                  height="624"
+                  loading={idx === 0 ? 'eager' : 'lazy'}
+                />
+              ))}
+              {isAbada && <span class="dd-pcard__badge">Mid-rise 2.0</span>}
+              <div class="dd-pcard__glare"></div>
             </div>
-
-            <button
-              id="addToCart"
-              onclick={`addToCart('${product.id}')`}
-              class="add-to-cart-btn"
-            >
-              ADD TO CART
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M17 18C15.89 18 15 18.89 15 20C15 20.5304 15.2107 21.0391 15.5858 21.4142C15.9609 21.7893 16.4696 22 17 22C17.5304 22 18.0391 21.7893 18.4142 21.4142C18.7893 21.0391 19 20.5304 19 20C19 18.89 18.1 18 17 18M1 2H3L3.73 5.97M5 14H19L23 6H7.25L8.27 11H18.5M5 14L3.73 5.97M5 14L3 16H19" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </button>
-          </>
-        )}
-      </div>
-    </div>
-
-    <!-- Reviews Section -->
-    <div class="product-reviews-section">
-      <div class="reviews-header-row">
-        <h2 class="reviews-heading">Customer Reviews</h2>
-        <button class="leave-review-btn" onclick="openReviewModal()">Leave a review</button>
-      </div>
-
-      {totalReviews > 0 && (
-        <div class="reviews-summary">
-          <div class="reviews-score-block">
-            <p class="score-number">{averageRating.toFixed(2)}</p>
-            <div class="stars-inline">
-              {Array.from({ length: 5 }).map((_, i) => (
-                <span class={`star ${i < Math.round(averageRating) ? 'filled' : 'empty'}`}>
-                  {i < Math.round(averageRating) ? '★' : '☆'}
-                </span>
+          </div>
+          {images.length > 1 && (
+            <div class="pg-thumbs" role="group" aria-label="Product images">
+              {images.map((img: any, idx: number) => (
+                <button type="button" class="pg-thumb" data-on={idx === 0 ? '1' : '0'} data-slide={idx} aria-label={`Show image ${idx + 1}`} aria-pressed={idx === 0 ? 'true' : 'false'}>
+                  <img src={img.file.url} alt="" width="120" height="120" loading="lazy" />
+                </button>
               ))}
             </div>
-            <p class="score-total">{totalReviews} reviews</p>
-          </div>
-          <div class="rating-bars">
-            {ratingCounts.map(({ star, count }) => (
-              <div class="rating-bar-row">
-                <span class="rating-bar-label">{star}</span>
-                <div class="rating-bar-track">
-                  <div
-                    class={`rating-bar-fill ${star === 5 ? 'bar-amber' : 'bar-gray'}`}
-                    style={`width: ${totalReviews > 0 ? (count / totalReviews) * 100 : 0}%`}
-                  />
-                </div>
+          )}
+        </div>
+
+        <div class="pg-info">
+          {subtext && <p class="hm-eyebrow">{subtext}</p>}
+          <h1 class="pg-title product-name">{isAbada ? 'Abadá Jogger' : product?.name}</h1>
+          {totalReviews > 0 && (
+            <a class="pg-rate" href="#reviews"><span class="dd-stars" aria-label={`${averageRating} out of 5 stars`}><span aria-hidden="true">★★★★★</span> {averageRating.toFixed(1)}</span><span>{totalReviews} verified reviews</span></a>
+          )}
+          <p class="pg-price">${priceLabel} {isAbada && <small>US shipping $3.97</small>}</p>
+          {product?.description && <div class="pg-desc" set:html={product.description} />}
+          {isAbada && (
+            <ul class="pg-feats">
+              <li><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4"/></svg>4-way stretch</li>
+              <li><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14l-3 18H8z"/></svg>Tapered fit</li>
+              <li><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9c6 3 12 3 18 0M3 15c6 3 12 3 18 0"/></svg>Elastic waistband</li>
+              <li><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M12 8v5"/></svg>Zippered pocket</li>
+            </ul>
+          )}
+
+          {product?.options && product.options.map((option: any) => (
+            <div class="pg-sizes" role="radiogroup" aria-labelledby={`opt-${option.id}`}>
+              <p class="pg-label" id={`opt-${option.id}`}>{option.name === 'Size' ? 'Size' : option.name} {isAbada && option.name === 'Size' && <a class="dd-link" href="#fit">Find my size</a>}</p>
+              <div class="dd-size">
+                {option.values && option.values.map((value: any) => (
+                  <label>
+                    <input type="radio" class="pg-opt" name={`opt-${option.name}`} value={value.id} data-option-name={option.name} data-size={value.name} />
+                    <span>{value.name}</span>
+                  </label>
+                ))}
               </div>
+            </div>
+          ))}
+          <p role="status" class="pg-hint" id="sizeHint" hidden>Pick a size to add it to your cart.</p>
+
+          <div class="pg-buyrow" id="buyRow">
+            <div class="pg-qty" role="group" aria-label="Quantity">
+              <button type="button" aria-label="Decrease quantity" data-qty="-1"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+              <output id="qtyValue" aria-live="polite">1</output>
+              <button type="button" aria-label="Increase quantity" data-qty="1"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+            </div>
+            <button type="button" id="addToCart" class="dd-btn dd-btn--accent dd-btn--lg hm-mag js-add" data-product-id={product?.id} data-product-name={product?.name} data-price={product?.price} data-state="idle">
+              <span class="dd-btn__label">Add to cart · ${priceLabel}</span>
+            </button>
+          </div>
+          {isAbada && (
+            <ul class="pg-promises">
+              <li><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><span>Ships in 1–3 business days. Delivery in 4–7 business days in the US, 7–21 internationally.</span></li>
+              <li><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3l4 4-4 4M21 7H8a4 4 0 0 0-4 4M7 21l-4-4 4-4M3 17h13a4 4 0 0 0 4-4"/></svg><span>Size exchanges always accepted. Return shipping is paid by the buyer.</span></li>
+              <li><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg><span>30-day returns on unused items in the original packaging. <a class="dd-link" href="/return-policy/">Shipping &amp; returns</a></span></li>
+            </ul>
+          )}
+        </div>
+      </div>
+    </section>
+
+    {isAbada && (
+      <section class="hm-section" id="fixes">
+        <div class="hm-wrap">
+          <div class="hm-head dd-reveal">
+            <p class="hm-eyebrow">Tired of uniforms that hinder your game?</p>
+            <h2 class="hm-h2">Every annoyance, fixed.</h2>
+            <p class="hm-lede">Crafted by someone who has felt your pain: pants that slip, pinch, show through or end up at the tailor.</p>
+          </div>
+          <div class="pg-fixes">
+            {[
+              ['They don’t stay up without a cord.', 'Elastic waistband', 'Stays put on its own, so the cord is optional.'],
+              ['Too tight around the hips, too loose at the legs.', 'Tapered jogger fit', 'A modern cut with elastic ankles, so there is no tailoring.'],
+              ['Low cuts are very uncomfortable.', 'Mid-rise waist', 'Sits where it should, through kicks and floor work.'],
+              ['The fabric is thin and see-through.', 'Thicker, high-quality material', 'Chosen so you can move, kick and train without worrying.'],
+            ].map(([was, fix, body], i) => (
+              <article class="pg-fix dd-reveal" style={`--i:${i}`}>
+                <p class="pg-fix__was"><span class="hm-sr">Problem: </span>{was}</p>
+                <span class="pg-fix__arrow" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                <h3><span class="hm-sr">Fix: </span>{fix}</h3>
+                <p>{body}</p>
+              </article>
             ))}
           </div>
         </div>
-      )}
+      </section>
+    )}
 
-      <hr class="reviews-divider" />
+    {isAbada && (
+      <section class="hm-section hm-section--sunken" id="community">
+        <div class="hm-wrap">
+          <div class="hm-head dd-reveal">
+            <p class="hm-eyebrow">Tested and loved by the capoeira community</p>
+            <h2 class="hm-h2">Your favorite capoeirista’s favorite abadás.</h2>
+          </div>
+          <div class="pg-clips">
+            {CLIPS.map((c, i) => (
+              <figure class="pg-clip dd-reveal" style={`--i:${i}`}>
+                <video class="js-clip" muted loop playsinline preload="none" poster={c.poster.src} aria-label={c.alt}>
+                  <source src={c.video} type="video/webm" />
+                </video>
+                <figcaption><a href={c.url} target="_blank" rel="noopener">{c.handle}</a></figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
 
-      {reviews.length > 0 ? (
-        <ul class="reviews-list">
-          {reviews.map((review: any) => (
-            <li class="review-item">
-              <div class="review-avatar">
-                <span class="review-avatar-initials">
-                  {review.author ? review.author.charAt(0).toUpperCase() : '?'}
-                </span>
+    {isAbada && (
+      <section class="hm-section" id="fit">
+        <div class="hm-wrap pg-fit">
+          <div class="pg-finder dd-reveal">
+            <p class="hm-eyebrow">Find your perfect fit</p>
+            <h2 class="hm-h2" style="margin:16px 0 12px">Two questions, one size.</h2>
+            <p class="hm-lede" style="margin-bottom:32px">Tell us your waist and how you like your pants to sit, and we’ll recommend a size.</p>
+            <div class="pg-step">
+              <label class="pg-label" for="ffWaist">1. What is your waist size? <b class="pg-waist" id="ffWaistLabel">32″</b></label>
+              <input class="pg-range" id="ffWaist" type="range" min="26" max="40" step="0.5" value="32" />
+              <div class="pg-range__ends" aria-hidden="true"><span>26″</span><span>40″</span></div>
+              <p class="hm-quiet">Wrap a measuring tape around your natural waistline, the narrowest part of your torso, usually just above the belly button. Keep it snug but not tight.</p>
+            </div>
+            <div class="pg-step" role="radiogroup" aria-labelledby="ffPrefLabel">
+              <p class="pg-label" id="ffPrefLabel">2. How do you like your fit?</p>
+              <div class="dd-size pg-prefs">
+                {[
+                  ['snug', 'Snug', 'Close to the body, athletic feel'],
+                  ['just-right', 'Just right', 'Balanced comfort and movement'],
+                  ['relaxed', 'Relaxed', 'Loose and flowy, extra room'],
+                ].map(([v, label, note]) => (
+                  <label><input type="radio" name="ff-pref" value={v} checked={v === 'just-right'} /><span><strong>{label}</strong><small>{note}</small></span></label>
+                ))}
               </div>
-              <div class="review-body">
-                <div class="review-meta-row">
-                  <span class="review-author">{review.author?.toUpperCase()}</span>
-                  <span class="review-verified">✓ Verified Buyer</span>
-                </div>
-                <div class="stars-inline review-stars">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <span class={`star ${i < review.review_score ? 'filled' : 'empty'}`}>
-                      {i < review.review_score ? '★' : '☆'}
-                    </span>
+            </div>
+            <div class="pg-result">
+              <div class="pg-result__size" aria-live="polite"><span class="hm-sr">Recommended size: </span><span id="ffRec">M</span></div>
+              <div class="pg-result__txt"><strong>Your recommended size</strong><span>The waistband is elastic, so there is some flexibility in each range.</span></div>
+              <button type="button" class="dd-btn dd-btn--lg hm-mag" id="ffUse" data-state="idle"><span class="dd-btn__label">Use size M</span></button>
+            </div>
+          </div>
+          <div class="pg-chart dd-reveal" style="--i:1">
+            <h3 class="pg-chart__h">Full size chart <small>inches</small></h3>
+            <div class="pg-chart__scroll">
+              <table class="pg-table">
+                <thead><tr><th scope="col">Size</th><th scope="col">Waist</th><th scope="col">Hip width</th><th scope="col">Thigh</th><th scope="col">Rising length</th><th scope="col">Bottom width</th><th scope="col">Inseam</th></tr></thead>
+                <tbody>
+                  {SIZE_CHART.map((r) => (
+                    <tr data-size={r[0]} data-hl={r[0] === 'M' ? '1' : '0'}><th scope="row">{r[0]}</th>{r.slice(1).map((c) => <td>{c}</td>)}</tr>
                   ))}
-                </div>
-                <h3 class="review-title">{review.review_title}</h3>
-                <p class="review-content">{review.review_content}</p>
-              </div>
-              <hr class="review-divider" />
-            </li>
-          ))}
-        </ul>
-      ) : (
-        <p class="no-reviews">Be the first to review this product!</p>
-      )}
-    </div>
-  </section>
+                </tbody>
+              </table>
+            </div>
+            <p class="hm-quiet" style="margin-top:16px">Unisex cut. Not sure? Size exchanges are always accepted; return shipping is paid by the buyer.</p>
+          </div>
+        </div>
+      </section>
+    )}
 
-  <!-- Review Modal -->
-  <div id="reviewModal" class="modal-overlay" aria-modal="true" role="dialog" aria-labelledby="modalTitle">
-    <div class="modal-content">
-      <button class="modal-close" onclick="closeReviewModal()" aria-label="Close review form">✕</button>
-      <h2 id="modalTitle" class="modal-form-title">Write a Review</h2>
+    <section class="hm-reviews" id="reviews" data-theme="ink">
+      <Fragment set:html={rings('hm-reviews__ring')} />
+      <div class="hm-wrap">
+        <div class="hm-reviews__top dd-reveal">
+          <div class="hm-head" style="margin:0">
+            <p class="hm-eyebrow">Customer reviews</p>
+            <h2 class="hm-h2">{totalReviews > 0 ? `${totalReviews} reviews. ${fiveStar} five-star ratings.` : 'Be the first to review.'}</h2>
+          </div>
+          {totalReviews > 0 && <div class="hm-score"><b>{averageRating.toFixed(1)}</b><span>average from verified buyers</span></div>}
+        </div>
+        {totalReviews > 0 && (
+          <div class="pg-filters" role="group" aria-label="Filter reviews">
+            {FILTERS.map(([key, label], i) => (
+              <button type="button" class="pg-chipbtn js-rfilter" data-filter={key} data-on={i === 0 ? '1' : '0'} aria-pressed={i === 0 ? 'true' : 'false'}>{label}</button>
+            ))}
+          </div>
+        )}
+        <div class="pg-reviewgrid" id="reviewGrid">
+          {reviewItems.map((r: any, i: number) => (
+            <article class="dd-review pg-in js-review" data-tags={r.tags} hidden={i >= 6}>
+              <span class="dd-stars" aria-label={`${r.review_score} out of 5 stars`}><span aria-hidden="true">{'★'.repeat(r.review_score)}</span> {r.review_score.toFixed(1)}</span>
+              {r.review_title && <h3 class="hm-review-title">{r.review_title}</h3>}
+              <p class="dd-review__text">{r.review_content}</p>
+              <div class="dd-review__who">{r.author || 'Verified buyer'} <span class="dd-verified"><Fragment set:html={check} />Verified buyer</span></div>
+            </article>
+          ))}
+        </div>
+        <p class="hm-quiet" id="reviewEmpty" hidden>No reviews mention that yet.</p>
+        <div class="hm-reviews__more" style="gap:16px;flex-wrap:wrap">
+          {totalReviews > 6 && (
+            <button type="button" class="dd-btn dd-btn--lg hm-mag" id="reviewMore"><span class="dd-btn__label">Show more reviews</span></button>
+          )}
+          <button type="button" class="dd-btn dd-btn--ghost dd-btn--lg hm-mag" id="openReview"><span class="dd-btn__label">Leave a review</span></button>
+        </div>
+      </div>
+    </section>
+
+    {isAbada && (
+      <section class="hm-section" id="faq">
+        <div class="hm-wrap hm-faqwrap">
+          <div>
+            <div class="dd-reveal">
+              <p class="hm-eyebrow">Frequently asked questions</p>
+              <h2 class="hm-h2" style="margin-top:16px">Before you order</h2>
+            </div>
+            <div class="hm-faq dd-reveal" style="--i:1">
+              {FAQ.map(([q, a], i) => (
+                <details open={i === 0}><summary>{q}<Fragment set:html={chevron} /></summary><p set:html={a} /></details>
+              ))}
+            </div>
+          </div>
+          <aside class="pg-specs dd-reveal" style="--i:2">
+            <h3>Details at a glance</h3>
+            <dl>
+              <div><dt>Fit</dt><dd>Unisex, mid-rise 2.0, tapered</dd></div>
+              <div><dt>Fabric</dt><dd>4-way stretch</dd></div>
+              <div><dt>Composition</dt><dd>Nylon and elastane</dd></div>
+              <div><dt>Waist</dt><dd>Elastic waistband</dd></div>
+              <div><dt>Pocket</dt><dd>Zippered back pocket</dd></div>
+              <div><dt>Sizes</dt><dd>XS, S, M, L, XL</dd></div>
+              <div><dt>Care</dt><dd>No bleach. Otherwise wash and dry like athletic pants.</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+    )}
+
+    <div class="pg-buybar" id="buyBar" data-on="0" role="region" aria-label="Quick buy">
+      <div class="hm-wrap pg-buybar__in">
+        {images[0] && <img src={images[0].file.url} alt="" width="52" height="52" />}
+        <p class="pg-buybar__t">{isAbada ? 'Abadá Jogger' : product?.name}<span id="buyBarSize">Pick a size · ${priceLabel}</span></p>
+        <button type="button" class="dd-btn dd-btn--accent hm-mag js-add" data-product-id={product?.id} data-product-name={product?.name} data-price={product?.price} data-state="idle"><span class="dd-btn__label">Add to cart</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reseñas: formulario de Netlify (nombre y campos sin cambios; lo procesa add-review.js) -->
+  <div id="reviewModal" class="pg-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="pg-modal__box hm-page">
+      <button type="button" class="pg-modal__close" id="closeReview" aria-label="Close review form">✕</button>
+      <h2 id="modalTitle">Write a review</h2>
       <form
         id="reviewForm"
-        class="review-modal-form"
+        class="hm-form"
         name="review-form"
         method="POST"
         data-netlify="true"
@@ -353,848 +455,244 @@ const productSchema = {
       >
         <p hidden><label>Don't fill this out if you're human: <input name="bot-field" /></label></p>
         <input type="hidden" name="product_title" value={product?.slug || ''} />
-        <div class="form-row">
-          <div class="form-group">
-            <label for="reviewAuthor">Name *</label>
-            <input type="text" id="reviewAuthor" name="author" required />
+        <div class="pg-twocol">
+          <label>Name *<input class="dd-field" type="text" name="author" required autocomplete="name" /></label>
+          <label>Email *<input class="dd-field" type="email" name="email" required autocomplete="email" /></label>
+        </div>
+        <fieldset>
+          <legend>Rating *</legend>
+          <div class="pg-stars-in">
+            {[5, 4, 3, 2, 1].map((n) => (
+              <>
+                <input type="radio" id={`rating-${n}`} name="review_score" value={n} required={n === 5} />
+                <label for={`rating-${n}`} title={`${n} star${n > 1 ? 's' : ''}`}>★<span class="hm-sr">{n} star{n > 1 ? 's' : ''}</span></label>
+              </>
+            ))}
           </div>
-          <div class="form-group">
-            <label for="reviewEmail">Email *</label>
-            <input type="email" id="reviewEmail" name="email" required />
-          </div>
-        </div>
-        <div class="form-group">
-          <label>Rating *</label>
-          <div class="star-rating">
-            <input type="radio" id="rating-5" name="review_score" value="5" required /><label for="rating-5" title="5 stars">★</label>
-            <input type="radio" id="rating-4" name="review_score" value="4" /><label for="rating-4" title="4 stars">★</label>
-            <input type="radio" id="rating-3" name="review_score" value="3" /><label for="rating-3" title="3 stars">★</label>
-            <input type="radio" id="rating-2" name="review_score" value="2" /><label for="rating-2" title="2 stars">★</label>
-            <input type="radio" id="rating-1" name="review_score" value="1" /><label for="rating-1" title="1 star">★</label>
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="reviewTitle">Review Title *</label>
-          <input type="text" id="reviewTitle" name="review_title" required />
-        </div>
-        <div class="form-group">
-          <label for="reviewContent">Your Review *</label>
-          <textarea id="reviewContent" name="review_content" rows={5} required></textarea>
-        </div>
-        <button type="submit" class="submit-review-btn">Submit Review</button>
+        </fieldset>
+        <label>Review title *<input class="dd-field" type="text" name="review_title" required /></label>
+        <label>Your review *<textarea class="dd-field" name="review_content" rows="5" required></textarea></label>
+        <button type="submit" class="dd-btn dd-btn--accent dd-btn--lg"><span class="dd-btn__label">Submit review</span></button>
       </form>
     </div>
   </div>
 </Layout>
 
-<style>
-  /* ─── Page wrapper ─── */
-  .product-sale-page {
-    background: #d2eaef;
-    min-height: 100vh;
-  }
-
-  .product-page-nav {
-    background: #d2eaef;
-  }
-
-  /* ─── Main product layout ─── */
-  .product-main-layout {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-    padding: 2rem 1.5rem 4rem;
-    max-width: 1400px;
-    margin: 0 auto;
-    background: #d2eaef;
-  }
-
-  @media (min-width: 900px) {
-    .product-main-layout {
-      grid-template-columns: 100px 1fr 1fr;
-      align-items: start;
-      padding: 3rem 2rem;
-    }
-  }
-
-  /* ─── Thumbnail strip ─── */
-  .thumbnail-strip {
-    display: flex;
-    flex-direction: row;
-    gap: 0.75rem;
-    overflow-x: auto;
-  }
-
-  @media (min-width: 900px) {
-    .thumbnail-strip {
-      flex-direction: column;
-      overflow-x: visible;
-    }
-  }
-
-  .thumbnail-btn {
-    background: #f8f8f8;
-    border: 2px solid transparent;
-    border-radius: 15px;
-    padding: 4px;
-    cursor: pointer;
-    transition: border-color 0.2s;
-    flex-shrink: 0;
-    width: 85px;
-    height: 85px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-  }
-
-  .thumbnail-btn.active,
-  .thumbnail-btn:hover {
-    border-color: #0f8095;
-  }
-
-  .thumbnail-btn img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-  }
-
-  /* ─── Main image ─── */
-  .product-main-image-wrap {
-    background: #f8f8f8;
-    border-radius: 15px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 1.5rem;
-    min-height: 320px;
-  }
-
-  .main-product-image {
-    width: 100%;
-    height: auto;
-    max-height: 449px;
-    object-fit: contain;
-    display: block;
-  }
-
-  /* ─── Product details ─── */
-  .product-details-col {
-    padding: 0.5rem 0;
-  }
-
-  .product-name {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 2rem;
-    font-weight: 700;
-    color: #434343;
-    margin: 0 0 0.25rem;
-    line-height: 1.3;
-  }
-
-  .product-subline {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.375rem;
-    font-style: italic;
-    color: #434343;
-    margin: 0 0 0.75rem;
-  }
-
-  .product-price-tag {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.125rem;
-    font-weight: 500;
-    color: #434343;
-    margin: 0 0 0.5rem;
-  }
-
-  .product-stars-row {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    margin-bottom: 0.75rem;
-  }
-
-  .stars-inline {
-    display: flex;
-    gap: 2px;
-  }
-
-  .star.filled { color: #f5a623; font-size: 1.1rem; }
-  .star.empty  { color: #d9d9d9; font-size: 1.1rem; }
-
-  .stars-count {
-    font-size: 0.9rem;
-    color: #666;
-  }
-
-  .product-description {
-    font-size: 1rem;
-    color: #434343;
-    line-height: 1.6;
-    margin-bottom: 1rem;
-  }
-
-  /* ─── Feature icons row ─── */
-  .product-features-row {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 0.5rem;
-    margin-bottom: 1.5rem;
-    text-align: center;
-  }
-
-  .product-feature-item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.35rem;
-    font-size: 0.8rem;
-    color: #434343;
-    font-family: 'DM Sans', sans-serif;
-  }
-
-  .product-feature-icon {
-    width: 36px;
-    height: 36px;
-    object-fit: contain;
-  }
-
-  /* ─── Size selector ─── */
-  .option-group {
-    margin-bottom: 1.25rem;
-  }
-
-  .size-selector-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 0.5rem;
-  }
-
-  .size-label {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: #434343;
-  }
-
-  .size-guide-link {
-    font-size: 0.85rem;
-    color: #434343;
-    text-decoration: underline;
-  }
-
-  .size-boxes {
-    display: flex;
-    gap: 0.5rem;
-    flex-wrap: wrap;
-  }
-
-  .size-box {
-    background: #f8f8f8;
-    border: 1.5px solid transparent;
-    border-radius: 15px;
-    width: 40px;
-    height: 40px;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.875rem;
-    font-weight: 500;
-    color: #434343;
-    cursor: pointer;
-    transition: border-color 0.2s;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .size-box.selected,
-  .size-box[aria-checked="true"] {
-    border-color: #0f8095;
-  }
-
-  /* ─── Quantity ─── */
-  .quantity-row {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    margin-bottom: 1rem;
-  }
-
-  .quantity-label {
-    font-size: 0.875rem;
-    color: #434343;
-    font-family: 'DM Sans', sans-serif;
-  }
-
-  .quantity-selector {
-    display: flex;
-    align-items: center;
-    border: 1.5px solid #0f8095;
-    border-radius: 15px;
-    overflow: hidden;
-    background: white;
-  }
-
-  .qty-btn {
-    background: none;
-    border: none;
-    padding: 0.4rem 0.75rem;
-    cursor: pointer;
-    font-size: 1.1rem;
-    color: #434343;
-    font-family: 'DM Sans', sans-serif;
-  }
-
-  .qty-value {
-    padding: 0.4rem 0.5rem;
-    font-size: 0.875rem;
-    font-family: 'DM Sans', sans-serif;
-    min-width: 24px;
-    text-align: center;
-  }
-
-  /* ─── Stock alert ─── */
-  .stock-alert-banner {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    background: #fff3cd;
-    border: 1px solid #ffc107;
-    color: #856404;
-    padding: 0.75rem 1rem;
-    border-radius: 6px;
-    margin-bottom: 1rem;
-    font-size: 0.9rem;
-  }
-
-  /* ─── Add to cart button ─── */
-  .add-to-cart-btn {
-    width: 100%;
-    background: #4f646f;
-    color: white;
-    border: none;
-    border-radius: 30px;
-    padding: 1.1rem 2rem;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.2rem;
-    font-weight: 600;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.75rem;
-    transition: background-color 0.2s;
-    letter-spacing: 0.05em;
-  }
-
-  .add-to-cart-btn:hover {
-    background: #3d5059;
-  }
-
-  /* ─── Reviews section ─── */
-  .product-reviews-section {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 3rem 2rem 5rem;
-    background-color: white;
-  }
-
-  .reviews-header-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 1rem;
-    margin-bottom: 2rem;
-  }
-
-  .reviews-heading {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 2.625rem;
-    font-weight: 700;
-    color: #434343;
-    letter-spacing: -0.025rem;
-    margin: 0;
-  }
-
-  .leave-review-btn {
-    background: #f5a623;
-    color: white;
-    border: none;
-    border-radius: 30px;
-    padding: 0.9rem 2rem;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.1rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background-color 0.2s;
-    white-space: nowrap;
-  }
-
-  .leave-review-btn:hover {
-    background: #e09620;
-  }
-
-  /* ─── Rating summary ─── */
-  .reviews-summary {
-    display: flex;
-    gap: 3rem;
-    align-items: flex-start;
-    margin-bottom: 2rem;
-    flex-wrap: wrap;
-  }
-
-  .reviews-score-block {
-    text-align: center;
-    min-width: 100px;
-  }
-
-  .score-number {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 3.625rem;
-    font-weight: 700;
-    color: #434343;
-    line-height: 1;
-    margin: 0 0 0.25rem;
-  }
-
-  .score-total {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1rem;
-    color: #434343;
-    margin: 0.25rem 0 0;
-  }
-
-  .rating-bars {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    min-width: 200px;
-    max-width: 300px;
-  }
-
-  .rating-bar-row {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-
-  .rating-bar-label {
-    font-size: 0.9rem;
-    color: #434343;
-    width: 1rem;
-    text-align: right;
-    flex-shrink: 0;
-  }
-
-  .rating-bar-track {
-    flex: 1;
-    height: 9px;
-    background: #d9d9d9;
-    border-radius: 3px;
-    overflow: hidden;
-  }
-
-  .rating-bar-fill {
-    height: 100%;
-    border-radius: 3px;
-  }
-
-  .bar-amber { background: #f5a623; }
-  .bar-gray  { background: #d9d9d9; }
-
-  .reviews-divider {
-    border: none;
-    border-top: 1px solid #e0e0e0;
-    margin: 1.5rem 0;
-  }
-
-  /* ─── Review list ─── */
-  .reviews-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-  }
-
-  .review-item {
-    display: grid;
-    grid-template-columns: 70px 1fr;
-    gap: 1rem;
-    position: relative;
-    padding-bottom: 2rem;
-    margin-bottom: 1rem;
-  }
-
-  .review-avatar {
-    width: 70px;
-    height: 70px;
-    background: #d2eaef;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-
-  .review-avatar-initials {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: #4f646f;
-  }
-
-  .review-body {
-    grid-column: 2;
-  }
-
-  .review-meta-row {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    margin-bottom: 0.25rem;
-  }
-
-  .review-author {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.875rem;
-    font-weight: 700;
-    color: #002228;
-    letter-spacing: 0.125rem;
-  }
-
-  .review-verified {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.875rem;
-    color: #0f8095;
-  }
-
-  .review-stars {
-    margin-bottom: 0.25rem;
-  }
-
-  .review-title {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1rem;
-    font-weight: 600;
-    color: #434343;
-    margin: 0 0 0.4rem;
-  }
-
-  .review-content {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1rem;
-    line-height: 1.7;
-    color: #434343;
-    margin: 0;
-  }
-
-  .review-divider {
-    grid-column: 1 / -1;
-    border: none;
-    border-top: 1px solid #e0e0e0;
-    margin: 0;
-  }
-
-  .no-reviews {
-    color: #666;
-    font-style: italic;
-  }
-
-  /* ─── Modal ─── */
-  .modal-overlay {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.55);
-    z-index: 1000;
-    align-items: center;
-    justify-content: center;
-    padding: 1rem;
-  }
-
-  .modal-overlay.open {
-    display: flex;
-  }
-
-  .modal-content {
-    background: white;
-    border-radius: 12px;
-    padding: 2.5rem;
-    max-width: 600px;
-    width: 100%;
-    max-height: 90vh;
-    overflow-y: auto;
-    position: relative;
-  }
-
-  .modal-close {
-    position: absolute;
-    top: 1rem;
-    right: 1rem;
-    background: none;
-    border: none;
-    font-size: 1.25rem;
-    cursor: pointer;
-    color: #666;
-    line-height: 1;
-    padding: 0.25rem;
-  }
-
-  .modal-form-title {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: #434343;
-    margin: 0 0 1.5rem;
-  }
-
-  .review-modal-form .form-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-  }
-
-  .review-modal-form .form-group {
-    display: flex;
-    flex-direction: column;
-    gap: 0.4rem;
-    margin-bottom: 1rem;
-  }
-
-  .review-modal-form label {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: #434343;
-  }
-
-  .review-modal-form input,
-  .review-modal-form textarea {
-    border: 1px solid #ddd;
-    border-radius: 6px;
-    padding: 0.6rem 0.75rem;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1rem;
-    color: #434343;
-    transition: border-color 0.2s;
-  }
-
-  .review-modal-form input:focus,
-  .review-modal-form textarea:focus {
-    outline: none;
-    border-color: #0f8095;
-  }
-
-  /* Star rating input */
-  .star-rating {
-    display: flex;
-    flex-direction: row-reverse;
-    align-self: baseline;
-    gap: 4px;
-    font-size: 1.75rem;
-  }
-
-  .star-rating input { 
-    display: none; 
-  }
-
-  .star-rating label {
-    color: #d9d9d9;
-    cursor: pointer;
-    font-weight: normal;
-    transition: color 0.15s;
-    font-size: 2rem;
-  }
-
-  .star-rating input:checked ~ label,
-  .star-rating label:hover,
-  .star-rating label:hover ~ label {
-    color: #f5a623;
-  }
-
-  .submit-review-btn {
-    width: 100%;
-    background: #0f8095;
-    color: white;
-    border: none;
-    border-radius: 30px;
-    padding: 0.9rem;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 1rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background-color 0.2s;
-    margin-top: 0.5rem;
-  }
-
-  .submit-review-btn:hover {
-    background: #0a6b7d;
-  }
+<style is:global>
+  .pg-slide--swell { object-fit: contain !important; padding: 6%; filter: drop-shadow(0 24px 22px #16262d33); }
+  .pg-desc p { margin: 0 0 12px; }
+  .pg-desc strong { color: var(--text-strong); }
 </style>
 
 <script>
-  // ── Image swap ──
-  function swapImages(el: HTMLElement) {
-    const img = document.getElementById('mainImage') as HTMLImageElement | null;
-    const thumbImg = el.querySelector('img') as HTMLImageElement | null;
-    if (img && thumbImg) {
-      img.src = thumbImg.src;
-    }
-    document.querySelectorAll('.thumbnail-btn').forEach(btn => btn.classList.remove('active'));
-    el.classList.add('active');
-  }
+  import { addProductToCart, runAddButton } from '../scripts/cart-add';
+  const w = window as any;
+  const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // ── Size selection ──
-  function selectSize(el: HTMLElement) {
-    const name = el.dataset.optionName || '';
-    document.querySelectorAll(`.size-box[data-option-name="${name}"]`).forEach(btn => {
-      btn.classList.remove('selected');
-      btn.setAttribute('aria-checked', 'false');
-    });
-    el.classList.add('selected');
-    el.setAttribute('aria-checked', 'true');
-    const hiddenInput = document.getElementById(name) as HTMLInputElement | null;
-    if (hiddenInput) hiddenInput.value = el.dataset.optionId || '';
-    checkStock(el);
-  }
-
-  // Default to the first available size so the cart always receives a valid
-  // variant (prevents adding a base product with no size selected).
-  function selectDefaultSizes() {
-    document.querySelectorAll('.option-group').forEach(group => {
-      const firstBox = group.querySelector('.size-box') as HTMLElement | null;
-      if (firstBox && !group.querySelector('.size-box.selected')) {
-        selectSize(firstBox);
-      }
-    });
-  }
-  selectDefaultSizes();
-
-  function checkStock(el: HTMLElement) {
-    const alert = document.getElementById('stockAlert');
-    const count = document.getElementById('stockCount');
-    if (!alert || !count) return;
-    const optionId = el.dataset.optionId;
-    if (!optionId) return;
-    alert.style.display = 'none';
-  }
-
-  // ── Quantity ──
-  let qty = 1;
-  function changeQty(delta: number) {
-    qty = Math.max(1, qty + delta);
-    const el = document.getElementById('qtyValue');
-    if (el) el.textContent = String(qty);
-  }
-
-  // ── Review modal ──
-  function openReviewModal() {
-    const modal = document.getElementById('reviewModal');
-    if (modal) {
-      modal.classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-  }
-
-  function closeReviewModal() {
-    const modal = document.getElementById('reviewModal');
-    if (modal) {
-      modal.classList.remove('open');
-      document.body.style.overflow = '';
-    }
-  }
-
-  document.getElementById('reviewModal')?.addEventListener('click', (e) => {
-    if (e.target === document.getElementById('reviewModal')) closeReviewModal();
-  });
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeReviewModal();
-  });
-
-  // ── Swell add to cart ──
-  async function addToCart(productId: string) {
-    const btn = document.getElementById('addToCart') as HTMLButtonElement | null;
-    if (!btn) return;
-    const w = window as any;
-    const orig = btn.innerHTML;
-    btn.textContent = '... adding to cart';
-    btn.disabled = true;
-
-    try {
-      // Reuse the shared Swell instance set up in Layout.astro instead of
-      // spinning up a separate module instance. This keeps the nav cart
-      // count and the cart sidebar in sync with this add.
-      let swell = w.swell;
-      if (typeof w.initializeSwell === 'function') {
-        swell = (await w.initializeSwell()) || w.swell;
-      }
-
-      const options: Record<string, string> = {};
-      document.querySelectorAll('.size-box.selected').forEach((box: Element) => {
-        const el = box as HTMLElement;
-        if (el.dataset.optionName && el.dataset.optionId) {
-          options[el.dataset.optionName] = el.dataset.optionId;
-        }
+  // ── Galería ──
+  const slides = Array.from(document.querySelectorAll<HTMLElement>('.pg-slide'));
+  const thumbs = Array.from(document.querySelectorAll<HTMLButtonElement>('.pg-thumb'));
+  thumbs.forEach((t) => {
+    t.addEventListener('click', () => {
+      const i = t.dataset.slide;
+      slides.forEach((s) => { s.dataset.on = s.dataset.slide === i ? '1' : '0'; });
+      thumbs.forEach((b) => {
+        const on = b.dataset.slide === i;
+        b.dataset.on = on ? '1' : '0';
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
+    });
+  });
 
-      const payload = { product_id: productId, quantity: qty, options };
-      // Add through the cached-cart layer so the data the sidebar reads is
-      // refreshed too; fall back to the raw cart API if it's unavailable.
-      const cart = swell?.cachedCart
-        ? await swell.cachedCart.addItem(payload)
-        : await swell.cart.addItem(payload);
+  // ── Talla y cantidad ──
+  const opts = Array.from(document.querySelectorAll<HTMLInputElement>('.pg-opt'));
+  const hint = document.getElementById('sizeHint');
+  const barSize = document.getElementById('buyBarSize');
+  const priceNum = Number(document.getElementById('addToCart')?.dataset.price || 0);
+  let qty = 1;
 
-      // Refresh the header count badge immediately.
-      w.swellCartCount = cart?.itemQuantity ?? w.swellCartCount ?? 0;
-      if (typeof w.updateCartCount === 'function') w.updateCartCount();
-      if (typeof w.updateCartDisplay === 'function') w.updateCartDisplay();
+  function selectedOptions() {
+    const out: Record<string, string> = {};
+    opts.forEach((o) => { if (o.checked && o.dataset.optionName) out[o.dataset.optionName] = o.value; });
+    return out;
+  }
+  function groupsMissing() {
+    const groups = new Set(opts.map((o) => o.name));
+    return Array.from(groups).some((g) => !opts.some((o) => o.name === g && o.checked));
+  }
+  function selectedSizeName() {
+    const o = opts.find((x) => x.checked && x.dataset.optionName === 'Size') || opts.find((x) => x.checked);
+    return o?.dataset.size || '';
+  }
+  function refreshLabels() {
+    const main = document.querySelector('#addToCart .dd-btn__label');
+    const btn = document.getElementById('addToCart');
+    if (main && btn?.dataset.state !== 'done') main.textContent = `Add to cart · $${(priceNum * qty).toFixed(2)}`;
+    if (barSize) barSize.textContent = `${selectedSizeName() ? 'Size ' + selectedSizeName() : 'Pick a size'} · $${priceNum.toFixed(2)}`;
+  }
+  opts.forEach((o) => o.addEventListener('change', () => { if (hint) hint.hidden = true; refreshLabels(); }));
 
-      // GA4 add_to_cart. window.gtag is defined synchronously in Layout.astro,
-      // so this queues immediately and flushes when gtag.js loads.
-      // Never let analytics break the actual add-to-cart.
-      try {
-        const added = cart?.items?.[cart.items.length - 1];
-        const price = typeof added?.price === 'number' ? added.price : undefined;
-        w.gtag?.('event', 'add_to_cart', {
-          currency: 'USD',
-          value: price != null ? price * qty : undefined,
-          items: [{
-            item_id: productId,
-            item_name: document.querySelector('.product-name')?.textContent?.trim(),
-            price,
-            quantity: qty,
-          }],
-        });
-        w.fbq?.('track', 'AddToCart', {
-          content_type: 'product',
-          content_ids: [productId],
-          value: price != null ? price * qty : undefined,
-          currency: 'USD',
-        });
-      } catch (err) {
-        console.error('GA4 add_to_cart failed:', err);
-      }
+  document.querySelectorAll<HTMLButtonElement>('.pg-qty [data-qty]').forEach((b) => {
+    b.addEventListener('click', () => {
+      qty = Math.min(10, Math.max(1, qty + Number(b.dataset.qty)));
+      const out = document.getElementById('qtyValue');
+      if (out) out.textContent = String(qty);
+      refreshLabels();
+    });
+  });
 
-      // Slide up the checkout confirmation bar.
-      if (typeof w.showCartToast === 'function') w.showCartToast();
-
-      btn.textContent = 'Added!';
-      setTimeout(() => { btn.innerHTML = orig; btn.disabled = false; }, 2000);
-    } catch (err) {
-      console.error('Could not add to cart:', err);
-      btn.innerHTML = orig;
-      btn.disabled = false;
-    }
+  function pickSize(name: string) {
+    const o = opts.find((x) => x.dataset.optionName === 'Size' && x.dataset.size === name);
+    if (o) { o.checked = true; o.dispatchEvent(new Event('change')); }
+    return !!o;
   }
 
-  // expose globally for onclick handlers
-  (window as any).swapImages = swapImages;
-  (window as any).selectSize = selectSize;
-  (window as any).changeQty = changeQty;
-  (window as any).openReviewModal = openReviewModal;
-  (window as any).closeReviewModal = closeReviewModal;
-  (window as any).addToCart = addToCart;
+  // ── Agregar al carrito (Swell) ──
+  function addToCart(btn: HTMLButtonElement) {
+    if (groupsMissing()) {
+      if (hint) hint.hidden = false;
+      document.querySelector('.pg-sizes')?.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'center' });
+      return;
+    }
+    runAddButton(btn, () => addProductToCart({
+      productId: btn.dataset.productId || '',
+      quantity: qty,
+      options: selectedOptions(),
+      itemName: btn.dataset.productName, // mismo nombre que en Swell, para no partir los reportes de GA4
+    }), refreshLabels);
+  }
+  document.querySelectorAll<HTMLButtonElement>('.js-add').forEach((b) => b.addEventListener('click', () => addToCart(b)));
+
+  // ── Barra de compra fija ──
+  const buyRow = document.getElementById('buyRow');
+  const buyBar = document.getElementById('buyBar');
+  if (buyRow && buyBar && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => {
+      const below = !e.isIntersecting && e.boundingClientRect.top < 0;
+      buyBar.dataset.on = below ? '1' : '0';
+    }).observe(buyRow);
+  }
+
+  // ── Buscador de talla (misma lógica y evento que el FitFinder original) ──
+  const SIZES = [
+    { name: 'XS', waistMin: 26, waistMax: 28.5 },
+    { name: 'S', waistMin: 26.5, waistMax: 30 },
+    { name: 'M', waistMin: 30, waistMax: 33 },
+    { name: 'L', waistMin: 33, waistMax: 36 },
+    { name: 'XL', waistMin: 36, waistMax: 39.5 },
+  ];
+  const STORAGE_KEY = 'dendeFitResult';
+  function calculateSize(waist: number, preference: string) {
+    const matches = SIZES.filter((s) => waist >= s.waistMin && waist <= s.waistMax);
+    if (matches.length === 0) {
+      if (waist < SIZES[0].waistMin) return SIZES[0].name;
+      return SIZES[SIZES.length - 1].name;
+    }
+    if (matches.length === 1) return matches[0].name;
+    if (preference === 'relaxed') return matches[matches.length - 1].name;
+    return matches[0].name;
+  }
+  const waistEl = document.getElementById('ffWaist') as HTMLInputElement | null;
+  if (waistEl) {
+    const waistLabel = document.getElementById('ffWaistLabel');
+    const recEl = document.getElementById('ffRec');
+    const useBtn = document.getElementById('ffUse') as HTMLButtonElement | null;
+    const useLabel = useBtn?.querySelector('.dd-btn__label');
+    const prefs = Array.from(document.querySelectorAll<HTMLInputElement>('input[name="ff-pref"]'));
+    let rec = 'M';
+    let tracked = '';
+    const update = () => {
+      const waist = parseFloat(waistEl.value);
+      const pref = prefs.find((p) => p.checked)?.value || 'just-right';
+      rec = calculateSize(waist, pref);
+      waistEl.style.setProperty('--p', (((waist - 26) / 14) * 100).toFixed(1) + '%');
+      if (waistLabel) waistLabel.textContent = `${waist}″`;
+      if (recEl) recEl.textContent = rec;
+      if (useBtn) useBtn.dataset.state = 'idle';
+      if (useLabel) useLabel.textContent = `Use size ${rec}`;
+      document.querySelectorAll<HTMLElement>('.pg-table tbody tr').forEach((tr) => {
+        tr.dataset.hl = tr.dataset.size === rec ? '1' : '0';
+      });
+      return { waist, pref };
+    };
+    waistEl.addEventListener('input', update);
+    prefs.forEach((p) => p.addEventListener('change', update));
+    update();
+    useBtn?.addEventListener('click', () => {
+      const { waist, pref } = update();
+      pickSize(rec);
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ size: rec, waist, preference: pref })); } catch (e) { /* silent */ }
+      const key = `${rec}|${waist}|${pref}`;
+      if (key !== tracked) {
+        tracked = key;
+        w.gtag?.('event', 'fit_finder_complete', { recommended_size: rec, waist_measurement: waist, fit_preference: pref });
+      }
+      useBtn.dataset.state = 'done';
+      if (useLabel) useLabel.textContent = `Size ${rec} selected`;
+      document.querySelector('.pg-sizes')?.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'center' });
+    });
+  }
+  // Talla recomendada guardada en una visita anterior
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+    if (saved?.size) pickSize(saved.size);
+  } catch (e) { /* silent */ }
+  refreshLabels();
+
+  // ── Videos de la comunidad: se reproducen solo cuando están a la vista ──
+  const clips = Array.from(document.querySelectorAll<HTMLVideoElement>('.js-clip'));
+  if (clips.length && !reduced() && 'IntersectionObserver' in window) {
+    const vio = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        const v = en.target as HTMLVideoElement;
+        if (en.isIntersecting) { v.play().catch(() => {}); } else { v.pause(); }
+      });
+    }, { threshold: 0.35 });
+    clips.forEach((v) => vio.observe(v));
+  }
+
+  // ── Reseñas: filtros y "ver más" ──
+  const reviewEls = Array.from(document.querySelectorAll<HTMLElement>('.js-review'));
+  const moreBtn = document.getElementById('reviewMore');
+  const emptyMsg = document.getElementById('reviewEmpty');
+  let filter = 'all';
+  let showAll = false;
+  function renderReviews() {
+    const list = reviewEls.filter((r) => filter === 'all' || (r.dataset.tags || '').split(' ').includes(filter));
+    reviewEls.forEach((r) => { r.hidden = true; });
+    list.slice(0, showAll ? list.length : 6).forEach((r) => { r.hidden = false; });
+    if (moreBtn) moreBtn.hidden = showAll || list.length <= 6;
+    if (emptyMsg) emptyMsg.hidden = list.length > 0;
+  }
+  document.querySelectorAll<HTMLButtonElement>('.js-rfilter').forEach((b) => {
+    b.addEventListener('click', () => {
+      filter = b.dataset.filter || 'all';
+      document.querySelectorAll<HTMLButtonElement>('.js-rfilter').forEach((x) => {
+        const on = x === b;
+        x.dataset.on = on ? '1' : '0';
+        x.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      renderReviews();
+    });
+  });
+  moreBtn?.addEventListener('click', () => { showAll = true; renderReviews(); });
+
+  // ── Modal de reseñas ──
+  const modal = document.getElementById('reviewModal');
+  const openBtn = document.getElementById('openReview');
+  const closeBtn = document.getElementById('closeReview');
+  const openModal = () => {
+    modal?.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    (modal?.querySelector('input[name="author"]') as HTMLInputElement | null)?.focus();
+  };
+  const closeModal = () => {
+    modal?.classList.remove('open');
+    document.body.style.overflow = '';
+    openBtn?.focus();
+  };
+  openBtn?.addEventListener('click', openModal);
+  closeBtn?.addEventListener('click', closeModal);
+  modal?.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal?.classList.contains('open')) closeModal(); });
 </script>

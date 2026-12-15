@@ -1,6 +1,5 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import Nav from '../../components/Nav.astro';
 import { getCollection } from 'astro:content';
 
 const PAGE_SIZE = 60;
@@ -40,9 +39,6 @@ const filterTabs = ['All', 'Beginner', 'Intermediate', 'Advanced', 'Ladainha'];
     })} />
   </Fragment>
   <div class="songbook-index-page">
-    <div class="songbook-index-nav main-grid">
-      <Nav />
-    </div>
 
     <header class="songbook-index-header">
       <h1 class="songbook-index-heading">

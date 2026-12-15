@@ -1,0 +1,26 @@
+---
+import { Image } from 'astro:assets';
+import logoWhite from '../assets/img/dende-logo-white-trim.png';
+---
+<footer class="hm-foot" data-theme="ink">
+  <div class="hm-wrap">
+    <div class="hm-foot__grid">
+      <div>
+        <a href="/" aria-label="Dendê Arts, home"><Image src={logoWhite} alt="Dendê Arts" width={220} /></a>
+        <p style="max-width:300px;color:var(--text-muted)">Capoeira apparel and a playbook for people who train.</p>
+        <div class="hm-foot__social">
+          <a href="https://www.instagram.com/dende_arts/" target="_blank" rel="noopener" aria-label="Dendê Arts on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" /></svg>
+          </a>
+          <a href="https://www.youtube.com/@Dendearts/videos" target="_blank" rel="noopener" aria-label="Dendê Arts on YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4" /><path d="M10 9.5v5l4.5-2.5z" fill="currentColor" /></svg>
+          </a>
+        </div>
+      </div>
+      <div><h3>Shop</h3><ul><li><a href="/abada-joggers/">Abadá Jogger</a></li><li><a href="/bulk-orders/">Bulk orders</a></li><li><a href="/return-policy/">Shipping &amp; returns</a></li></ul></div>
+      <div><h3>Learn</h3><ul><li><a href="/blog/">Blog</a></li><li><a href="/songbook/">Songbook</a></li><li><a href="/#guide">Capoeira Playbook</a></li></ul></div>
+      <div><h3>Company</h3><ul><li><a href="/about/">About</a></li><li><a href="/#contact">Contact</a></li></ul></div>
+    </div>
+    <div class="hm-foot__base"><span>© <span id="current-year"></span> Dendê Arts LLC</span><span>Site by <a href="https://solsticewebstudio.com">Solstice Web Studio</a></span></div>
+  </div>
+</footer>

@@ -1,68 +1,67 @@
-const navContainer = document.querySelector('.nav-container');
-const hamburger = document.querySelector('.hamburger');
-
-hamburger.addEventListener('click', () => {
-  navContainer.classList.toggle('active');
-  document.body.style.overflow = navContainer.classList.contains('active') ? 'hidden' : 'auto';
-});
-
-//original JS for cart sidebar
+// Header del rediseño: menú móvil + carrito lateral + botón de checkout.
+// El carrito usa los mismos IDs/clases de siempre (cart-toggle, cart-sidebar,
+// cart-overlay, close-cart, checkout-button) que leen cart-display.js,
+// cart-toast.js y cart-utils.js.
 
 document.addEventListener('DOMContentLoaded', () => {
-  const hamburger = document.querySelector('.hamburger');
-  const navMenu = document.querySelector('.nav-menu');
-  const overlay = document.querySelector('.overlay');
+  // ── Menú móvil ──
+  const header = document.querySelector('.hm-header');
+  const burger = document.querySelector('.hm-burger');
+  if (header && burger) {
+    const setOpen = (open) => {
+      header.setAttribute('data-open', open ? 'true' : 'false');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    burger.addEventListener('click', () => {
+      setOpen(header.getAttribute('data-open') !== 'true');
+    });
+    header.querySelectorAll('.hm-nav a').forEach((a) => {
+      a.addEventListener('click', () => setOpen(false));
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && header.getAttribute('data-open') === 'true') {
+        setOpen(false);
+        burger.focus();
+      }
+    });
+  }
 
-  // Cart Elements
+  // ── Carrito lateral ──
   const cartToggle = document.querySelector('.cart-toggle');
   const cartSidebar = document.getElementById('cart-sidebar');
   const cartOverlay = document.getElementById('cart-overlay');
   const closeCartButton = document.getElementById('close-cart');
 
-  // Hamburger Menu Toggle
-  if (hamburger && navMenu && overlay) {
-      hamburger.addEventListener('click', mobileMenu);
-
-      function mobileMenu() {
-          hamburger.classList.toggle("active");
-          navMenu.classList.toggle("active");
-          overlay.classList.toggle("active");
-      }
-
-      overlay.addEventListener('click', closeMenu);
-
-      function closeMenu() {
-          hamburger.classList.remove("active");
-          navMenu.classList.remove("active");
-          overlay.classList.remove("active");
-      }
-  }
-
-  // Cart Sidebar Toggle
-  if (cartToggle && cartSidebar && cartOverlay) {
-      cartToggle.addEventListener('click', toggleCart);
-      closeCartButton.addEventListener('click', toggleCart);
-      cartOverlay.addEventListener('click', toggleCart);
-  }
-
   function toggleCart(e) {
-      e.preventDefault();
-      cartSidebar.classList.toggle('active');
-      cartOverlay.classList.toggle('active');
+    if (e) e.preventDefault();
+    if (!cartSidebar || !cartOverlay) return;
+    const open = !cartSidebar.classList.contains('active');
+    cartSidebar.classList.toggle('active', open);
+    cartOverlay.classList.toggle('active', open);
+    if (cartToggle) cartToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open && closeCartButton) closeCartButton.focus();
   }
-});
 
+  if (cartToggle && cartSidebar && cartOverlay) {
+    cartToggle.addEventListener('click', toggleCart);
+    if (closeCartButton) closeCartButton.addEventListener('click', toggleCart);
+    cartOverlay.addEventListener('click', toggleCart);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && cartSidebar.classList.contains('active')) toggleCart();
+    });
+  }
 
-// event listener for cart sidebare "checkout" button
-
+  // ── Checkout desde el carrito lateral ──
   const checkoutButton = document.getElementById('checkout-button');
   if (checkoutButton) {
-      checkoutButton.addEventListener('click', async (e) => {
-          e.preventDefault();
-          try {
-              await window.goToSwellCheckout();
-          } catch (error) {
-              console.error("Error getting cart or redirecting to checkout:", error);
-          }
-      });
-  };
+    checkoutButton.addEventListener('click', async (e) => {
+      e.preventDefault();
+      try {
+        await window.goToSwellCheckout();
+      } catch (error) {
+        console.error('Error getting cart or redirecting to checkout:', error);
+      }
+    });
+  }
+});

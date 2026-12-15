@@ -1,0 +1,253 @@
+---
+// Índice del blog (rediseño 2026), compartido por /blog/ y /blog/page-N/.
+// Todas las notas quedan en el HTML (las de otras páginas, ocultas) para que
+// los filtros, la búsqueda y la paginación funcionen sin recargar.
+import { Image } from 'astro:assets';
+import Rings from './Rings.astro';
+import guideImg from '../assets/img/homepage/guide-img.webp';
+
+interface Props {
+  sorted: any[];
+  currentPage: number;
+  totalPages: number;
+  pageSize: number;
+}
+const { sorted, currentPage, totalPages, pageSize } = Astro.props;
+const BASE_URL = '/blog/';
+const getSlug = (id: string) => id.split('/')[0];
+const pageUrl = (p: number) => (p === 1 ? BASE_URL : `${BASE_URL}page-${p}/`);
+const sliceStart = (currentPage - 1) * pageSize;
+const sliceEnd = sliceStart + pageSize;
+
+const TAGNAME: Record<string, string> = {
+  'beginners-capoeira': 'Beginners', movements: 'Movements', 'movement-guides': 'Movements',
+  culture: 'Culture', 'history-culture-travel': 'Culture', music: 'Music', 'capoeira-music': 'Music',
+  gear: 'Gear', 'equipment-reviews': 'Gear', abadas: 'Gear',
+};
+const tagOf = (cats: string[] = []) => cats.map((c) => TAGNAME[c.toLowerCase()]).find(Boolean) || 'Capoeira 101';
+
+// Pestañas: el filtro compara con data-categories (igual que antes).
+const TABS: [string, string][] = [
+  ['latest', 'Latest'], ['beginners', 'Beginners'], ['movement', 'Movements'],
+  ['culture', 'Culture'], ['music', 'Music'], ['gear', 'Gear'],
+];
+
+const isFirst = currentPage === 1;
+const featured = sorted.find((p) => getSlug(p.id).includes('abadas-for-women'));
+const START_SLUGS = ['what-is-capoeira-the-best-damn-online-explanation', '10-basic-capoeira-movements-for-beginners', 'what-is-a-batizado-and-what-to-expect'];
+const starts = START_SLUGS.map((slug) => sorted.find((p) => getSlug(p.id) === slug)).filter(Boolean);
+const arrow = '<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+---
+<div class="hm-page" data-theme="light">
+  <section class="pg-hero-sm pg-bloghero" data-parallax>
+    <Rings class="hm-rings" />
+    <div class="hm-wrap">
+      <p class="hm-eyebrow hm-rise" style="--d:0">The Dendê Arts blog{!isFirst && ` · Page ${currentPage}`}</p>
+      <h1 class="hm-hero__title hm-rise" style="--d:1">Capoeira, explained by people who train.</h1>
+      <p class="hm-hero__sub hm-rise" style="--d:2">{sorted.length} guides on movements, music, culture and gear, written to help students learn faster and enjoy the art more.</p>
+      <form class="pg-search hm-rise" style="--d:3" role="search" id="blogSearch">
+        <label class="hm-sr" for="blogQ">Search the blog</label>
+        <svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>
+        <input id="blogQ" class="pg-search__in" type="search" placeholder="Search guides, e.g. cartwheel, batizado, wrist" autocomplete="off" />
+      </form>
+    </div>
+  </section>
+
+  {isFirst && featured && (
+    <section class="hm-section pg-feat-sec">
+      <div class="hm-wrap">
+        <article class="pg-featured dd-reveal" data-theme="ink">
+          {featured.data.coverImage && <Image class="pg-featured__img" src={featured.data.coverImage} alt="" width={720} />}
+          <div class="pg-featured__body">
+            <span class="pg-tag">Featured · {tagOf(featured.data.categories)}</span>
+            <h2>{featured.data.title}</h2>
+            {featured.data.excerpt && <p>{featured.data.excerpt}</p>}
+            <a class="dd-btn dd-btn--accent dd-btn--lg hm-mag" href={`/blog/${getSlug(featured.id)}/`}><span class="dd-btn__label">Read the story</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  )}
+
+  {isFirst && starts.length > 0 && (
+    <section class="hm-section hm-section--sunken pg-start">
+      <div class="hm-wrap">
+        <div class="hm-head dd-reveal">
+          <p class="hm-eyebrow">New to capoeira?</p>
+          <h2 class="hm-h2">Start here.</h2>
+        </div>
+        <div class="pg-startgrid">
+          {starts.map((p: any, i: number) => (
+            <a class="pg-start__card dd-reveal" href={`/blog/${getSlug(p.id)}/`}>
+              <span class="pg-start__n" aria-hidden="true">0{i + 1}</span>
+              {p.data.coverImage && <Image src={p.data.coverImage} alt="" width={480} height={296} />}
+              <span class="pg-start__t">{p.data.title}</span>
+              <span class="pg-start__go" aria-hidden="true" set:html={arrow} />
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="hm-section" id="all">
+    <div class="hm-wrap">
+      <div class="pg-allhead dd-reveal">
+        <h2 class="hm-h2" style="margin:0">All guides</h2>
+        <div class="pg-filters" role="group" aria-label="Filter guides by topic">
+          {TABS.map(([key, label], i) => (
+            <button type="button" class="pg-chipbtn cat-tab" data-category={key} data-on={i === 0 ? '1' : '0'} aria-pressed={i === 0 ? 'true' : 'false'}>{label}</button>
+          ))}
+        </div>
+      </div>
+      <p class="hm-quiet" role="status" id="blogStatus"></p>
+      <div class="pg-cards" id="blog-grid" data-page-size={pageSize} data-initial-page={currentPage} data-base-url={BASE_URL}>
+        {sorted.map((post: any, i: number) => (
+          <a
+            class="pg-card blog-index-card"
+            href={`/blog/${getSlug(post.id)}/`}
+            data-categories={post.data.categories ? post.data.categories.join(',').toLowerCase() : ''}
+            data-search={`${post.data.title} ${post.data.excerpt || ''}`.toLowerCase()}
+            hidden={i < sliceStart || i >= sliceEnd}
+          >
+            <span class="pg-card__img">
+              {post.data.coverImage && <Image src={post.data.coverImage} alt="" width={480} height={296} loading="lazy" />}
+            </span>
+            <span class="pg-card__body">
+              <span class="pg-tag">{tagOf(post.data.categories)}</span>
+              <span class="pg-card__t">{post.data.title}</span>
+              {post.data.excerpt && <span class="pg-card__ex">{post.data.excerpt}</span>}
+            </span>
+          </a>
+        ))}
+      </div>
+      <div class="pg-empty" id="blogEmpty" hidden><strong>No guides match your search.</strong><span>Try a shorter word, or clear the search to see every guide.</span></div>
+      <nav class="pg-morerow pg-pagination" aria-label="Pagination" id="pagination">
+        {totalPages > 1 && (
+          <>
+            {currentPage > 1 && <a href={pageUrl(currentPage - 1)} class="pg-chipbtn" data-page={currentPage - 1}>← Previous</a>}
+            {Array.from({ length: totalPages }).map((_, idx) => {
+              const p = idx + 1;
+              return p === currentPage
+                ? <span class="pg-chipbtn" data-on="1" aria-current="page">{p}</span>
+                : <a href={pageUrl(p)} class="pg-chipbtn" data-page={p}>{p}</a>;
+            })}
+            {currentPage < totalPages && <a href={pageUrl(currentPage + 1)} class="pg-chipbtn" data-page={currentPage + 1}>Next →</a>}
+          </>
+        )}
+      </nav>
+    </div>
+  </section>
+
+  <section class="hm-section hm-section--sunken">
+    <div class="hm-wrap">
+      <div class="pg-playbook dd-reveal" data-theme="ink">
+        <div>
+          <p class="hm-eyebrow">Capoeira Playbook</p>
+          <h2 class="hm-h2" style="margin:16px 0 12px">Want the whole path, not just the posts?</h2>
+          <p class="hm-lede" style="margin-bottom:28px">The Capoeira Playbook organizes what we teach into Foundations, Acceleration and Improvisation. Join the waitlist to hear when it opens.</p>
+          <a class="dd-btn dd-btn--accent dd-btn--lg hm-mag" href="https://docs.google.com/forms/d/e/1FAIpQLSfHNVnfSLuo2fnv5cyEEl6lEICCMOdCzT4H3kbCdizZBpuBbQ/viewform?usp=sharing" target="_blank" rel="noopener"><span class="dd-btn__label">Join the waitlist</span></a>
+        </div>
+        <Image src={guideImg} alt="The Capoeira Playbook" width={399} />
+      </div>
+    </div>
+  </section>
+</div>
+
+<style is:global>
+  .pg-card__img img { width: 100%; height: 100%; object-fit: cover; }
+  .pg-pagination { gap: 8px; }
+  .pg-pagination a { text-decoration: none; }
+  .pg-pagination [aria-current="page"] { cursor: default; }
+</style>
+
+<script>
+  const grid = document.getElementById('blog-grid') as HTMLElement | null;
+  if (grid) {
+    const PAGE_SIZE = Number(grid.dataset.pageSize) || 30;
+    const INITIAL_PAGE = Number(grid.dataset.initialPage) || 1;
+    const BASE_URL = grid.dataset.baseUrl || '/blog/';
+    const DEFAULT_FILTER = 'latest';
+    const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>('.cat-tab'));
+    const cards = Array.from(grid.querySelectorAll<HTMLElement>('.blog-index-card'));
+    const pagination = document.getElementById('pagination') as HTMLElement;
+    const status = document.getElementById('blogStatus');
+    const empty = document.getElementById('blogEmpty');
+    const search = document.getElementById('blogQ') as HTMLInputElement | null;
+
+    let activeFilter = DEFAULT_FILTER;
+    let query = '';
+    let currentPage = INITIAL_PAGE;
+
+    const isFiltered = () => activeFilter !== DEFAULT_FILTER || query !== '';
+    const getFiltered = () => cards.filter((c) =>
+      (activeFilter === DEFAULT_FILTER || (c.dataset.categories || '').includes(activeFilter)) &&
+      (!query || (c.dataset.search || '').includes(query)));
+    const urlForPage = (page: number) => (isFiltered() ? `#page=${page}` : page === 1 ? BASE_URL : `${BASE_URL}page-${page}/`);
+
+    function renderPagination(totalPages: number) {
+      if (totalPages <= 1) { pagination.innerHTML = ''; return; }
+      const parts: string[] = [];
+      if (currentPage > 1) parts.push(`<a href="${urlForPage(currentPage - 1)}" class="pg-chipbtn" data-page="${currentPage - 1}">← Previous</a>`);
+      for (let p = 1; p <= totalPages; p++) {
+        parts.push(p === currentPage
+          ? `<span class="pg-chipbtn" data-on="1" aria-current="page">${p}</span>`
+          : `<a href="${urlForPage(p)}" class="pg-chipbtn" data-page="${p}">${p}</a>`);
+      }
+      if (currentPage < totalPages) parts.push(`<a href="${urlForPage(currentPage + 1)}" class="pg-chipbtn" data-page="${currentPage + 1}">Next →</a>`);
+      pagination.innerHTML = parts.join('');
+      if (isFiltered()) {
+        pagination.querySelectorAll<HTMLAnchorElement>('a[data-page]').forEach((a) => {
+          a.addEventListener('click', (e) => {
+            e.preventDefault();
+            currentPage = Number(a.dataset.page);
+            history.replaceState(null, '', window.location.pathname + (currentPage === 1 ? '' : `#page=${currentPage}`));
+            render();
+            document.getElementById('all')?.scrollIntoView({ behavior: 'smooth' });
+          });
+        });
+      }
+    }
+
+    function render() {
+      const filtered = getFiltered();
+      const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+      currentPage = Math.min(Math.max(1, currentPage), totalPages);
+      cards.forEach((c) => { c.hidden = true; });
+      const start = (currentPage - 1) * PAGE_SIZE;
+      const shown = filtered.slice(start, start + PAGE_SIZE);
+      shown.forEach((c) => { c.hidden = false; });
+      if (empty) empty.hidden = filtered.length > 0;
+      if (status) {
+        status.textContent = isFiltered()
+          ? `${filtered.length} guide${filtered.length === 1 ? '' : 's'}${query ? ` matching “${search?.value.trim()}”` : ''}.`
+          : `Showing ${start + 1}–${start + shown.length} of ${cards.length} guides.`;
+      }
+      renderPagination(totalPages);
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        tabs.forEach((t) => { t.dataset.on = t === tab ? '1' : '0'; t.setAttribute('aria-pressed', t === tab ? 'true' : 'false'); });
+        activeFilter = (tab.dataset.category || DEFAULT_FILTER).toLowerCase();
+        currentPage = isFiltered() ? 1 : INITIAL_PAGE;
+        history.replaceState(null, '', window.location.pathname);
+        render();
+      });
+    });
+
+    document.getElementById('blogSearch')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('all')?.scrollIntoView({ behavior: 'smooth' });
+    });
+    search?.addEventListener('input', () => {
+      query = search.value.trim().toLowerCase();
+      currentPage = isFiltered() ? 1 : INITIAL_PAGE;
+      render();
+    });
+
+    const hashMatch = window.location.hash.match(/page=(\d+)/);
+    if (hashMatch) currentPage = Number(hashMatch[1]);
+    render();
+  }
+</script>

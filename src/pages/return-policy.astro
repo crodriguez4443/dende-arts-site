@@ -1,35 +1,68 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Rings from '../components/Rings.astro';
 ---
 <Layout
-  title="Return Policy"
-  description="Read the Dendê Arts return policy — 30-day returns on unused items, plus shipping times for domestic and international Capoeira gear orders."
+  title="Shipping & Return Policy"
+  description="Read the Dendê Arts return policy — 30-day returns on unused items, size exchanges always accepted, plus shipping times for domestic and international Capoeira gear orders."
 >
-  <div class="main-grid">
-    <div class="left-half-content">
-      <h1>Return Policy & Shipping</h1>
-      <h2>Shipping Information</h2>
-      <p>We strive to process and ship all orders within 1-3 business days. Shipping times vary depending on your location for standard ground shipping</p>
-      <ul>
-        <li><strong>Domestic (USA):</strong> 4-7 business days</li>
-        <li><strong>International:</strong> 7-21 business days</li>
-      </ul>
-      <p>Once your order has shipped, you will receive a confirmation email with tracking information.</p>
-      <h2>Return Policy</h2>
-      <p>We want you to be completely satisfied with your purchase. If for any reason you are not, we accept returns within <strong>30 days</strong> of the purchase date.</p>
-      <h3>Conditions for Returns:</h3>
-      <ul>
-        <li>Items must be unused and in the same condition that you received them.</li>
-        <li>Items must be in the original packaging.</li>
-        <li>Proof of purchase (order number or receipt) is required.</li>
-      </ul>
-      <h3>How to Initiate a Return:</h3>
-      <p>To start a return, please contact us at <a href="mailto:dendearts@gmail.com">dendearts@gmail.com</a> with your order number and reason for return. We will provide you with instructions on how and where to send your package.</p>
-      <h3>Refunds</h3>
-      <p>Once your return is received and inspected, we will send you an email to notify you that we have received your returned item. We will also notify you of the approval or rejection of your refund.</p>
-      <p>If approved, your refund will be processed, and a credit will automatically be applied to your credit card or original method of payment within a certain amount of days.</p>
-      <h3>Exchanges</h3>
-      <p>We only replace items if they are defective or damaged. If you need to exchange it for the same item (e.g., different size), send us an email at <a href="mailto:dendearts@gmail.com">dendearts@gmail.com</a>.</p>
-    </div>
-  </div>
+<div class="hm-page" data-theme="light">
+<section class="pg-hero-sm pg-polhero" data-parallax>
+<Rings class="hm-rings" />
+<div class="hm-wrap">
+<p class="hm-eyebrow hm-rise" style="--d:0">Shipping &amp; returns</p>
+<h1 class="hm-hero__title hm-rise" style="--d:1">Clear terms. Easy exchanges.</h1>
+<p class="hm-hero__sub hm-rise" style="--d:2">Everything you need to know about how your order gets to you, and what to do if the size isn’t right.</p>
+</div>
+</section>
+
+<section class="hm-section">
+<div class="hm-wrap pg-pol">
+<aside class="pg-pol__nav" aria-label="On this page">
+<a href="#shipping">Shipping</a><a href="#returns">Returns</a><a href="#refunds">Refunds</a><a href="#exchanges">Exchanges</a><a href="#contact">Contact</a>
+</aside>
+<div class="pg-pol__main">
+<article id="shipping" class="pg-pol__block dd-reveal">
+<h2>Shipping information</h2>
+<p>We process and ship all orders within 1–3 business days. Delivery times vary by location for standard ground shipping.</p>
+<div class="pg-ship">
+<div class="pg-ship__c"><span>United States</span><b>4–7 business days</b><small>$3.97 shipping</small></div>
+<div class="pg-ship__c"><span>International</span><b>7–21 business days</b><small>Cost calculated at checkout for your destination</small></div>
+</div>
+<p>Once your order has shipped, you will receive a confirmation email with tracking information.</p>
+</article>
+<article id="returns" class="pg-pol__block dd-reveal">
+<h2>Return policy</h2>
+<p>We want you to be completely satisfied with your purchase. If you aren’t, we accept returns within 30 days of the purchase date.</p>
+<h3>Conditions for returns</h3>
+<ul class="pg-checks">
+<li><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Items must be unused and in the same condition you received them.</li>
+<li><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Items must be in the original packaging.</li>
+<li><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Proof of purchase (order number or receipt) is required.</li>
+<li><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Return shipping is paid by the person returning the item.</li>
+</ul>
+<h3>How to start a return</h3>
+<ol class="pg-numbered">
+<li>Email <a class="dd-link" href="mailto:dendearts@gmail.com">dendearts@gmail.com</a> with your order number and the reason for the return.</li>
+<li>We reply with instructions on how and where to send your package.</li>
+</ol>
+</article>
+<article id="refunds" class="pg-pol__block dd-reveal">
+<h2>Refunds</h2>
+<p>Once your return is received and inspected, we’ll email you to confirm we have it, and to tell you whether the refund is approved. If approved, a credit is applied automatically to your credit card or original method of payment.</p>
+</article>
+<article id="exchanges" class="pg-pol__block pg-pol__block--hl dd-reveal">
+<h2>Exchanges</h2>
+<p><strong>Size exchanges are always accepted, not only for defects.</strong> Email us with your order number and the size you need, and we’ll arrange the swap. Return shipping is paid by the person returning the item. Defective or damaged items are replaced.</p>
+<a class="dd-btn dd-btn--accent hm-mag" href="mailto:dendearts@gmail.com"><span class="dd-btn__label">Email us about an exchange</span></a>
+</article>
+<article id="contact" class="pg-pol__block dd-reveal">
+<h2>Questions?</h2>
+<p>Write to <a class="dd-link" href="mailto:dendearts@gmail.com">dendearts@gmail.com</a> and we’ll get back to you.</p>
+</article>
+</div>
+</div>
+</section>
+
+</div>
 </Layout>

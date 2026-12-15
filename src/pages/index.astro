@@ -1,45 +1,35 @@
 ---
+// Home (rediseño 2026). Conexiones: formulario de Netlify "contact" (mismos
+// campos de siempre + "topic"), lista de espera = Google Form existente, y
+// agregar al carrito con Swell (src/scripts/cart-add.ts).
 import Layout from '../layouts/Layout.astro';
-import Nav from '../components/Nav.astro';
-import ContactForm from '../components/ContactForm.astro';
-import TestimonialCard from '../components/TestimonialCard.astro';
+import Rings from '../components/Rings.astro';
 import { Image } from 'astro:assets';
-import { getCollection } from 'astro:content';
-
-import heroBg from '../assets/img/hero-bg.jpg';
-import fabricIcon from '../assets/img/homepage/fabric-icon.svg';
-import taperIcon from '../assets/img/homepage/taper.svg';
-import waistbandIcon from '../assets/img/homepage/waistband.svg';
-import zipperIcon from '../assets/img/homepage/zipper.svg';
+import heroBg from '../assets/img/homepage/hero-bg.webp';
 import abadaProduct from '../assets/img/products/abada-jogger-product-hero.webp';
 import guideImg from '../assets/img/homepage/guide-img.webp';
-import checkCircle from '../assets/img/homepage/check-circle.png';
 import caladoAbout from '../assets/img/homepage/calado-about.webp';
-import instagramIcon from '../assets/img/homepage/instagram-icon.svg';
-import youtubeIcon from '../assets/img/homepage/youtube-icon.svg';
-import arrow1 from '../assets/img/homepage/arrow-1.svg';
-import arrow2 from '../assets/img/homepage/arrow-2.svg';
+import abadaReviewsData from '../data/abada-reviews.json';
+import { getAbadaProduct, sizeOptions } from '../lib/abada-product';
 
-import reviewsData from '../data/reviews.json';
+const WAITLIST = 'https://docs.google.com/forms/d/e/1FAIpQLSfHNVnfSLuo2fnv5cyEEl6lEICCMOdCzT4H3kbCdizZBpuBbQ/viewform?usp=sharing';
 
-function getSlug(id: string) { return id.split('/')[0]; }
+const reviews = abadaReviewsData['abada-reviews'] || [];
+const totalReviews = reviews.length;
+const avg = totalReviews
+  ? (Math.round((reviews.reduce((s: number, r: any) => s + r.review_score, 0) / totalReviews) * 10) / 10).toFixed(1)
+  : '5.0';
 
-// Latest featured blog post for homepage
-const allBlogPosts = await getCollection('blog', ({ data }) =>
-  !data.categories.includes('capoeira-songbook')
-);
-const latestPosts = allBlogPosts
-  .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
-  .slice(0, 1);
-
-const topReviews = reviewsData.reviews.slice(0, 4);
+const product = await getAbadaProduct();
+const sizeOpt = sizeOptions(product);
+const sizes = sizeOpt?.values || [];
+const price = typeof product?.price === 'number' ? product.price.toFixed(2) : '69.50';
 ---
 <Layout
   title="Capoeira Education, Uniforms & Quality Gear"
   description="Dendê Arts is your home for Capoeira training resources, expert-led education, and premium gear — including 4-way stretch abadas, joggers, and bulk uniforms."
 >
   <Fragment slot="head">
-    <link rel="preload" href="/img/hero-bg.jpg" as="image" />
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'WebSite',
@@ -65,184 +55,366 @@ const topReviews = reviewsData.reviews.slice(0, 4);
       ],
     })} />
   </Fragment>
-  <section class="hero">
-    <Image src={heroBg} alt="hero background" class="hero-background" />
-    <div class="main-grid">
-      <Nav />
-      <div class="hero-content">
-        <h1>Elevate your Capoeira journey</h1>
-        <p class="hero-subtitle">Ever felt lost without proper guidance? Tired of uniforms that hinder your performance? Unlock your potential with premium gear and expert guidance.</p>
-        <div class="flex-box">
-          <a href="/abada-joggers" class="btn btn-dark margin-reset ribbon-button">Shop Abadas</a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSfHNVnfSLuo2fnv5cyEEl6lEICCMOdCzT4H3kbCdizZBpuBbQ/viewform?usp=sharing" class="btn btn-light margin-reset">Guide Waitlist</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="hm-page" data-theme="light" id="homeBuy" data-product-id={product?.id || ''} data-option-name={sizeOpt?.optionName || 'Size'}>
 
-  <section class="product-info-section">
-    <Image src={arrow1} alt="" aria-hidden="true" class="journey-arrow journey-arrow-1" />
-    <Image src={arrow2} alt="" aria-hidden="true" class="journey-arrow journey-arrow-2" />
-    <div class="product-grid">
-      <div class="product-title-content">
-        <h2 class="section-title">Your journey reinvented</h2>
-        <p class="section-subtitle">Abadas that combine style, comfort, and performance.<br /> Elevate your Capoeira game with gear that works as hard as you do.</p>
-      </div>
-      <div class="product-feature">
-        <div class="feature-image-container">
-          <Image src={fabricIcon} alt="4-way stretch" class="feature-icon" />
-        </div>
-        <h3>4-WAY STRETCH</h3>
-        <p>Expands in both directions, ensuring the abadas move with your body, no matter how extreme the movement. It provides comfort that lasts from your first ginga to your last esquiva.</p>
-      </div>
-      <div class="product-feature">
-        <div class="feature-image-container">
-          <Image src={taperIcon} alt="tapered fit" class="feature-icon" />
-        </div>
-        <h3>TAPERED JOGGER FIT</h3>
-        <p>Brings a sleek, contemporary silhouette that flatters your form. A perfect blend of style, practicality, and performance-enhancing benefits.</p>
-      </div>
-      <div class="product-image">
-        <Image src={abadaProduct} alt="abada jogger" class="abada-image" />
-      </div>
-      <div class="product-feature">
-        <div class="feature-image-container">
-          <Image src={waistbandIcon} alt="elastic waistband" class="feature-icon" />
-        </div>
-        <h3>ELASTIC WAISTBAND</h3>
-        <p>Expands in both directions, ensuring the abadas move with your body, no matter how extreme the movement. It provides comfort that lasts from your first ginga to your last esquiva.</p>
-      </div>
-      <div class="product-feature">
-        <div class="feature-image-container">
-          <Image src={zipperIcon} alt="zippered pocket" class="feature-icon" />
-        </div>
-        <h3>ZIPPERED POCKET</h3>
-        <p><strong>Keeps you dry</strong> during long training sessions and <strong>reduces chaffing</strong> and discomfort caused by sweat. Our fabric <strong>keeps you feeling fresh</strong>, allowing you to focus on your game.</p>
-      </div>
-      <a href="/abada-joggers" class="btn btn-dark featured-product-button">Shop Abadas</a>
-    </div>
-  </section>
+<section class="hm-hero" data-parallax>
+<Image class="hm-hero__photo" src={heroBg} alt="" aria-hidden="true" loading="eager" widths={[720, 1440]} sizes="68vw" />
+<Rings class="hm-rings" />
+<div class="hm-wrap hm-hero__grid">
+<div>
+<p class="hm-eyebrow hm-rise" style="--d:0">Capoeira apparel · made by capoeiristas</p>
+<h1 class="hm-hero__title hm-rise" style="--d:1">Abadás built to <span class="hm-mark">move</span> with you.</h1>
+<p class="hm-hero__sub hm-rise" style="--d:2">4-way stretch, a tapered jogger fit and a zippered pocket for your dobrão. Designed by a capoeira teacher, for people who train.</p>
+<div class="hm-cta hm-rise" style="--d:3">
+<a class="dd-btn dd-btn--accent dd-btn--lg hm-mag" href="#buy"><span class="dd-btn__label">Shop the Abadá Jogger</span></a>
+<a class="dd-btn dd-btn--ghost dd-btn--lg hm-mag" href="#reviews"><span class="dd-btn__label">Read {totalReviews} reviews</span></a>
+</div>
+<div class="hm-rating hm-rise" style="--d:4">
+<span class="dd-stars" aria-label={`${avg} out of 5 stars`}><span aria-hidden="true">★★★★★</span> {avg}</span>
+<span>{totalReviews} verified reviews from people who train in them</span>
+</div>
+</div>
 
-  <section class="featured-guide main-grid">
-    <div class="guide-title-content">
-      <h2 class="section-title">Capoeira playbook</h2>
-      <p class="section-subtitle">This online Capoeira training guide was made using over 20 years of experience, countless books, workshops, and courses. Take charge of your Capoeira training.</p>
-    </div>
-    <div class="half-pg-img-container">
-      <Image src={guideImg} alt="capoeira playbook" class="capoeira-playbook" />
-    </div>
-    <div class="guide-card-container">
-      <div class="guide-card">
-        <div class="guide-card-content">
-          <Image src={checkCircle} alt="check icon" class="guide-icon" />
-          <h3>Foundations</h3>
-        </div>
-        <p>Foundations covers the understanding of basic movements and basic training concepts. These are supplemented with lessons on anatomy, ecological dynamics and constraints lead learning.</p>
-      </div>
-      <div class="guide-card">
-        <div class="guide-card-content">
-          <Image src={checkCircle} alt="check icon" class="guide-icon" />
-          <h3>Acceleration</h3>
-        </div>
-        <p>We will focus on building speed, strength, and mobility to enhance our physical foundation. This training will allow us to access and execute challenging movement variations with greater ease and precision.</p>
-      </div>
-      <div class="guide-card">
-        <div class="guide-card-content">
-          <Image src={checkCircle} alt="check icon" class="guide-icon" />
-          <h3>Improvisation</h3>
-        </div>
-        <p>Capoeira is about improvising movement and expressing yourself in the game. In the final section, we'll learn how to train in a way that mirrors the dynamic game of Capoeira and to move seamlessly in the roda.</p>
-      </div>
-    </div>
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfHNVnfSLuo2fnv5cyEEl6lEICCMOdCzT4H3kbCdizZBpuBbQ/viewform?usp=sharing" class="btn btn-blue guide-product-button">Join Waitlist!</a>
-  </section>
+<div class="hm-stage hm-rise" style="--d:2" id="buy">
+<span class="hm-chip hm-chip--a" style="--depth:22"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4"/></svg>4-way stretch</span>
+<span class="hm-chip hm-chip--b" style="--depth:-18"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M12 8v5"/></svg>Zippered pocket</span>
+<span class="hm-chip hm-chip--c" style="--depth:14"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14l-3 18H8z"/></svg>Tapered jogger fit</span>
+<div class="dd-tilt">
+<article class="dd-pcard dd-tilt__body">
+<div class="dd-pcard__stage">
+<span class="dd-pcard__badge dd-tilt__layer" style="--z:60px">Mid-rise 2.0</span>
+<Image class="dd-pcard__img dd-tilt__layer" style="--z:80px" src={abadaProduct} alt="White Abadá Jogger, front view" loading="eager" width={520} />
+<div class="dd-pcard__glare"></div>
+</div>
+<div class="hm-buy">
+<div class="dd-pcard__meta dd-tilt__layer" style="--z:30px">
+<h2 class="dd-pcard__name">Abadá Jogger</h2>
+<p class="dd-pcard__price">${price}</p>
+</div>
+<fieldset class="dd-size" style="border:0;margin:0;padding:0">
+<legend class="hm-sr">Choose your size</legend>
+{sizes.map((v) => (
+<label><input type="radio" name="hero-size" class="js-size" value={v.id} data-size={v.name} /><span>{v.name}</span></label>
+))}
+</fieldset>
+<p role="status" class="js-hint" hidden style="margin:0;font:600 14px/20px var(--font-sans);color:var(--error-600)">Pick a size to add it to your cart.</p>
+<button type="button" class="dd-btn dd-btn--accent dd-btn--lg hm-mag js-add" style="width:100%" data-state="idle"><span class="dd-btn__label">Add to cart</span></button>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
 
-  <section class="home-about main-grid">
-    <h2 class="section-title">The story of Dendê Arts</h2>
-    <div class="home-about-image">
-      <Image src={caladoAbout} alt="Calado, founder of dende arts" class="dende-arts-about" />
-    </div>
-    <div class="home-about-content">
-      <h3 class="home-about-calado-name">Chris "Calado" Rodriguez</h3>
-      <p class="home-about-calado-title">Capoeira Teacher</p>
-      <p>I started training in 2007 and fell in love with the super-human movement, the flow, and the excitement of playing in the roda. Although I work as a Web Developer, I've poured countless hours into creating an environment where people who work – like me – can integrate Capoeira into their lives. My goal has always been to grow the capoeira community and improve their experience. That's why I've created a blog, Youtube channel, Instagram account, made several courses, taught in person and manufactured capoeira gear.</p>
-      <div class="home-about-social">
-        <a href="https://www.instagram.com/dende_arts/" target="_blank" class="social-icon">
-          <Image src={instagramIcon} alt="instagram logo" class="instagram-logo" />
-        </a>
-        <a href="https://www.youtube.com/@Dendearts/videos" target="_blank" class="social-icon">
-          <Image src={youtubeIcon} alt="youtube logo" class="youtube-logo" />
-        </a>
-      </div>
-    </div>
-  </section>
+<div class="hm-wrap hm-trustwrap">
+<div class="dd-trust" role="list">
+<div class="dd-trust__item" role="listitem"><span class="dd-trust__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span>US shipping $3.97</div>
+<div class="dd-trust__item" role="listitem"><span class="dd-trust__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l4 4-4 4M21 7H8a4 4 0 0 0-4 4M7 21l-4-4 4-4M3 17h13a4 4 0 0 0 4-4"/></svg></span>Size exchanges always accepted</div>
+<div class="dd-trust__item" role="listitem"><span class="dd-trust__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></span>{totalReviews} verified reviews, {avg} average</div>
+<div class="dd-trust__item" role="listitem"><span class="dd-trust__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>Group orders: no minimums</div>
+</div>
+</div>
 
-  <section class="home-blog-section main-grid">
-    <div class="home-blog-title-container">
-      <h2 class="section-title">Our recent blog</h2>
-      <p>Don't miss the number one capoeira blog on the internet. Articles touch on<br /> movement, music, culture, community, education and more.</p>
-    </div>
-    <div class="featured-blog-container">
-      {latestPosts.map(post => (
-        <article class="blog-card">
-          {post.data.coverImage && (
-            <Image src={post.data.coverImage} alt={post.data.title} class="blog-featured-image" />
-          )}
-          <div class="blog-card-content">
-            <h3 class="blog-card-title">
-              <a href={`/blog/${getSlug(post.id)}/`}>{post.data.title}</a>
-            </h3>
-            <a href={`/blog/${getSlug(post.id)}/`} class="read-more">Read More</a>
-          </div>
-        </article>
-      ))}
-    </div>
-    <a href="/blog" class="btn btn-dark">View all posts</a>
-  </section>
+<section class="hm-section" id="details">
+<div class="hm-wrap">
+<div class="hm-head dd-reveal">
+<p class="hm-eyebrow">Why it works</p>
+<h2 class="hm-h2">Four details. Zero distractions.</h2>
+<p class="hm-lede">Elevate your capoeira game with gear that works as hard as you do.</p>
+</div>
+<div class="hm-bento">
+<article class="hm-big dd-reveal" data-theme="ink">
+<Rings class="hm-big__ring" />
+<p class="hm-eyebrow">Abadá Jogger</p>
+<h3>Made for the way capoeira actually moves.</h3>
+<p>Luxurious 4-way stretch fabric in a mid-rise, tapered cut, with cordão loops.</p>
+<Image src={abadaProduct} alt="White Abadá Jogger shown at an angle" width={520} />
+</article>
+<article class="dd-card hm-feat dd-reveal" style="--i:1">
+<span class="hm-feat__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4"/></svg></span>
+<h3>4-way stretch</h3>
+<p>Expands in both directions, so the abadá moves with your body, no matter how extreme the movement. Comfort from your first ginga to your last esquiva.</p>
+</article>
+<article class="dd-card hm-feat dd-reveal" style="--i:2">
+<span class="hm-feat__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14l-3 18H8z"/></svg></span>
+<h3>Tapered jogger fit</h3>
+<p>A sleek, contemporary silhouette with elastic at the ankles, so the length stays put instead of ending up under your heels.</p>
+</article>
+<article class="dd-card hm-feat dd-reveal" style="--i:3">
+<span class="hm-feat__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c6 3 12 3 18 0M3 15c6 3 12 3 18 0"/></svg></span>
+<h3>Elastic waistband</h3>
+<p>Secure and adjustable, with a mid-rise cut that stays comfortable through long training sessions.</p>
+</article>
+<article class="dd-card hm-feat dd-reveal" style="--i:4">
+<span class="hm-feat__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M12 8v5"/></svg></span>
+<h3>Zippered pocket</h3>
+<p>A back pocket sized for your dobrão. The fabric keeps you feeling fresh, so you can focus on your game.</p>
+</article>
+</div>
+</div>
+</section>
 
-  <section class="home-testimonials main-grid">
-    <h2 class="section-title">Testimonials</h2>
-    <div class="testimonial-grid">
-      {topReviews.map(review => <TestimonialCard review={review} />)}
-    </div>
-  </section>
+<section class="hm-reviews" id="reviews" data-theme="ink">
+<Rings class="hm-reviews__ring" />
+<div class="hm-wrap">
+<div class="hm-reviews__top dd-reveal">
+<div class="hm-head" style="margin:0">
+<p class="hm-eyebrow">Verified buyers</p>
+<h2 class="hm-h2">Capoeiristas are talking.</h2>
+</div>
+<div class="hm-score"><b>{avg}</b><span>average from {totalReviews} verified reviews</span></div>
+</div>
+<div class="hm-reviews__grid">
+<article class="dd-review dd-reveal" style="--i:0">
+<span class="dd-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span> 5.0</span>
+<h3 class="hm-review-title">Best out there</h3>
+<p class="dd-review__text">By far the best, most comfortable, and functional for Capoeira or any movement based activity.</p>
+<div class="dd-review__who">Needles <span class="dd-verified"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Verified buyer</span></div>
+</article>
+<article class="dd-review dd-reveal" style="--i:1">
+<span class="dd-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span> 5.0</span>
+<h3 class="hm-review-title">Great pants!</h3>
+<p class="dd-review__text">I’ve been looking for a new and more modern abada for myself and my students. Dende Arts’ pants are great, super soft, great fit, tapered leg, cordão loops, pretty much all I was looking for. Very highly recommend!</p>
+<div class="dd-review__who">Sonho <span class="dd-verified"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Verified buyer</span></div>
+</article>
+<article class="dd-review dd-reveal" style="--i:2">
+<span class="dd-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span> 5.0</span>
+<h3 class="hm-review-title">Dope Abadas</h3>
+<p class="dd-review__text">Love the fit and quality!! And it has pockets!!!! POCKETS!!</p>
+<div class="dd-review__who">Henry Hu <span class="dd-verified"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Verified buyer</span></div>
+</article>
+<article class="dd-review dd-reveal" style="--i:3">
+<span class="dd-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span> 5.0</span>
+<h3 class="hm-review-title">Best pants I own!</h3>
+<p class="dd-review__text">I wear these everywhere! Not only can they take a beating but they are also extremely comfortable to the point where I don't take them off after class.</p>
+<div class="dd-review__who">Alex <span class="dd-verified"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Verified buyer</span></div>
+</article>
+<article class="dd-review dd-reveal" style="--i:4">
+<span class="dd-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span> 5.0</span>
+<h3 class="hm-review-title">Great fit &amp; no transparency</h3>
+<p class="dd-review__text">Really comfortable, great fit, and no transparency at the back — which has always been my biggest frustration with traditional abadá pants.</p>
+<div class="dd-review__who">Francesca <span class="dd-verified"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Verified buyer</span></div>
+</article>
+<article class="dd-review dd-reveal" style="--i:5">
+<span class="dd-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span> 5.0</span>
+<h3 class="hm-review-title">Awesome Abadas!</h3>
+<p class="dd-review__text">Very polished look, light weight, stretchy, with a useful zip pocket in the back for your dobrão.</p>
+<div class="dd-review__who">Tiazinha <span class="dd-verified"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Verified buyer</span></div>
+</article>
+</div>
+<div class="hm-reviews__more">
+<a class="dd-btn dd-btn--ghost dd-btn--lg hm-mag" href="/abada-joggers/#reviews"><span class="dd-btn__label">Read all {totalReviews} reviews</span></a>
+</div>
+</div>
+</section>
 
-  <section class="home-contact main-grid">
-    <h2 class="section-title">Get in touch today</h2>
-    <p>Buy pants, partner with us, grab the guide, or ask about Capoeira. Fill out the form below, and we'll get back to you soon!</p>
-    <ContactForm />
-  </section>
+<section class="hm-section hm-section--sunken" id="sizing">
+<div class="hm-wrap hm-fit">
+<div class="dd-reveal">
+<p class="hm-eyebrow">Sizing</p>
+<h2 class="hm-h2" style="margin:16px 0 20px">Find your size without the guesswork.</h2>
+<p class="hm-lede" style="margin-bottom:32px">Unisex mid-rise cut in XS to XL. If it doesn’t fit, we always accept size exchanges. Return shipping is paid by the buyer.</p>
+<fieldset class="dd-size" style="border:0;margin:0;padding:0">
+<legend class="hm-sr">Choose your size</legend>
+{sizes.map((v) => (
+<label><input type="radio" name="fit-size" class="js-size" value={v.id} data-size={v.name} /><span>{v.name}</span></label>
+))}
+</fieldset>
+<div style="margin-top:28px">
+<button type="button" class="dd-btn dd-btn--accent dd-btn--lg hm-mag js-add js-fitbtn" data-state="idle"><span class="dd-btn__label">Pick a size to add it</span></button>
+</div>
+<p class="hm-fit__note">Your pick here carries over to the product card at the top.</p>
+</div>
+<div class="hm-fit__cards">
+<div class="hm-fitcard dd-reveal" style="--i:1">
+<span class="hm-fitcard__h">5′4″</span>
+<div><strong>Yehram</strong><small>Wears a S. Roomy in the crotch, and there are pockets.</small></div>
+<span class="hm-fitcard__s" aria-label="Size S">S</span>
+</div>
+<div class="hm-fitcard dd-reveal" style="--i:2">
+<span class="hm-fitcard__h">5′5″</span>
+<div><strong>Farra</strong><small>Wears an XL for the length. Elastic ankles keep the pants off her heels.</small></div>
+<span class="hm-fitcard__s" aria-label="Size XL">XL</span>
+</div>
+<div class="hm-fitcard dd-reveal" style="--i:3">
+<span class="hm-fitcard__s" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l4 4-4 4M21 7H8a4 4 0 0 0-4 4M7 21l-4-4 4-4M3 17h13a4 4 0 0 0 4-4"/></svg></span>
+<div><strong>Wrong size? Exchange it.</strong><small>Always accepted. The buyer covers return shipping.</small></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="hm-section" id="story">
+<div class="hm-wrap hm-founder">
+<div class="hm-portrait dd-reveal">
+<Image src={caladoAbout} width={337} alt="Chris “Calado” Rodriguez, capoeira teacher and founder of Dendê Arts" />
+<span class="hm-chip" style="--depth:16">Training since 2007</span>
+</div>
+<div class="dd-reveal" style="--i:1">
+<p class="hm-eyebrow">The story of Dendê Arts</p>
+<h2 class="hm-h2" style="margin:16px 0 8px">Chris “Calado” Rodriguez</h2>
+<p style="font:600 16px/24px var(--font-sans);color:var(--text-muted);margin-bottom:24px">Capoeira teacher</p>
+<p>I started training in 2007 and fell in love with the super-human movement, the flow, and the excitement of playing in the roda. Although I work as a Web Developer, I’ve poured countless hours into creating an environment where people who work – like me – can integrate Capoeira into their lives.</p>
+<p>My goal has always been to grow the capoeira community and improve their experience. That’s why I’ve created a blog, Youtube channel, Instagram account, made several courses, taught in person and manufactured capoeira gear.</p>
+<div class="hm-cta">
+<a class="dd-btn dd-btn--lg hm-mag" href="/about/"><span class="dd-btn__label">Read the full story</span></a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="hm-section hm-section--sunken" id="groups">
+<div class="hm-wrap">
+<div class="hm-groups dd-reveal" data-theme="ink">
+<Rings class="hm-groups__ring" />
+<div>
+<p class="hm-eyebrow">For teachers and groups</p>
+<h2 class="hm-h2" style="margin-top:16px">Outfit your whole group. No minimums.</h2>
+<p class="hm-lede">Clear pricing for capoeira schools worldwide. Shipping is included: what you see is what you pay.</p>
+<div class="hm-cta">
+<a class="dd-btn dd-btn--accent dd-btn--lg hm-mag" href="/bulk-orders/"><span class="dd-btn__label">Get a bulk quote</span></a>
+</div>
+<p class="hm-groups__note">Typical fulfillment is 6–8 weeks. Adult discounts at 50, 100, 300 and 500 pairs; kids at 100, 300 and 500.</p>
+</div>
+<div class="hm-prices">
+<div class="dd-tilt">
+<div class="dd-tilt__body">
+<div class="hm-price dd-tilt__layer" style="--z:50px"><span>Adult pants</span><b>$38 <span>each</span></b></div>
+<div class="hm-price dd-tilt__layer" style="--z:30px"><span>Kids pants</span><b>$36 <span>each</span></b></div>
+<div class="hm-price dd-tilt__layer" style="--z:10px"><span>Add your school’s logo</span><b>+$1.50</b></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="hm-section" id="guide">
+<div class="hm-wrap hm-guide">
+<div class="hm-playbook dd-reveal">
+<div class="hm-playbook__stage">
+<div class="dd-tilt">
+<div class="dd-tilt__body"><Image class="dd-tilt__layer" style="--z:40px" src={guideImg} alt="Capoeira Playbook training guide" width={399} /></div>
+</div>
+</div>
+<div class="hm-waitlist" style="width:100%">
+<a class="dd-btn dd-btn--lg hm-mag" style="width:100%" href={WAITLIST} target="_blank" rel="noopener"><span class="dd-btn__label">Join the waitlist</span></a>
+<p class="hm-quiet">Opens a short Google Form in a new tab.</p>
+</div>
+</div>
+<div>
+<div class="dd-reveal" style="--i:1">
+<p class="hm-eyebrow">Capoeira Playbook</p>
+<h2 class="hm-h2" style="margin:16px 0 20px">Take charge of your training.</h2>
+<p class="hm-lede">An online capoeira training guide made from over 20 years of experience, countless books, workshops and courses.</p>
+</div>
+<div class="hm-mods">
+<article class="dd-card hm-mod dd-reveal" style="--i:2"><span class="hm-mod__n" aria-hidden="true">1</span><div><h3>Foundations</h3><p>Basic movements and training concepts, with lessons on anatomy and how constraints lead learning.</p></div></article>
+<article class="dd-card hm-mod dd-reveal" style="--i:3"><span class="hm-mod__n" aria-hidden="true">2</span><div><h3>Acceleration</h3><p>Build the speed, strength and mobility to reach challenging movement variations with greater ease.</p></div></article>
+<article class="dd-card hm-mod dd-reveal" style="--i:4"><span class="hm-mod__n" aria-hidden="true">3</span><div><h3>Improvisation</h3><p>Train in a way that mirrors the dynamic game of capoeira, and learn to move seamlessly in the roda.</p></div></article>
+</div>
+</div>
+</div>
+<div class="hm-wrap">
+<div class="hm-blog dd-reveal">
+<div>
+<p class="hm-eyebrow">From the blog</p>
+<a class="hm-post" href="/blog/capoeira-abadas-for-women-finally-a-flattering-and-functional-fit/">
+<span class="hm-post__tag">Gear</span>
+<h3>Capoeira Abadas for Women: Finally a Flattering and Functional Fit</h3>
+<span class="hm-post__go">Read more <svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</a>
+</div>
+<a class="dd-btn dd-btn--ghost dd-btn--lg hm-mag" href="/blog/"><span class="dd-btn__label">View all posts</span></a>
+</div>
+</div>
+</section>
+
+<section class="hm-section hm-section--sunken" id="faq">
+<span id="contact"></span>
+<div class="hm-wrap hm-faqwrap">
+<div>
+<div class="dd-reveal">
+<p class="hm-eyebrow">Questions</p>
+<h2 class="hm-h2" style="margin-top:16px">Before you order</h2>
+</div>
+<div class="hm-faq dd-reveal" style="--i:1">
+<details open><summary>How much is shipping?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Shipping within the US is $3.97. International shipping depends on your destination and is calculated at checkout.</p></details>
+<details><summary>Can I exchange for a different size?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. Size exchanges are always accepted. Return shipping is paid by the buyer.</p></details>
+<details><summary>Which sizes do you offer?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>The Abadá Jogger is a unisex, mid-rise cut in XS, S, M, L and XL. See the sizing section above for what reviewers wear.</p></details>
+<details><summary>Is the fabric see-through?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>No. It’s a premium, durable fabric that won’t see through or wear out, and buyers say so in their reviews.</p></details>
+<details><summary>Do you do orders for schools and groups?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. There are no minimums, shipping is included in your quote, and you can add your school’s logo. Typical fulfillment is 6–8 weeks.</p></details>
+</div>
+</div>
+<div class="hm-contact dd-reveal" style="--i:2">
+<h3>Get in touch</h3>
+<p>Buy pants, partner with us, grab the guide, or ask about capoeira. Fill out the form and we’ll get back to you soon.</p>
+<form class="hm-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/Thank-you/">
+<input type="hidden" name="form-name" value="contact" />
+<input type="hidden" name="subject" value="Nuevo mensaje de contacto" />
+<p hidden><label>Don't fill this out if you're human: <input name="bot-field" /></label></p>
+<label>Name<input class="dd-field" type="text" name="test" required autocomplete="name" /></label>
+<label>Email<input class="dd-field" type="email" name="email" required autocomplete="email" /></label>
+<fieldset class="dd-size">
+<legend>What is this about?</legend>
+{['Pants', 'Bulk order', 'The Playbook', 'Something else'].map((t, i) => (
+<label><input type="radio" name="topic" value={t} checked={i === 0} /><span>{t}</span></label>
+))}
+</fieldset>
+<label>Message<textarea class="dd-field" name="message" rows="4" required></textarea></label>
+<button type="submit" class="dd-btn dd-btn--accent dd-btn--lg hm-mag"><span class="dd-btn__label">Send message</span></button>
+</form>
+</div>
+</div>
+</section>
+
+<footer class="hm-foot" data-theme="ink">
+</div>
 </Layout>
 
-<style>
-  .product-info-section {
-    position: relative;
-    overflow: hidden;
+<script>
+  import { addProductToCart, runAddButton } from '../scripts/cart-add';
+  // La talla elegida en el hero y en la sección de talles es la misma.
+  const root = document.getElementById('homeBuy');
+  const productId = root?.dataset.productId || '';
+  const optionName = root?.dataset.optionName || 'Size';
+  const inputs = Array.from(document.querySelectorAll<HTMLInputElement>('.js-size'));
+  const hints = Array.from(document.querySelectorAll<HTMLElement>('.js-hint'));
+  const fitBtnLabel = document.querySelector('.js-fitbtn .dd-btn__label');
+  let size = '';
+  let sizeId = '';
+
+  function sync() {
+    inputs.forEach((i) => { i.checked = i.dataset.size === size; });
+    hints.forEach((h) => { h.hidden = true; });
+    if (fitBtnLabel) fitBtnLabel.textContent = size ? `Add size ${size} to cart` : 'Pick a size to add it';
   }
+  inputs.forEach((i) => i.addEventListener('change', () => {
+    if (!i.checked) return;
+    size = i.dataset.size || '';
+    sizeId = i.value;
+    sync();
+  }));
+  try {
+    const saved = JSON.parse(localStorage.getItem('dendeFitResult') || 'null');
+    const match = saved?.size && inputs.find((i) => i.dataset.size === saved.size);
+    if (match) { size = saved.size; sizeId = match.value; sync(); }
+  } catch (e) { /* silent */ }
 
-  .journey-arrow {
-    position: absolute;
-    width: 54px;
-    height: auto;
-    pointer-events: none;
-    display: none;
-  }
-
-  @media (min-width: 850px) {
-    .journey-arrow {
-      display: block;
-    }
-
-    .journey-arrow-1 {
-      left: 29%;
-      top: 70%;
-      transform: rotate(-110deg);
-    }
-
-    .journey-arrow-2 {
-      left: 59%;
-      top: 28%;
-      transform: rotate(114.91deg);
-    }
-  }
-</style>
+  document.querySelectorAll<HTMLButtonElement>('.js-add').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      if (!productId) { window.location.href = '/abada-joggers/'; return; }
+      if (!sizeId) {
+        hints.forEach((h) => { h.hidden = false; });
+        if (btn.classList.contains('js-fitbtn') && fitBtnLabel) fitBtnLabel.textContent = 'Pick a size first';
+        return;
+      }
+      runAddButton(btn, () => addProductToCart({
+        productId,
+        quantity: 1,
+        options: { [optionName]: sizeId },
+        itemName: 'Abada Joggers',
+      }), sync);
+    });
+  });
+</script>

@@ -1,18 +1,19 @@
 ---
+// Pedidos para grupos (rediseño 2026). El formulario de Netlify "bulk-order"
+// conserva sus campos (incl. calculated-total, adult-qty y kids-qty, que llena
+// la calculadora) y el evento GA4/Meta generate_lead vía data-ga-event.
 import Layout from '../layouts/Layout.astro';
-import Nav from '../components/Nav.astro';
+import Rings from '../components/Rings.astro';
 import { Image } from 'astro:assets';
-import bulkHero from '../assets/img/bulk-orders/bulk-order-abadas.png';
-import fabricIcon from '../assets/img/bulk-orders/fabric-icon.png';
-import customPatchIcon from '../assets/img/bulk-orders/custom-patch-icon.png';
-import deliveryIcon from '../assets/img/bulk-orders/delivery-icon.png';
-import pricingIcon from '../assets/img/bulk-orders/pricing-icon.png';
-import satisfactionIcon from '../assets/img/bulk-orders/satisfaction100-icon.png';
-import abadaReviewsData from '../data/abada-reviews.json';
+import abadasHalf from '../assets/img/products/abadas-half.webp';
+import abadaProduct from '../assets/img/products/abada-jogger-product-hero.webp';
+import dendePoster from '../assets/img/abadas-landing/dende-poster.webp';
 
-const reviews = (abadaReviewsData['abada-reviews'] || [])
-  .filter((r: any) => r.review_content && r.review_content.length >= 100)
-  .slice(0, 12);
+// Precios y descuentos por volumen (mismos valores que la calculadora original).
+const TIERS = {
+  adult: [[50, 0.05], [100, 0.075], [300, 0.1], [500, 0.15]],
+  kids: [[50, 0], [100, 0.05], [300, 0.075], [500, 0.12]],
+} as const;
 ---
 <Layout
   title="Bulk Order Capoeira Abadas & Wholesale Pants"
@@ -38,516 +39,289 @@ const reviews = (abadaReviewsData['abada-reviews'] || [])
       },
     })} />
   </Fragment>
-  <section class="main-grid">
-    <Nav />
-    <div class="bulk-page-content">
-      <Image src={bulkHero} alt="bulk order kids and adults capoeira pants" class="bulk-hero-img" loading="eager" />
-      <div class="bulk-hero-overlay"></div>
-      <h1 class="bulk-title">Finally!<br />Easy Bulk Order Abadas for Capoeira Schools &amp; Groups</h1>
-      <p class="bulk-page-text">We have <strong class="border-b-2 border-[color:var(--action-primary)]">no minimums</strong> and clear pricing to support Capoeira teachers</p>
-      <div class="rating-container">
-        <a href="#bulk-order-form" class="btn btn-dark">Get Bulk Abadas</a>
-      </div>
-    </div>
-  </section>
+<div class="hm-page" data-theme="light">
+<section class="pg-hero-sm pg-bulkhero" data-parallax>
+<Rings class="hm-rings" />
+<div class="hm-wrap pg-split">
+<div>
+<p class="hm-eyebrow hm-rise" style="--d:0">Finally! For teachers and groups</p>
+<h1 class="hm-hero__title hm-rise" style="--d:1">Easy bulk order abadás for capoeira schools &amp; groups.</h1>
+<p class="hm-hero__sub hm-rise" style="--d:2">No minimums and clear pricing to support capoeira teachers. Shipping is included in your estimate.</p>
+<div class="hm-cta hm-rise" style="--d:3">
+<a class="dd-btn dd-btn--accent dd-btn--lg hm-mag" href="#quote"><span class="dd-btn__label">Get bulk abadás</span></a>
+<a class="dd-btn dd-btn--ghost dd-btn--lg hm-mag" href="#calc"><span class="dd-btn__label">Calculate your cost</span></a>
+</div>
+<ul class="pg-proof hm-rise" style="--d:4"><li><b>$38</b> adult pants</li><li><b>$36</b> kids pants</li><li><b>+$1.50</b> custom logo</li></ul>
+</div>
+<div class="pg-collage hm-rise" style="--d:2" aria-hidden="true">
+<Image class="pg-collage__a" src={abadasHalf} alt="" width={540} loading="eager" />
+<Image class="pg-collage__b" src={abadaProduct} alt="" width={520} loading="eager" />
+<Image class="pg-collage__c" src={dendePoster} alt="" width={480} />
+<span class="hm-chip hm-chip--a" style="--depth:20">No minimums</span>
+<span class="hm-chip hm-chip--c" style="--depth:-16">Shipping included</span>
+</div>
+</div>
+</section>
 
-  <section class="main-grid extra-padding">
-    <h2 class="section-title">Why order capoeira abadas in bulk from Dende Arts?</h2>
-    <p class="section-subtitle-centered">We make bulk ordering simple, predictable, and stress-free for capoeira schools and groups worldwide.</p>
+<section class="hm-section" id="why">
+<div class="hm-wrap">
+<div class="hm-head dd-reveal">
+<p class="hm-eyebrow">Why order in bulk from Dendê Arts?</p>
+<h2 class="hm-h2">Simple, predictable, stress-free.</h2>
+<p class="hm-lede">We make bulk ordering easy for capoeira schools and groups worldwide.</p>
+</div>
+<div class="pg-ben">
+<article class="dd-card pg-ben__c dd-reveal" style="--i:0"><span class="hm-feat__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h3>High-quality materials</h3><p>Premium, durable fabric that won’t see through or wear out. Built to last through countless rodas and training sessions.</p></article>
+<article class="dd-card pg-ben__c dd-reveal" style="--i:1"><span class="hm-feat__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="12" cy="12" r="3.5"/></svg></span><h3>Custom logo options</h3><p>Make your group stand out. We can add your school’s logo for a unified, professional look for your students.</p></article>
+<article class="dd-card pg-ben__c dd-reveal" style="--i:2"><span class="hm-feat__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Predictable delivery times</h3><p>Know when your order will arrive. No surprises or waiting around wondering where your abadás are.</p></article>
+<article class="dd-card pg-ben__c pg-ben__c--wide dd-reveal" style="--i:3"><span class="hm-feat__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6.5H9.5a3 3 0 0 0 0 6h5a3 3 0 0 1 0 6H7"/></svg></span><h3>Simple, all-inclusive pricing</h3><p>Use the calculator to see your exact cost. Shipping included, no hidden fees. What you see is what you pay.</p></article>
+<article class="dd-card pg-ben__c pg-ben__c--wide dd-reveal" style="--i:4"><span class="hm-feat__icon" aria-hidden="true"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span><h3>Satisfaction guaranteed</h3><p>We stand behind our abadás. If you’re not completely satisfied with your bulk order, we’ll make it right.</p></article>
+</div>
+</div>
+</section>
 
-    <div class="grid md:grid-cols-2 gap-8 pb-8">
-      {[
-        { icon: fabricIcon, alt: 'high quality fabric', title: 'High-Quality Materials & Build', desc: "Premium, durable fabric that won't see through or wear out. Built to last through countless rodas and training sessions." },
-        { icon: customPatchIcon, alt: 'customized abadas with logo', title: 'Custom Logo Options', desc: "Make your group stand out. We can customize abadas with your school's logo, creating a unified professional look for your students." },
-        { icon: deliveryIcon, alt: 'fast and easy delivery', title: 'Predictable Delivery Times', desc: "Know exactly when your order will arrive. No surprises or waiting around wondering where your abadas are—just reliable, on-time delivery." },
-        { icon: pricingIcon, alt: 'transparent bulk order pricing', title: 'Simple, All-Inclusive Pricing', desc: "Use our price calculator to see your exact cost—shipping included, no hidden fees, no surprises. What you see is what you pay." },
-        { icon: satisfactionIcon, alt: 'satisfaction guaranteed', title: 'Satisfaction Guaranteed', desc: "We stand behind our abadas. If you're not completely satisfied with your bulk order, we'll make it right." },
-      ].map(card => (
-        <div class="guide-card-light">
-          <div class="guide-card-content">
-            <div class="w-16 h-16 rounded-full bg-[#d2e9ef] flex items-center justify-center flex-shrink-0">
-              <div class="w-12 h-12">
-                <Image src={card.icon} alt={card.alt} class="w-full h-full object-contain" />
-              </div>
-            </div>
-            <div>
-              <h3 class="pb-4">{card.title}</h3>
-              <p>{card.desc}</p>
-            </div>
-          </div>
-        </div>
-      ))}
-    </div>
-  </section>
+<section class="hm-section hm-section--sunken" id="calc">
+<div class="hm-wrap">
+<div class="hm-head dd-reveal">
+<p class="hm-eyebrow">Price calculator</p>
+<h2 class="hm-h2">Calculate your order cost.</h2>
+<p class="hm-lede">Volume discounts apply automatically. The total includes shipping.</p>
+</div>
+<div class="pg-calc">
+<div class="pg-calc__inputs">
+<article class="pg-line dd-reveal">
+<div class="pg-line__top"><h3>Adult pants</h3><p class="pg-line__price">$38 <small>each</small></p></div>
+<div class="pg-qtyc">
+<button type="button" aria-label="One fewer adult pair" data-step="-1" data-for="adult"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+<input type="number" id="adult-qty" min="0" max="5000" inputmode="numeric" aria-label="Adult pants quantity" value="40" />
+<button type="button" aria-label="One more adult pair" data-step="1" data-for="adult"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+</div>
+<progress class="pg-progress" max="100" value="0" id="adult-prog" aria-label="Progress to the next adult discount"></progress>
+<p class="hm-quiet" aria-live="polite" id="adult-next"></p>
+<div class="pg-tierchips" role="group" aria-label="Jump to an adult discount tier">
+{TIERS.adult.map(([min, pct]) => (<button type="button" class="pg-chipbtn js-tier" data-for="adult" data-min={min} data-on="0">{min} · {pct === 0 ? 'no discount' : `${+(pct * 100).toFixed(1)}% off`}</button>))}
+</div>
+<label class="pg-switch"><input type="checkbox" id="adult-logo" /><span class="pg-switch__track" aria-hidden="true"></span><span>Add a custom logo <b>+$1.50</b></span></label>
+</article>
+<article class="pg-line dd-reveal" style="--i:1">
+<div class="pg-line__top"><h3>Kids pants</h3><p class="pg-line__price">$36 <small>each</small></p></div>
+<div class="pg-qtyc">
+<button type="button" aria-label="One fewer kids pair" data-step="-1" data-for="kids"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+<input type="number" id="kids-qty" min="0" max="5000" inputmode="numeric" aria-label="Kids pants quantity" value="10" />
+<button type="button" aria-label="One more kids pair" data-step="1" data-for="kids"><svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+</div>
+<progress class="pg-progress" max="100" value="0" id="kids-prog" aria-label="Progress to the next kids discount"></progress>
+<p class="hm-quiet" aria-live="polite" id="kids-next"></p>
+<div class="pg-tierchips" role="group" aria-label="Jump to a kids discount tier">
+{TIERS.kids.map(([min, pct]) => (<button type="button" class="pg-chipbtn js-tier" data-for="kids" data-min={min} data-on="0">{min} · {pct === 0 ? 'no discount' : `${+(pct * 100).toFixed(1)}% off`}</button>))}
+</div>
+<label class="pg-switch"><input type="checkbox" id="kids-logo" /><span class="pg-switch__track" aria-hidden="true"></span><span>Add a custom logo <b>+$1.50</b></span></label>
+</article>
+</div>
+<aside class="pg-sumwrap dd-reveal" style="--i:2">
+<div class="dd-tilt">
+<div class="pg-sum dd-tilt__body" data-theme="ink">
+<Rings class="pg-sum__ring" />
+<h3 class="dd-tilt__layer" style="--z:20px">Order summary</h3>
+<dl class="pg-sum__rows dd-tilt__layer" style="--z:30px">
+<div><dt>Adult pants (<span id="adult-calc-qty">0</span> ×)</dt><dd id="adult-subtotal">$0</dd></div>
+<div><dt>Kids pants (<span id="kids-calc-qty">0</span> ×)</dt><dd id="kids-subtotal">$0</dd></div>
+<div><dt>Subtotal</dt><dd id="order-subtotal">$0</dd></div>
+<div class="pg-sum__disc" id="adult-discount-line" hidden><dt>Adult discount (<span id="adult-discount-percent">0%</span> off)</dt><dd>−<span id="adult-discount-amount">$0</span></dd></div>
+<div class="pg-sum__disc" id="kids-discount-line" hidden><dt>Kids discount (<span id="kids-discount-percent">0%</span> off)</dt><dd>−<span id="kids-discount-amount">$0</span></dd></div>
+</dl>
+<div class="pg-sum__total dd-tilt__layer" style="--z:50px"><span>Total, shipping included</span><b aria-live="polite" id="order-total">$0</b></div>
+<p class="pg-sum__save dd-tilt__layer" style="--z:30px" id="savings-message" hidden>You’re saving <span id="total-savings">$0</span> with bulk pricing!</p>
+<a class="dd-btn dd-btn--accent dd-btn--lg hm-mag" style="width:100%" href="#quote"><span class="dd-btn__label">Get your custom quote</span></a>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</section>
 
-  <section class="main-grid extra-padding py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 extra-padding">
-      <h2 class="text-3xl md:text-4xl font-extrabold text-[var(--title-color)] text-center mb-16">
-        How does Bulk Ordering work?
-      </h2>
-      <div class="relative grid grid-cols-1 md:grid-cols-4 gap-8">
-        <div class="hidden md:block absolute top-6 left-0 w-full h-0.5 bg-gray-200 -z-0" aria-hidden="true"></div>
-        {[
-          { step: 1, title: 'Submit Your Request', desc: 'Fill out the form below to let us know how many Abadas you need, the specific sizes, your deadline, and if you need a logo included.' },
-          { step: 2, title: 'Confirmation', desc: "We'll reach out via phone or email to confirm your specific needs and ensure you get the best care possible." },
-          { step: 3, title: 'Production', desc: 'Once details are set, we start production immediately! Our typical fulfillment time for bulk orders is about 6–8 weeks.' },
-          { step: 4, title: 'Delivery', desc: 'Your Abadas get shipped wherever you are in the world. Shipping costs are already included in your initial cost estimate.' },
-        ].map(({ step, title, desc }) => (
-          <div class="relative flex flex-col items-center text-center group">
-            <div class="w-12 h-12 rounded-full bg-[var(--action-primary)] text-white flex items-center justify-center text-lg font-bold mb-6 z-10 ring-4 ring-white shadow-sm">
-              {step}
-            </div>
-            <h3 class="text-lg font-bold text-[var(--text-color)] mb-2">{title}</h3>
-            <p class="text-[var(--text-color)] text-sm leading-relaxed">{desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-    <div class="rating-container">
-      <a href="#bulk-order-form" class="btn btn-dark">Get Started with Your Bulk Order</a>
-    </div>
-  </section>
+<section class="hm-section" id="how">
+<div class="hm-wrap">
+<div class="hm-head dd-reveal">
+<p class="hm-eyebrow">How bulk ordering works</p>
+<h2 class="hm-h2">Four steps from request to delivery.</h2>
+</div>
+<ol class="pg-steps">
+<li class="pg-stepcard dd-reveal" style="--i:0"><span class="pg-stepcard__n" aria-hidden="true">1</span><h3>Submit your request</h3><p>Tell us how many abadás you need, the sizes, your deadline, and whether you need a logo.</p></li>
+<li class="pg-stepcard dd-reveal" style="--i:1"><span class="pg-stepcard__n" aria-hidden="true">2</span><h3>Confirmation</h3><p>We reach out by phone or email to confirm your specific needs and make sure you get the best care.</p></li>
+<li class="pg-stepcard dd-reveal" style="--i:2"><span class="pg-stepcard__n" aria-hidden="true">3</span><h3>Production</h3><p>Once details are set, we start production immediately. Typical fulfillment for bulk orders is about 6–8 weeks.</p></li>
+<li class="pg-stepcard dd-reveal" style="--i:3"><span class="pg-stepcard__n" aria-hidden="true">4</span><h3>Delivery</h3><p>Your abadás ship wherever you are in the world. Shipping is already in your estimate.</p></li>
+</ol>
+</div>
+</section>
 
-  {reviews.length > 0 && (
-    <section class="main-grid extra-padding">
-      <h2 class="section-title">Why your students will love our Abadas</h2>
-      <div class="testimonial-grid">
-        {reviews.map((review: any) => (
-          <div class="home-testimonial-card">
-            <div class="testimonial-rating">
-              {Array.from({ length: review.review_score }).map(() => <span class="star">★</span>)}
-              {Array.from({ length: 5 - review.review_score }).map(() => <span class="star star-empty">☆</span>)}
-            </div>
-            <p class="testimonial-text">{review.review_content}</p>
-            <p class="testimonial-author">{review.author}</p>
-            <p class="testimonial-relation">{review.user_type}</p>
-          </div>
-        ))}
-      </div>
-    </section>
-  )}
+<section class="hm-reviews" id="reviews" data-theme="ink">
+<Rings class="hm-reviews__ring" />
+<div class="hm-wrap">
+<div class="hm-head dd-reveal">
+<p class="hm-eyebrow">Why your students will love them</p>
+<h2 class="hm-h2">Teachers and students on the pants.</h2>
+</div>
+<div class="hm-reviews__grid">
+<article class="dd-review dd-reveal" style="--i:0"><span class="dd-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span> 5.0</span><h3 class="hm-review-title">Great pants!</h3><p class="dd-review__text">I’ve been looking for a new and more modern abada for myself and my students. Dende Arts’ pants are great, super soft, great fit, tapered leg, cordão loops, pretty much all I was looking for. Very highly recommend!</p><div class="dd-review__who">Sonho <span class="dd-verified"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Verified buyer</span></div></article>
+<article class="dd-review dd-reveal" style="--i:1"><span class="dd-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span> 5.0</span><h3 class="hm-review-title">Best Capoeira Pants!</h3><p class="dd-review__text">My coach recommended these to me and I absolutely love these. I ordered a pair and then ordered another the following week!</p><div class="dd-review__who">Martin <span class="dd-verified"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Verified buyer</span></div></article>
+<article class="dd-review dd-reveal" style="--i:2"><span class="dd-stars" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span> 5.0</span><h3 class="hm-review-title">Love them!</h3><p class="dd-review__text">The quality and fit are on another level compared to most capoeira pants I’ve trained in. You can tell real capoeiristas designed these... they move easily during ginga, kicks, and ground work without feeling restrictive.</p><div class="dd-review__who">Bianca <span class="dd-verified"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Verified buyer</span></div></article>
+</div>
+</div>
+</section>
 
-  <!-- Pricing Calculator -->
-  <section class="main-grid">
-    <h2 class="section-title">Calculate Your Order Cost</h2>
-    <div class="pricing-calculator">
-      <div class="calculator-grid">
-        <div class="quantity-inputs">
-          <div class="input-group">
-            <label for="adult-qty">Adult Pants Quantity</label>
-            <input type="number" id="adult-qty" name="adult-quantity" min="0" value="0" />
-            <div class="unit-price">
-              $<span id="adult-unit-price">38</span> each.
-              <label for="adult-logo" style="cursor: pointer; color: var(--action-primary);">
-                Add a custom logo for $1.50 <input type="checkbox" id="adult-logo" name="adult-logo" />
-              </label>
-            </div>
-          </div>
-          <div class="input-group">
-            <label for="kids-qty">Kids Pants Quantity</label>
-            <input type="number" id="kids-qty" name="kids-quantity" min="0" value="0" />
-            <div class="unit-price">
-              $<span id="kids-unit-price">36</span> each.
-              <label for="kids-logo" style="cursor: pointer; color: var(--action-primary);">
-                Add a custom logo for $1.50 <input type="checkbox" id="kids-logo" name="kids-logo" />
-              </label>
-            </div>
-          </div>
-          <div>
-            <p class="discount-info">Adults discounts at 50, 100, 300, and 500</p>
-            <p class="discount-info">Kids discounts at 100, 300, and 500</p>
-          </div>
-        </div>
-
-        <div class="pricing-summary">
-          <h3>Order Summary</h3>
-          <div class="price-breakdown">
-            <div class="price-line">
-              <span>Adult Pants (<span id="adult-calc-qty">0</span>×)</span>
-              <span>$<span id="adult-subtotal">0</span></span>
-            </div>
-            <div class="price-line">
-              <span>Kids Pants (<span id="kids-calc-qty">0</span>×)</span>
-              <span>$<span id="kids-subtotal">0</span></span>
-            </div>
-            <div class="price-line subtotal">
-              <span>Subtotal</span>
-              <span>$<span id="order-subtotal">0</span></span>
-            </div>
-            <div id="adult-discount-line" class="price-line discount" style="display: none;">
-              <span>Adult discount (<span id="adult-discount-percent">0</span>% off)</span>
-              <span>−$<span id="adult-discount-amount">0</span></span>
-            </div>
-            <div id="kids-discount-line" class="price-line discount" style="display: none;">
-              <span>Kids discount (<span id="kids-discount-percent">0</span>% off)</span>
-              <span>−$<span id="kids-discount-amount">0</span></span>
-            </div>
-            <div class="price-line total">
-              <span><strong>Total (shipping included)</strong></span>
-              <span><strong>$<span id="order-total">0</span></strong></span>
-            </div>
-          </div>
-          <div id="savings-message" class="savings-message" style="display: none;">
-            You're saving $<span id="total-savings">0</span> with bulk pricing!
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Bulk Order Form -->
-  <section id="bulk-order-form" class="main-grid extra-padding">
-    <h2 class="section-title">Get Your Custom Quote</h2>
-    <div class="bulk-form-container contact-page-form">
-      <form
-        class="contact-form"
-        name="bulk-order"
-        data-ga-event="generate_lead"
-        method="POST"
-        data-netlify="true"
-        netlify-honeypot="bot-field"
-        action="/Thank-you/"
-      >
-        <input type="hidden" name="form-name" value="bulk-order" />
-        <input type="hidden" id="form-total" name="calculated-total" value="0" />
-        <input type="hidden" id="form-adult-qty" name="adult-qty" value="0" />
-        <input type="hidden" id="form-kids-qty" name="kids-qty" value="0" />
-        <p hidden><label>Don't fill this out if you're human: <input name="bot-field" /></label></p>
-        <div class="form-grid">
-          <div class="form-group"><input type="text" name="test" placeholder="Name" required /></div>
-          <div class="form-group"><input type="email" name="email" placeholder="Email" required /></div>
-          <div class="form-group"><input type="tel" name="phone" placeholder="Telephone number" /></div>
-          <div class="form-group"><input type="text" name="businessname" placeholder="Business Name" required /></div>
-          <div class="form-group"><input type="text" name="location" placeholder="Location (City, State, Country)" required /></div>
-          <div class="selectors-container">
-            <div class="form-group">
-              <select name="uniform-type" required>
-                <option value="" selected disabled>Uniform Type</option>
-                <option value="Adults">Adults</option>
-                <option value="Kids">Kids</option>
-              </select>
-            </div>
-            <div class="form-group"><input type="number" name="quantity" placeholder="minimums for adults = 30" required /></div>
-          </div>
-          <div class="form-group full-width">
-            <textarea name="message" placeholder="Write your message here..." required></textarea>
-          </div>
-        </div>
-        <button type="submit" class="btn-dark btn-form full-width">Get my custom quote</button>
-      </form>
-    </div>
-  </section>
+<section class="hm-section hm-section--sunken" id="quote">
+<div class="hm-wrap hm-faqwrap">
+<div class="hm-contact dd-reveal">
+<h3>Get your custom quote</h3>
+<p>Tell us how many abadás you need, the sizes, your deadline and whether you need a logo. We’ll confirm by phone or email.</p>
+<div class="pg-recap" aria-live="polite"><span>Your estimate</span><b id="recap">Add quantities in the calculator</b></div>
+<form class="hm-form" name="bulk-order" data-ga-event="generate_lead" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/Thank-you/">
+<input type="hidden" name="form-name" value="bulk-order" />
+<input type="hidden" id="form-total" name="calculated-total" value="0" />
+<input type="hidden" id="form-adult-qty" name="adult-qty" value="0" />
+<input type="hidden" id="form-kids-qty" name="kids-qty" value="0" />
+<p hidden><label>Don't fill this out if you're human: <input name="bot-field" /></label></p>
+<div class="pg-twocol">
+<label>Name<input class="dd-field" type="text" name="test" required autocomplete="name" /></label>
+<label>Email<input class="dd-field" type="email" name="email" required autocomplete="email" /></label>
+</div>
+<div class="pg-twocol">
+<label>Phone<input class="dd-field" type="tel" name="phone" autocomplete="tel" /></label>
+<label>School or group name<input class="dd-field" type="text" name="businessname" required autocomplete="organization" /></label>
+</div>
+<label>Location (city, state, country)<input class="dd-field" type="text" name="location" required autocomplete="address-level2" /></label>
+<div class="pg-twocol">
+<label>Uniform type<select class="dd-field" name="uniform-type" id="uniform-type" required><option value="" disabled>Choose one</option><option value="Adults">Adults</option><option value="Kids">Kids</option><option value="Adults and kids" selected>Adults and kids</option></select></label>
+<label>Total quantity<input class="dd-field" type="number" name="quantity" id="form-quantity" min="1" required /></label>
+</div>
+<label>Sizes, deadline and details<textarea class="dd-field" name="message" rows="4" required placeholder="e.g. 20 M, 15 L, 5 XL. Needed by March 1. Logo attached by email."></textarea></label>
+<button type="submit" class="dd-btn dd-btn--accent dd-btn--lg hm-mag"><span class="dd-btn__label">Request my quote</span></button>
+</form>
+</div>
+<div>
+<div class="dd-reveal">
+<p class="hm-eyebrow">Bulk order questions</p>
+<h2 class="hm-h2" style="margin-top:16px">Before you request a quote</h2>
+</div>
+<div class="hm-faq dd-reveal" style="--i:1">
+<details open><summary>Is there a minimum order?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>No minimums. Volume discounts start at 50 adult pairs and 100 kids pairs, and apply automatically in the calculator.</p></details>
+<details><summary>Is shipping included?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. Shipping costs are already included in your estimate, wherever in the world you are.</p></details>
+<details><summary>How long does a bulk order take?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Once the details are confirmed, we start production right away. Typical fulfillment is about 6–8 weeks.</p></details>
+<details><summary>Can you add our logo?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. A custom logo adds $1.50 per pair, for adult and kids pants.</p></details>
+<details><summary>What if we’re not satisfied?<svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>We stand behind our abadás. If you’re not completely satisfied with your bulk order, we’ll make it right.</p></details>
+</div>
+</div>
+</div>
+</section>
+</div>
 </Layout>
 
 <script>
-const PRICING = {
-    adult: {
-        base: 38,
-        logo: 1.50,
-        tiers: [
-            { min: 50, discount: 0.05 },
-            { min: 100, discount: 0.075 },
-            { min: 300, discount: 0.10 },
-            { min: 500, discount: 0.15 }
-        ]
-    },
-    kids: {
-        base: 36,
-        logo: 1.50,
-        tiers: [
-            { min: 50, discount: 0.00 },
-            { min: 100, discount: 0.05 },
-            { min: 300, discount: 0.075 },
-            { min: 500, discount: 0.12 }
-        ]
+  const PRICING = {
+    adult: { base: 38, logo: 1.5, tiers: [[50, 0.05], [100, 0.075], [300, 0.1], [500, 0.15]] },
+    kids: { base: 36, logo: 1.5, tiers: [[50, 0], [100, 0.05], [300, 0.075], [500, 0.12]] },
+  } as const;
+  type Kind = keyof typeof PRICING;
+
+  const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T | null;
+  const money = (n: number) => '$' + (Math.abs(n - Math.round(n)) < 0.005
+    ? Math.round(n).toLocaleString('en-US')
+    : n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
+  const pct = (p: number) => `${+(p * 100).toFixed(1)}%`;
+  const clamp = (v: unknown) => Math.max(0, Math.min(5000, parseInt(String(v), 10) || 0));
+  const discount = (k: Kind, q: number) => {
+    let d = 0;
+    PRICING[k].tiers.forEach(([min, rate]) => { if (q >= min) d = rate; });
+    return d;
+  };
+  const nextTier = (k: Kind, q: number) => PRICING[k].tiers.find(([min]) => min > q) || null;
+  const setText = (id: string, v: string) => { const el = $(id); if (el) el.textContent = v; };
+
+  function nextText(k: Kind, q: number) {
+    const t = PRICING[k].tiers;
+    const n = nextTier(k, q);
+    if (!n) return `Top tier reached: ${pct(t[t.length - 1][1])} off.`;
+    const firstReal = t.find(([, r]) => r > 0) || n;
+    if (n[1] === 0) {
+      return q === 0 ? `Volume discounts start at ${firstReal[0]} pairs.` : `${firstReal[0] - q} more pairs for ${pct(firstReal[1])} off.`;
     }
-};
+    return `${n[0] - q} more pairs for ${pct(n[1])} off.`;
+  }
 
-function el<T extends HTMLElement>(id: string): T {
-    return document.getElementById(id) as T;
-}
+  function calculate() {
+    const qty = { adult: clamp($<HTMLInputElement>('adult-qty')?.value), kids: clamp($<HTMLInputElement>('kids-qty')?.value) };
+    const logo = { adult: !!$<HTMLInputElement>('adult-logo')?.checked, kids: !!$<HTMLInputElement>('kids-logo')?.checked };
+    let subtotal = 0;
+    let saved = 0;
+    (['adult', 'kids'] as Kind[]).forEach((k) => {
+      const unit = PRICING[k].base + (logo[k] ? PRICING[k].logo : 0);
+      const base = qty[k] * unit;
+      const rate = discount(k, qty[k]);
+      const off = base * rate;
+      subtotal += base;
+      saved += off;
+      setText(`${k}-calc-qty`, String(qty[k]));
+      setText(`${k}-subtotal`, money(base));
+      const line = $(`${k}-discount-line`);
+      if (line) line.hidden = !(rate > 0 && qty[k] > 0);
+      setText(`${k}-discount-percent`, pct(rate));
+      setText(`${k}-discount-amount`, money(off));
+      setText(`${k}-next`, nextText(k, qty[k]));
+      const n = nextTier(k, qty[k]);
+      const prog = $<HTMLProgressElement>(`${k}-prog`);
+      if (prog) prog.value = n ? Math.min(100, Math.round((qty[k] / n[0]) * 100)) : 100;
+      document.querySelectorAll<HTMLButtonElement>(`.js-tier[data-for="${k}"]`).forEach((b) => {
+        const min = Number(b.dataset.min);
+        const isCurrent = qty[k] > 0 && qty[k] >= min && !PRICING[k].tiers.some(([m]) => m > min && qty[k] >= m);
+        b.dataset.on = isCurrent ? '1' : '0';
+      });
+    });
+    const total = subtotal - saved;
+    setText('order-subtotal', money(subtotal));
+    setText('order-total', money(total));
+    const save = $('savings-message');
+    if (save) save.hidden = saved <= 0;
+    setText('total-savings', money(saved));
 
-function setText(id: string, value: string) {
-    el(id).textContent = value;
-}
+    const parts = [];
+    if (qty.adult) parts.push(`${qty.adult} adult`);
+    if (qty.kids) parts.push(`${qty.kids} kids`);
+    setText('recap', parts.length ? `${parts.join(' + ')} pairs · ${money(total)} shipping included` : 'Add quantities in the calculator');
 
-function calculatePricing() {
-    const adultQty = parseInt(el<HTMLInputElement>('adult-qty').value) || 0;
-    const kidsQty = parseInt(el<HTMLInputElement>('kids-qty').value) || 0;
-    const adultLogo = el<HTMLInputElement>('adult-logo').checked;
-    const kidsLogo = el<HTMLInputElement>('kids-logo').checked;
+    // Campos ocultos del formulario de Netlify (iguales a la versión anterior).
+    const ft = $<HTMLInputElement>('form-total'); if (ft) ft.value = total.toFixed(2);
+    const fa = $<HTMLInputElement>('form-adult-qty'); if (fa) fa.value = String(qty.adult);
+    const fk = $<HTMLInputElement>('form-kids-qty'); if (fk) fk.value = String(qty.kids);
+    const fq = $<HTMLInputElement>('form-quantity'); if (fq && !fq.dataset.touched) fq.value = qty.adult + qty.kids ? String(qty.adult + qty.kids) : '';
+    const ut = $<HTMLSelectElement>('uniform-type');
+    if (ut && !ut.dataset.touched) ut.value = qty.adult && qty.kids ? 'Adults and kids' : qty.kids ? 'Kids' : 'Adults';
+  }
 
-    let adultDiscountRate = 0;
-    for (const tier of [...PRICING.adult.tiers].sort((a, b) => b.min - a.min)) {
-        if (adultQty >= tier.min) { adultDiscountRate = tier.discount; break; }
-    }
-
-    let kidsDiscountRate = 0;
-    for (const tier of [...PRICING.kids.tiers].sort((a, b) => b.min - a.min)) {
-        if (kidsQty >= tier.min) { kidsDiscountRate = tier.discount; break; }
-    }
-
-    const adultUnitPrice = PRICING.adult.base + (adultLogo ? PRICING.adult.logo : 0);
-    const kidsUnitPrice = PRICING.kids.base + (kidsLogo ? PRICING.kids.logo : 0);
-
-    const adultBase = adultQty * adultUnitPrice;
-    const kidsBase = kidsQty * kidsUnitPrice;
-    const adultDiscount = adultBase * adultDiscountRate;
-    const kidsDiscount = kidsBase * kidsDiscountRate;
-    const subtotal = adultBase + kidsBase;
-    const totalDiscount = adultDiscount + kidsDiscount;
-    const total = subtotal - totalDiscount;
-
-    setText('adult-calc-qty', String(adultQty));
-    setText('kids-calc-qty', String(kidsQty));
-    setText('adult-subtotal', adultBase.toFixed(0));
-    setText('kids-subtotal', kidsBase.toFixed(0));
-    setText('order-subtotal', subtotal.toFixed(0));
-    setText('order-total', total.toFixed(0));
-
-    const adultDiscountLine = el('adult-discount-line');
-    const kidsDiscountLine = el('kids-discount-line');
-    const savingsMessage = el('savings-message');
-
-    if (adultDiscountRate > 0 && adultQty > 0) {
-        setText('adult-discount-percent', (adultDiscountRate * 100).toFixed(0));
-        setText('adult-discount-amount', adultDiscount.toFixed(0));
-        adultDiscountLine.style.display = 'flex';
-    } else {
-        adultDiscountLine.style.display = 'none';
-    }
-
-    if (kidsDiscountRate > 0 && kidsQty > 0) {
-        setText('kids-discount-percent', (kidsDiscountRate * 100).toFixed(0));
-        setText('kids-discount-amount', kidsDiscount.toFixed(0));
-        kidsDiscountLine.style.display = 'flex';
-    } else {
-        kidsDiscountLine.style.display = 'none';
-    }
-
-    if ((adultDiscountRate > 0 && adultQty > 0) || (kidsDiscountRate > 0 && kidsQty > 0)) {
-        setText('total-savings', totalDiscount.toFixed(0));
-        savingsMessage.style.display = 'block';
-    } else {
-        savingsMessage.style.display = 'none';
-    }
-
-    el<HTMLInputElement>('form-total').value = total.toFixed(2);
-    el<HTMLInputElement>('form-adult-qty').value = String(adultQty);
-    el<HTMLInputElement>('form-kids-qty').value = String(kidsQty);
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-    el('adult-qty').addEventListener('input', calculatePricing);
-    el('kids-qty').addEventListener('input', calculatePricing);
-    el('adult-logo').addEventListener('change', calculatePricing);
-    el('kids-logo').addEventListener('change', calculatePricing);
-    calculatePricing();
-});
+  (['adult', 'kids'] as Kind[]).forEach((k) => {
+    const input = $<HTMLInputElement>(`${k}-qty`);
+    input?.addEventListener('input', calculate);
+    input?.addEventListener('change', () => { input.value = String(clamp(input.value)); calculate(); });
+    $<HTMLInputElement>(`${k}-logo`)?.addEventListener('change', calculate);
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-step]').forEach((b) => {
+    b.addEventListener('click', () => {
+      const input = $<HTMLInputElement>(`${b.dataset.for}-qty`);
+      if (!input) return;
+      input.value = String(clamp(clamp(input.value) + Number(b.dataset.step)));
+      calculate();
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('.js-tier').forEach((b) => {
+    b.addEventListener('click', () => {
+      const input = $<HTMLInputElement>(`${b.dataset.for}-qty`);
+      if (!input) return;
+      input.value = String(b.dataset.min);
+      calculate();
+    });
+  });
+  ['form-quantity', 'uniform-type'].forEach((id) => {
+    $(id)?.addEventListener('input', (e) => { (e.target as HTMLElement).dataset.touched = '1'; });
+  });
+  calculate();
 </script>
-
-<style>
-
-    .bulk-page-content {
-        position: relative;
-        padding: 3rem 0 6rem;
-        margin-bottom: 8rem;
-        overflow: hidden;
-    }
-
-    .bulk-hero-img {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        object-position: top;
-        z-index: 0;
-    }
-
-    .bulk-hero-overlay {
-        position: absolute;
-        inset: 0;
-        opacity: 0.75;
-        z-index: 1;
-        pointer-events: none;
-    }
-
-    .bulk-page-content > *:not(.bulk-hero-img):not(.bulk-hero-overlay) {
-        position: relative;
-        z-index: 2;
-    }
-
-    .bulk-page-text {
-        margin-bottom:4rem;
-    }
-    .extra-padding {
-        margin-bottom: 6rem;
-    }
-
-    .form-header {
-        text-align: center;
-        margin-bottom: 2rem;
-    }
-
-    .form-header h2 {
-        color: #2c3e50;
-        margin-bottom: 1rem;
-    }
-
-    .value-props {
-        display: flex;
-        justify-content: center;
-        gap: 2rem;
-        flex-wrap: wrap;
-        margin-bottom: 2rem;
-    }
-
-    .value-prop {
-        display: flex;
-        justify-content: center;
-        gap: 0.5rem;
-        font-size: 0.9rem;
-    }
-
-    .check {
-        color: #27ae60;
-        font-weight: bold;
-    }
-
-    .pricing-calculator {
-        padding: 2rem;
-        border-radius: 8px;
-        margin-bottom: 8rem;
-        border: 2px solid var(--action-primaryy);
-    }
-
-    .pricing-calculator h3 {
-        text-align: center;
-        margin-bottom: 1.5rem;
-        color: #2c3e50;
-    }
-
-    .calculator-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 2rem;
-    }
-
-    .input-group {
-        margin-bottom: 1rem;
-    }
-
-    .input-group label {
-        display: block;
-        margin-bottom: 0.5rem;
-        font-weight: 600;
-        color: #2c3e50;
-    }
-
-    /* Only apply full width to the number input */
-    .input-group input[type="number"] {
-        width: 100%;
-        padding: 0.75rem;
-        border: 1px solid #ddd;
-        border-radius: 4px;
-        font-size: 1.1rem;
-        max-width:150px;
-    }
-
-    /* Make sure the checkbox stays small and inline */
-    .input-group input[type="checkbox"] {
-        width: auto;
-        display: inline-block;
-        margin-left: 8px; /* Adds a little space between text and box */
-        transform: scale(1.2); /* Optional: makes the checkbox slightly easier to click */
-    }
-
-    .unit-price {
-        font-size: 0.9rem;
-        color: #666;
-        margin-top: 0.25rem;
-        /* Changed from flex to block to allow text flow */
-        display: block; 
-    }
-
-    .pricing-summary {
-        background: white;
-        padding: 1.5rem;
-        border-radius: 6px;
-        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-    }
-
-    .price-breakdown {
-        margin-bottom: 1rem;
-    }
-
-    .price-line {
-        display: flex;
-        justify-content: space-between;
-        margin-bottom: 0.5rem;
-        padding: 0.25rem 0;
-    }
-
-    .price-line.subtotal {
-        border-top: 1px solid #eee;
-        padding-top: 0.75rem;
-        margin-top: 0.75rem;
-    }
-
-    .price-line.discount {
-        color: #27ae60;
-        font-weight: 600;
-    }
-
-    .price-line.total {
-        border-top: 2px solid #2c3e50;
-        padding-top: 0.75rem;
-        margin-top: 0.75rem;
-        font-size: 1.1rem;
-    }
-
-    .savings-message {
-        background: #d4edda;
-        color: #155724;
-        padding: 0.75rem;
-        border-radius: 4px;
-        text-align: center;
-        font-weight: 600;
-    }
-
-    .form-disclaimer {
-        text-align: center;
-        font-size: 0.9rem;
-        color: #666;
-        margin-top: 1rem;
-    }
-
-    .discount-info {
-        font-style: italic;
-        color: var(--action-primary);
-        font-size: .9rem;
-    }
-
-    @media (max-width: 768px) {
-        .calculator-grid {
-            grid-template-columns: 1fr;
-            gap: 1rem;
-        }
-        
-        .value-props {
-            flex-direction: column;
-            gap: 0.5rem;
-        }
-    }
-    @media (min-width: 850px) {
-
-    .guide-card-container {
-        grid-column: 2/4;
-    }
-    .guide-card {
-        width: 60%;
-        margin: auto;
-    }
-    }
-</style>    

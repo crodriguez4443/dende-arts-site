@@ -2,6 +2,10 @@
 # Frozen history: content added later never lived at these URLs, so this file
 # does not need maintenance.
 
+# Rediseño 2026: la landing se unificó con la página de producto.
+/abada-joggers-landing                                        /abada-joggers/  301
+/abada-joggers-landing/*                                      /abada-joggers/  301
+
 # Legacy /songs/ prefix -> /songbook/
 /songs/*                                                      /songbook/:splat  301
 

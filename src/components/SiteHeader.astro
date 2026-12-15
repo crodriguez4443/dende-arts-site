@@ -1,0 +1,39 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/img/dende-arts-logo2.png';
+
+// Los IDs y clases del carrito (cart-toggle, cart-count) los leen
+// public/js/nav.js, cart-utils.js y cart-display.js: no cambiarlos.
+const path = Astro.url.pathname;
+const links = [
+  { href: '/abada-joggers/', label: 'Abadás', match: /^\/abada-joggers/ },
+  { href: '/bulk-orders/', label: 'Bulk orders', match: /^\/bulk-orders/ },
+  { href: '/blog/', label: 'Blog', match: /^\/blog/ },
+  { href: '/songbook/', label: 'Songbook', match: /^\/songbook/ },
+  { href: '/about/', label: 'About', match: /^\/about/ },
+];
+---
+<a class="hm-skip" href="#main">Skip to content</a>
+<div class="hm-bar">US shipping <b>$3.97</b> · Size exchanges always accepted</div>
+<header class="hm-header" data-open="false">
+  <div class="hm-wrap hm-header__in">
+    <a class="hm-logo" href="/" aria-label="Dendê Arts, home">
+      <Image src={logo} alt="Dendê Arts" width={170} height={36} loading="eager" />
+    </a>
+    <nav class="hm-nav" id="site-nav" aria-label="Main">
+      {links.map((l) => (
+        <a href={l.href} aria-current={l.match.test(path) ? 'page' : undefined}>{l.label}</a>
+      ))}
+    </nav>
+    <button type="button" class="hm-burger" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <svg class="hm-burger__lines" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      <svg class="hm-burger__x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+    </button>
+    <button type="button" class="hm-cart cart-toggle" aria-controls="cart-sidebar" aria-expanded="false">
+      <svg class="hm-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 13H5zM9 7a3 3 0 0 1 6 0" /></svg>
+      <span class="hm-cart__label">Cart</span>
+      <span class="hm-sr">, items:</span>
+      <span class="hm-cart__count cart-count">0</span>
+    </button>
+  </div>
+</header>
