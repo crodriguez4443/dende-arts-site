@@ -1,0 +1,22 @@
+# add-review.js commits new reviews to main only; copy them to the redesign branch.
+# Delete this file once agus-rediseno is merged into main.
+name: Sync reviews to agus-rediseno
+on:
+  push:
+    branches: [main]
+    paths: [src/data/abada-reviews.json]
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: agus-rediseno
+          fetch-depth: 0
+      - run: |
+          git checkout origin/main -- src/data/abada-reviews.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions" -c user.email="actions@github.com" commit -m "Sync reviews from main"
+          git push
